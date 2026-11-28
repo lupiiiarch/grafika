@@ -1,0 +1,398 @@
+[
+  {
+    "index": 1,
+    "scene": 1,
+    "script_time_start": "00:02",
+    "script_time_end": "00:06",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Pernah kepikiran seberapa ekstremnya tata surya kita?"
+  },
+  {
+    "index": 2,
+    "scene": 1,
+    "script_time_start": "00:06",
+    "script_time_end": "00:11",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Siapkan dirimu, karena kita akan bahas fakta-fakta gilanya dalam 5 menit!"
+  },
+  {
+    "index": 3,
+    "scene": 1,
+    "script_time_start": "00:11",
+    "script_time_end": "00:18",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Fakta pembuka yang jarang orang tahu: 99,86 persen massa seluruh tata surya itu cuma Matahari seorang diri!"
+  },
+  {
+    "index": 4,
+    "scene": 1,
+    "script_time_start": "00:18",
+    "script_time_end": "00:24",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Artinya, semua delapan planet, ratusan bulan, dan jutaan asteroid kalau digabung cuma 0,14 persen sisanya!"
+  },
+  {
+    "index": 5,
+    "scene": 1,
+    "script_time_start": "00:24",
+    "script_time_end": "00:30",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Apalagi sekarang seluruh tata surya kita sedang ngebut mengelilingi galaksi Bima Sakti dengan kecepatan 828.000 kilometer per jam!"
+  },
+  {
+    "index": 6,
+    "scene": 2,
+    "script_time_start": "00:30",
+    "script_time_end": "00:32",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Baju astronot siap!"
+  },
+  {
+    "index": 7,
+    "scene": 2,
+    "script_time_start": "00:32",
+    "script_time_end": "00:36",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Tiga, dua, satu... Liftoff!"
+  },
+  {
+    "index": 8,
+    "scene": 2,
+    "script_time_start": "00:36",
+    "script_time_end": "00:41",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Kita menembus Garis Kármán di ketinggian 100 kilometer, batas resmi berakhirnya atmosfer Bumi!"
+  },
+  {
+    "index": 9,
+    "scene": 2,
+    "script_time_start": "00:41",
+    "script_time_end": "00:45",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Di ruang hampa ini suara nggak bisa merambat, dan dua logam polos yang nempel bisa menyatu sendiri alias Cold Welding!"
+  },
+  {
+    "index": 10,
+    "scene": 3,
+    "script_time_start": "00:45",
+    "script_time_end": "00:49",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Kita mulai dari sang bos besar: Matahari!"
+  },
+  {
+    "index": 11,
+    "scene": 3,
+    "script_time_start": "00:49",
+    "script_time_end": "00:57",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Tahu nggak? Ukuran Matahari itu sangat masif sampai-sampai 1 JUTA planet seukuran Bumi bisa muat di dalamnya!"
+  },
+  {
+    "index": 12,
+    "scene": 3,
+    "script_time_start": "00:57",
+    "script_time_end": "01:05",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Setiap detiknya, inti Matahari membakar 600 juta ton hidrogen dan mengubah 4 juta ton massa menjadi energi murni!"
+  },
+  {
+    "index": 13,
+    "scene": 3,
+    "script_time_start": "01:05",
+    "script_time_end": "01:13",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Tapi ini yang paling gila: cahaya Matahari yang menyentuh wajahmu hari ini sebenarnya lahir di inti Matahari 100.000 tahun lalu!"
+  },
+  {
+    "index": 14,
+    "scene": 3,
+    "script_time_start": "01:13",
+    "script_time_end": "01:20",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Yap! Foton butuh seratus ribu tahun buat keluar dari inti yang padat, tapi begitu lepas ke angkasa cuma butuh 8 menit 20 detik buat sampai ke Bumi!"
+  },
+  {
+    "index": 15,
+    "scene": 4,
+    "script_time_start": "01:20",
+    "script_time_end": "01:27",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Ini Merkurius, si pelari cepat. Satu tahun di sini cuma butuh 88 hari Bumi!"
+  },
+  {
+    "index": 16,
+    "scene": 4,
+    "script_time_start": "01:27",
+    "script_time_end": "01:35",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Uniknya, karena inti besinya mendingin, Merkurius terus menyusut dan keriput! Diameternya sudah mengecil lebih dari 14 kilometer!"
+  },
+  {
+    "index": 17,
+    "scene": 4,
+    "script_time_start": "01:35",
+    "script_time_end": "01:41",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Dan meski dekat Matahari, kawah kutub Merkurius yang nggak pernah kena sinar matahari justru menyimpan miliaran ton es abadi!"
+  },
+  {
+    "index": 18,
+    "scene": 4,
+    "script_time_start": "01:41",
+    "script_time_end": "01:51",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Tapi jangan salah! Biarpun Merkurius paling dekat, Venus adalah planet paling panas berkat efek rumah kaca ekstrem yang bisa melelehkan logam timah!"
+  },
+  {
+    "index": 19,
+    "scene": 4,
+    "script_time_start": "01:51",
+    "script_time_end": "02:00",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Di Venus, putaran porosnya lambat banget dan terbalik! Satu hari di Venus itu 243 hari Bumi, lebih lama daripada satu tahunnya yang cuma 225 hari!"
+  },
+  {
+    "index": 20,
+    "scene": 4,
+    "script_time_start": "02:00",
+    "script_time_end": "02:10",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Belum cukup ekstrem? Awan Venus menurunkan hujan asam sulfat, dan puncak pegunungannya diselimuti salju dari logam timbal dan bismut!"
+  },
+  {
+    "index": 21,
+    "scene": 5,
+    "script_time_start": "02:10",
+    "script_time_end": "02:17",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Bumi kita tercinta adalah satu-satunya planet yang tidak dinamai dari nama dewa-dewi mitologi!"
+  },
+  {
+    "index": 22,
+    "scene": 5,
+    "script_time_start": "02:17",
+    "script_time_end": "02:25",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Dan Bumi itu nggak bulat sempurna lho! Putaran porosnya bikin garis khatulistiwa menggembung 43 kilometer lebih lebar dibanding kutubnya!"
+  },
+  {
+    "index": 23,
+    "scene": 5,
+    "script_time_start": "02:25",
+    "script_time_end": "02:32",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Apalagi 4,5 miliar tahun lalu, Bumi pernah ditabrak planet seukuran Mars bernama Theia, yang serpihannya sempat jadi cincin sebelum menyatu jadi Bulan!"
+  },
+  {
+    "index": 24,
+    "scene": 5,
+    "script_time_start": "02:32",
+    "script_time_end": "02:38",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Lalu geser ke Mars. Di planet merah ini ada gunung berapi Olympus Mons..."
+  },
+  {
+    "index": 25,
+    "scene": 5,
+    "script_time_start": "02:38",
+    "script_time_end": "02:45",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "...yang tingginya tiga kali lipat dari Gunung Everest! Pendaki pasti menangis melihat ini."
+  },
+  {
+    "index": 26,
+    "scene": 5,
+    "script_time_start": "02:45",
+    "script_time_end": "02:53",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Saking lebarnya—seukuran negara Prancis—kalau kamu berdiri di puncaknya, kamu nggak bakal sadar lagi di atas gunung karena lerengnya tertutup lengkungan planet!"
+  },
+  {
+    "index": 27,
+    "scene": 5,
+    "script_time_start": "02:53",
+    "script_time_end": "03:00",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Satu lagi rahasia Mars: langit siangnya memang merah berdebu, tapi saat matahari terbenam, langit senja di Mars justru berwarna BIRU!"
+  },
+  {
+    "index": 28,
+    "scene": 6,
+    "script_time_start": "03:00",
+    "script_time_end": "03:04",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Masuk ke zona raksasa gas! Ini Jupiter."
+  },
+  {
+    "index": 29,
+    "scene": 6,
+    "script_time_start": "03:04",
+    "script_time_end": "03:13",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Kalian lihat titik merah raksasa itu? Itu bukan jerawat, melainkan badai berkecepatan tinggi yang ukurannya lebih besar dari Bumi dan sudah badai selama ratusan tahun!"
+  },
+  {
+    "index": 30,
+    "scene": 6,
+    "script_time_start": "03:13",
+    "script_time_end": "03:22",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Fakta langkanya: Jupiter itu punya hari terpendek di tata surya! Meski badannya raksasa, dia berputar super ngebut cuma dalam 9 jam 55 menit!"
+  },
+  {
+    "index": 31,
+    "scene": 6,
+    "script_time_start": "03:22",
+    "script_time_end": "03:31",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Di kedalaman atmosfernya, tekanan ekstrem mengubah gas hidrogen menjadi samudra hidrogen cair metalik yang menghasilkan medan magnet terbesar di tata surya!"
+  },
+  {
+    "index": 32,
+    "scene": 6,
+    "script_time_start": "03:31",
+    "script_time_end": "03:40",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Dan petir raksasa Jupiter membakar gas metana jadi jelaga karbon yang saat jatuh ke bawah berubah menjadi hujan berlian asli!"
+  },
+  {
+    "index": 33,
+    "scene": 7,
+    "script_time_start": "03:40",
+    "script_time_end": "03:47",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Bicara soal fashion, Saturnus juaranya! Tapi cincin cantiknya itu tidak padat lho."
+  },
+  {
+    "index": 34,
+    "scene": 7,
+    "script_time_start": "03:47",
+    "script_time_end": "03:55",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Cincin itu sebenarnya adalah kumpulan miliaran bongkahan es dan batu angkasa yang melayang mengelilingi planetnya dengan kecepatan peluru."
+  },
+  {
+    "index": 35,
+    "scene": 7,
+    "script_time_start": "03:55",
+    "script_time_end": "04:04",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Yang bikin melongo: walaupun lebar cincinnya 282.000 kilometer, tebal rata-ratanya cuma 10 meter! Kalau diperkecil seukuran kertas HVS, cincin ini sepuluh ribu kali lebih tipis dari kertas!"
+  },
+  {
+    "index": 36,
+    "scene": 7,
+    "script_time_start": "04:04",
+    "script_time_end": "04:12",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Selain itu, Saturnus adalah satu-satunya planet yang massa jenisnya lebih ringan dari air! Kalau ada kolam raksasa, Saturnus bakal mengapung!"
+  },
+  {
+    "index": 37,
+    "scene": 7,
+    "script_time_start": "04:12",
+    "script_time_end": "04:20",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Dan kalau kamu intip kutub utaranya dari atas, ada badai jet stream berbentuk Segi Enam sempurna yang lebarnya sanggup menelan dua Bumi!"
+  },
+  {
+    "index": 38,
+    "scene": 8,
+    "script_time_start": "04:20",
+    "script_time_end": "04:26",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Uranus adalah planet paling nyeleneh karena dia berputar secara miring alias tiduran!"
+  },
+  {
+    "index": 39,
+    "scene": 8,
+    "script_time_start": "04:26",
+    "script_time_end": "04:34",
+    "speaker": "Leo",
+    "tag": "BARU",
+    "text": "Gara-gara menggelinding miring, satu kutub Uranus mengalami siang nonstop selama 42 tahun Bumi, lalu malam gelap gulita selama 42 tahun berikutnya! Dia juga planet terdingin, minus 224 derajat Celcius!"
+  },
+  {
+    "index": 40,
+    "scene": 8,
+    "script_time_start": "04:34",
+    "script_time_end": "04:42",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Dan di ujung sana ada Neptunus, planet paling berangin dengan kecepatan angin mematikan hingga 2.000 km/jam!"
+  },
+  {
+    "index": 41,
+    "scene": 8,
+    "script_time_start": "04:42",
+    "script_time_end": "04:50",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Saking jauhnya, satu tahun di Neptunus setara 165 tahun Bumi! Sejak ditemukan tahun 1846, Neptunus baru menyelesaikan satu putaran penuh pertamanya pada tahun 2011!"
+  },
+  {
+    "index": 42,
+    "scene": 9,
+    "script_time_start": "04:50",
+    "script_time_end": "04:53",
+    "speaker": "Mia",
+    "tag": "ASLI",
+    "text": "Itu dia tur kilat tata surya kita!"
+  },
+  {
+    "index": 43,
+    "scene": 9,
+    "script_time_start": "04:53",
+    "script_time_end": "04:56",
+    "speaker": "Mia",
+    "tag": "BARU",
+    "text": "Dari foton berumur seratus ribu tahun, sunset biru di Mars, sampai hujan berlian di Jupiter!"
+  },
+  {
+    "index": 44,
+    "scene": 9,
+    "script_time_start": "04:56",
+    "script_time_end": "05:00",
+    "speaker": "Leo",
+    "tag": "ASLI",
+    "text": "Fakta planet mana yang menurutmu paling gila? Tulis di kolom komentar, ya! Catch you later!"
+  }
+]

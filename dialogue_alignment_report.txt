@@ -1,0 +1,235 @@
+================================================================================
+LAPORAN SEGMENTASI & PENYELARASAN AUDIO - FUN FACT TATA SURYA!
+================================================================================
+Sumber Audio 1       : audio/original/leo_full.wav (24000 Hz, 16-bit Mono, 179.92s)
+Sumber Audio 2       : audio/original/mia_full.wav (24000 Hz, 16-bit Mono, 189.08s)
+Metode Alignment     : faster-whisper (small, language='id', word_timestamps=True)
+                       + Refinasi batas berbasis energi RMS waveform
+Total Dialog         : 44 / 44 (Leo: 22, Mia: 22)
+Total Durasi Ucapan  : 361.68 detik (6.03 menit)
+Durasi Timeline Video: 365.18 detik (target 300.00 detik / 5 menit)
+Skor Kecocokan Min   : 0.905
+Skor Kecocokan Rata2 : 0.974
+
+--------------------------------------------------------------------------------
+DETAIL PEMETAAN PER DIALOG (SCENE 1 - SCENE 9)
+--------------------------------------------------------------------------------
+[#01] Scene 01 | Leo (ASLI) | Src:   0.00s-  3.85s ( 3.85s) | Vid:   1.50s-  5.36s | Score: 0.96 | Cut dB: (-120.0, -80.5)
+      File : audio/segments/scene_01/s01_01_leo.wav
+      Teks : Pernah kepikiran seberapa ekstremnya tata surya kita?
+      ASR  : Pernah kepikiran, seberapa ekstrimnya Tata Suria kita?
+
+[#02] Scene 01 | Mia (ASLI) | Src:   0.00s-  5.83s ( 5.83s) | Vid:   5.36s- 11.19s | Score: 0.97 | Cut dB: (-120.0, -70.9)
+      File : audio/segments/scene_01/s01_02_mia.wav
+      Teks : Siapkan dirimu, karena kita akan bahas fakta-fakta gilanya dalam 5 menit!
+      ASR  : Siapkan dirimu karena kita akan bahas fakta -fakta gilanya dalam lima menit.
+
+[#03] Scene 01 | Leo (BARU) | Src:   3.93s- 14.80s (10.88s) | Vid:  11.19s- 22.07s | Score: 0.99 | Cut dB: (-78.9, -58.0)
+      File : audio/segments/scene_01/s01_03_leo.wav
+      Teks : Fakta pembuka yang jarang orang tahu: 99,86 persen massa seluruh tata surya itu cuma Matahari seorang diri!
+      ASR  : Fakta pembuka yang jarang orang tahu, 99 ,86 persen masa seluruh Tata Suria itu cuma matahari seorang diri.
+
+[#04] Scene 01 | Mia (BARU) | Src:   5.86s- 15.10s ( 9.24s) | Vid:  22.07s- 31.31s | Score: 1.00 | Cut dB: (-70.1, -72.5)
+      File : audio/segments/scene_01/s01_04_mia.wav
+      Teks : Artinya, semua delapan planet, ratusan bulan, dan jutaan asteroid kalau digabung cuma 0,14 persen sisanya!
+      ASR  : Artinya semua delapan planet ratusan bulan dan jutaan asteroid kalau digabung cuma 0 ,14 persen sisanya.
+
+[#05] Scene 01 | Leo (BARU) | Src:  14.80s- 25.34s (10.54s) | Vid:  31.31s- 41.85s | Score: 0.96 | Cut dB: (-58.0, -81.0)
+      File : audio/segments/scene_01/s01_05_leo.wav
+      Teks : Apalagi sekarang seluruh tata surya kita sedang ngebut mengelilingi galaksi Bima Sakti dengan kecepatan 828.000 kilometer per jam!
+      ASR  : Apalagi sekarang, seluruh Tata Suria kita sedang ngebut mengelilingi galaksi BIMASakti dengan kecepatan 828 .000 km per jam.
+
+[#06] Scene 02 | Leo (ASLI) | Src:  25.34s- 27.14s ( 1.79s) | Vid:  41.85s- 43.65s | Score: 1.00 | Cut dB: (-81.0, -88.8)
+      File : audio/segments/scene_02/s02_06_leo.wav
+      Teks : Baju astronot siap!
+      ASR  : Baju astronot, siap!
+
+[#07] Scene 02 | Mia (ASLI) | Src:  15.71s- 20.90s ( 5.19s) | Vid:  43.65s- 48.84s | Score: 0.98 | Cut dB: (-53.1, -73.0)
+      File : audio/segments/scene_02/s02_07_mia.wav
+      Teks : Tiga, dua, satu... Liftoff!
+      ASR  : Tiga, dua, satu, lift off!
+
+[#08] Scene 02 | Leo (BARU) | Src:  27.14s- 32.69s ( 5.54s) | Vid:  48.84s- 54.38s | Score: 0.91 | Cut dB: (-88.8, -84.0)
+      File : audio/segments/scene_02/s02_08_leo.wav
+      Teks : Kita menembus Garis Kármán di ketinggian 100 kilometer, batas resmi berakhirnya atmosfer Bumi!
+      ASR  : Kita menambu segaris karman di ketinggian 100 km. Batas resmi berakhirnya atmosferi bumi.
+
+[#09] Scene 02 | Mia (BARU) | Src:  21.30s- 30.39s ( 9.08s) | Vid:  54.38s- 63.46s | Score: 1.00 | Cut dB: (-78.2, -77.0)
+      File : audio/segments/scene_02/s02_09_mia.wav
+      Teks : Di ruang hampa ini suara nggak bisa merambat, dan dua logam polos yang nempel bisa menyatu sendiri alias Cold Welding!
+      ASR  : Di ruang hampa ini suara nggak bisa merambat. Dan dua logam polos yang nempel bisa menyatu sendiri, alias cold welding.
+
+[#10] Scene 03 | Leo (ASLI) | Src:  32.69s- 36.23s ( 3.54s) | Vid:  63.46s- 67.00s | Score: 1.00 | Cut dB: (-82.9, -82.6)
+      File : audio/segments/scene_03/s03_10_leo.wav
+      Teks : Kita mulai dari sang bos besar: Matahari!
+      ASR  : Kita mulai dari sang bos besar, Matahari.
+
+[#11] Scene 03 | Mia (ASLI) | Src:  30.48s- 38.70s ( 8.21s) | Vid:  67.00s- 75.21s | Score: 0.99 | Cut dB: (-71.4, -73.6)
+      File : audio/segments/scene_03/s03_11_mia.wav
+      Teks : Tahu nggak? Ukuran Matahari itu sangat masif sampai-sampai 1 JUTA planet seukuran Bumi bisa muat di dalamnya!
+      ASR  : Tahu nggak, ukuran matahari itu sangat masif. Sampai -sampai 1 juta planet seukuran bumi bisa muat didalamnya.
+
+[#12] Scene 03 | Leo (BARU) | Src:  36.38s- 45.50s ( 9.12s) | Vid:  75.21s- 84.33s | Score: 0.99 | Cut dB: (-81.3, -83.6)
+      File : audio/segments/scene_03/s03_12_leo.wav
+      Teks : Setiap detiknya, inti Matahari membakar 600 juta ton hidrogen dan mengubah 4 juta ton massa menjadi energi murni!
+      ASR  : Setiap detiknya, inti matahari membakar 600 juta ton hidrogen dan mengubah 4 juta ton masa menjadi energi murni.
+
+[#13] Scene 03 | Mia (BARU) | Src:  38.82s- 48.76s ( 9.94s) | Vid:  84.33s- 94.27s | Score: 1.00 | Cut dB: (-73.0, -75.8)
+      File : audio/segments/scene_03/s03_13_mia.wav
+      Teks : Tapi ini yang paling gila: cahaya Matahari yang menyentuh wajahmu hari ini sebenarnya lahir di inti Matahari 100.000 tahun lalu!
+      ASR  : Tapi ini yang paling gila. Cahaya matahari yang menyentuh wajahmu hari ini sebenarnya lahir diinti matahari 100 .000 tahun lalu.
+
+[#14] Scene 03 | Leo (BARU) | Src:  45.50s- 54.04s ( 8.54s) | Vid:  94.27s-102.81s | Score: 0.93 | Cut dB: (-83.6, -67.3)
+      File : audio/segments/scene_03/s03_14_leo.wav
+      Teks : Yap! Foton butuh seratus ribu tahun buat keluar dari inti yang padat, tapi begitu lepas ke angkasa cuma butuh 8 menit 20 detik buat sampai ke Bumi!
+      ASR  : Yup, foton butuh 100 .000 tahun buat keluar dari inti yang padat, tapi begitu lepas ke angkasa, cuma butuh 8 menit 20 detik buat sampai ke bumi.
+
+[#15] Scene 04 | Leo (ASLI) | Src:  54.04s- 60.15s ( 6.11s) | Vid: 102.81s-108.91s | Score: 0.95 | Cut dB: (-67.3, -70.2)
+      File : audio/segments/scene_04/s04_15_leo.wav
+      Teks : Ini Merkurius, si pelari cepat. Satu tahun di sini cuma butuh 88 hari Bumi!
+      ASR  : Ini Mercurius, si pelari cepat. 1 tahun di sini, cuma butuh 88 hari bumi.
+
+[#16] Scene 04 | Mia (BARU) | Src:  48.91s- 58.06s ( 9.15s) | Vid: 108.91s-118.06s | Score: 0.97 | Cut dB: (-76.5, -75.3)
+      File : audio/segments/scene_04/s04_16_mia.wav
+      Teks : Uniknya, karena inti besinya mendingin, Merkurius terus menyusut dan keriput! Diameternya sudah mengecil lebih dari 14 kilometer!
+      ASR  : Uniknya karena inti besinya mendingin, merkurius terus menyusut dan keriput. Diameternya sudah mengecil lebih dari 14 km.
+
+[#17] Scene 04 | Leo (BARU) | Src:  60.15s- 67.28s ( 7.14s) | Vid: 118.06s-125.20s | Score: 0.97 | Cut dB: (-70.2, -79.3)
+      File : audio/segments/scene_04/s04_17_leo.wav
+      Teks : Dan meski dekat Matahari, kawah kutub Merkurius yang nggak pernah kena sinar matahari justru menyimpan miliaran ton es abadi!
+      ASR  : Dan meski dekat matahari, kawak kutup Mercurius yang gak pernah kena sinar matahari justru menyimpan miliaran ton es abadi.
+
+[#18] Scene 04 | Mia (ASLI) | Src:  58.48s- 68.47s ( 9.98s) | Vid: 125.20s-135.19s | Score: 0.99 | Cut dB: (-73.3, -73.9)
+      File : audio/segments/scene_04/s04_18_mia.wav
+      Teks : Tapi jangan salah! Biarpun Merkurius paling dekat, Venus adalah planet paling panas berkat efek rumah kaca ekstrem yang bisa melelehkan logam timah!
+      ASR  : Tapi jangan salah biarpun merkurius paling dekat, Venus adalah planet paling panas, berkat efek rumah kaca ekstrim yang bisa melelehkan logam timah.
+
+[#19] Scene 04 | Leo (BARU) | Src:  67.28s- 78.41s (11.12s) | Vid: 135.19s-146.31s | Score: 0.96 | Cut dB: (-79.4, -82.5)
+      File : audio/segments/scene_04/s04_19_leo.wav
+      Teks : Di Venus, putaran porosnya lambat banget dan terbalik! Satu hari di Venus itu 243 hari Bumi, lebih lama daripada satu tahunnya yang cuma 225 hari!
+      ASR  : Di Venus, putaran porosnya lambat banget dan terbalik. 1 hari di Venus itu 243 hari bumi, lebih lama daripada 1 tahunnya, yang cuma 225 hari.
+
+[#20] Scene 04 | Mia (BARU) | Src:  68.60s- 77.21s ( 8.61s) | Vid: 146.31s-154.93s | Score: 0.99 | Cut dB: (-73.4, -74.4)
+      File : audio/segments/scene_04/s04_20_mia.wav
+      Teks : Belum cukup ekstrem? Awan Venus menurunkan hujan asam sulfat, dan puncak pegunungannya diselimuti salju dari logam timbal dan bismut!
+      ASR  : Belum cukup ekstrim, awan Venus menurunkan hujan asam sulfat dan puncak pegunungannya diselimuti salju dari logam timbal dan bismut.
+
+[#21] Scene 05 | Leo (ASLI) | Src:  78.41s- 84.03s ( 5.62s) | Vid: 154.93s-160.54s | Score: 0.98 | Cut dB: (-82.5, -76.7)
+      File : audio/segments/scene_05/s05_21_leo.wav
+      Teks : Bumi kita tercinta adalah satu-satunya planet yang tidak dinamai dari nama dewa-dewi mitologi!
+      ASR  : Bumi kita tercinta adalah satu -satunya planet yang tidak dinamai dari nama dewa -dewey mitologi.
+
+[#22] Scene 05 | Mia (BARU) | Src:  78.04s- 87.22s ( 9.19s) | Vid: 160.54s-169.72s | Score: 0.94 | Cut dB: (-75.2, -78.6)
+      File : audio/segments/scene_05/s05_22_mia.wav
+      Teks : Dan Bumi itu nggak bulat sempurna lho! Putaran porosnya bikin garis khatulistiwa menggembung 43 kilometer lebih lebar dibanding kutubnya!
+      ASR  : Dan bumi itu nggak bulat sempurna loh, putaran polosnya bikin garis katul istiwa menggembung 43 km lebih lebar dibanding kutupnya.
+
+[#23] Scene 05 | Leo (BARU) | Src:  84.03s- 93.41s ( 9.38s) | Vid: 169.72s-179.10s | Score: 0.99 | Cut dB: (-76.8, -79.6)
+      File : audio/segments/scene_05/s05_23_leo.wav
+      Teks : Apalagi 4,5 miliar tahun lalu, Bumi pernah ditabrak planet seukuran Mars bernama Theia, yang serpihannya sempat jadi cincin sebelum menyatu jadi Bulan!
+      ASR  : Apalagi 4 .5 miliar tahun lalu, bumi pernah ditabrak planet seukuran Mars bernama Tea, yang serpihannya sempat jadi cincin, sebelum menyatuh jadi bulan.
+
+[#24] Scene 05 | Mia (ASLI) | Src:  87.70s- 92.91s ( 5.21s) | Vid: 179.10s-184.31s | Score: 1.00 | Cut dB: (-71.6, -71.2)
+      File : audio/segments/scene_05/s05_24_mia.wav
+      Teks : Lalu geser ke Mars. Di planet merah ini ada gunung berapi Olympus Mons...
+      ASR  : Lalu geser ke Mars. Di planet merah ini ada gunung berapi Olympus Mons.
+
+[#25] Scene 05 | Leo (ASLI) | Src:  93.57s- 98.66s ( 5.09s) | Vid: 184.31s-189.40s | Score: 0.91 | Cut dB: (-74.6, -90.4)
+      File : audio/segments/scene_05/s05_25_leo.wav
+      Teks : ...yang tingginya tiga kali lipat dari Gunung Everest! Pendaki pasti menangis melihat ini.
+      ASR  : Yang tingginya 3x lipat dari gunuh Everest. Pendaki pasti menangis melihat ini.
+
+[#26] Scene 05 | Mia (BARU) | Src:  92.99s-102.20s ( 9.21s) | Vid: 189.40s-198.61s | Score: 0.99 | Cut dB: (-74.8, -75.7)
+      File : audio/segments/scene_05/s05_26_mia.wav
+      Teks : Saking lebarnya—seukuran negara Prancis—kalau kamu berdiri di puncaknya, kamu nggak bakal sadar lagi di atas gunung karena lerengnya tertutup lengkungan planet!
+      ASR  : Saking lebarnya, seukuran negara Perancis, kalau kamu berdiri di puncaknya, kamu nggak bakal sadar lagi di atas gunung karena lerenya tertutup lengkungan planet.
+
+[#27] Scene 05 | Leo (BARU) | Src:  98.78s-107.22s ( 8.44s) | Vid: 198.61s-207.05s | Score: 0.96 | Cut dB: (-87.0, -84.7)
+      File : audio/segments/scene_05/s05_27_leo.wav
+      Teks : Satu lagi rahasia Mars: langit siangnya memang merah berdebu, tapi saat matahari terbenam, langit senja di Mars justru berwarna BIRU!
+      ASR  : 1 lagi rasiya Mars. Langit siangnya memang merah berdebu, tapi saat matahari terbenam, langit senjadi Mars justru berwarna biru.
+
+[#28] Scene 06 | Mia (ASLI) | Src: 102.72s-105.33s ( 2.60s) | Vid: 207.05s-209.66s | Score: 0.99 | Cut dB: (-76.7, -73.9)
+      File : audio/segments/scene_06/s06_28_mia.wav
+      Teks : Masuk ke zona raksasa gas! Ini Jupiter.
+      ASR  : Masuk ke zona Raksasagas, ini Jupiter.
+
+[#29] Scene 06 | Leo (ASLI) | Src: 107.22s-117.28s (10.05s) | Vid: 209.66s-219.71s | Score: 1.00 | Cut dB: (-84.7, -88.8)
+      File : audio/segments/scene_06/s06_29_leo.wav
+      Teks : Kalian lihat titik merah raksasa itu? Itu bukan jerawat, melainkan badai berkecepatan tinggi yang ukurannya lebih besar dari Bumi dan sudah badai selama ratusan tahun!
+      ASR  : Kalian lihat titik merah raksasa itu? Itu bukan jerawat, melainkan badai berkecepatan tinggi yang ukurannya lebih besar dari bumi dan sudah badai selama ratusan tahun.
+
+[#30] Scene 06 | Mia (BARU) | Src: 106.08s-116.22s (10.13s) | Vid: 219.71s-229.84s | Score: 0.98 | Cut dB: (-72.1, -78.5)
+      File : audio/segments/scene_06/s06_30_mia.wav
+      Teks : Fakta langkanya: Jupiter itu punya hari terpendek di tata surya! Meski badannya raksasa, dia berputar super ngebut cuma dalam 9 jam 55 menit!
+      ASR  : Faktal angkanya, Jupiter itu punya hari terpendek di Tata Suria. Meski badannya raksasa, dia berputar super ngebut, cuma dalam 9 jam 55 menit.
+
+[#31] Scene 06 | Leo (BARU) | Src: 117.28s-128.50s (11.23s) | Vid: 229.84s-241.07s | Score: 0.97 | Cut dB: (-88.8, -90.6)
+      File : audio/segments/scene_06/s06_31_leo.wav
+      Teks : Di kedalaman atmosfernya, tekanan ekstrem mengubah gas hidrogen menjadi samudra hidrogen cair metalik yang menghasilkan medan magnet terbesar di tata surya!
+      ASR  : Di kedalaman atmosfernya, tekanan ekstrim mengubahgas hidrogen menjadi samudra hidrogen cair metallic, yang menghasilkan medan magnet terbesar di Tata Suria.
+
+[#32] Scene 06 | Mia (BARU) | Src: 116.22s-124.38s ( 8.16s) | Vid: 241.07s-249.24s | Score: 0.99 | Cut dB: (-78.5, -75.4)
+      File : audio/segments/scene_06/s06_32_mia.wav
+      Teks : Dan petir raksasa Jupiter membakar gas metana jadi jelaga karbon yang saat jatuh ke bawah berubah menjadi hujan berlian asli!
+      ASR  : Dan petir raksasa Jupiter membakar gas metana jadi jelaga karbon, yang saat jatuh ke bawah berubah menjadi hujan merlian asli.
+
+[#33] Scene 07 | Mia (ASLI) | Src: 125.00s-131.02s ( 6.02s) | Vid: 249.24s-255.25s | Score: 0.97 | Cut dB: (-72.0, -74.5)
+      File : audio/segments/scene_07/s07_33_mia.wav
+      Teks : Bicara soal fashion, Saturnus juaranya! Tapi cincin cantiknya itu tidak padat lho.
+      ASR  : Bicara soal fashion, satu urnus juaranya. Tapi, cincin cantiknya itu tidak padat loh.
+
+[#34] Scene 07 | Leo (ASLI) | Src: 129.00s-138.87s ( 9.87s) | Vid: 255.25s-265.12s | Score: 1.00 | Cut dB: (-80.9, -78.1)
+      File : audio/segments/scene_07/s07_34_leo.wav
+      Teks : Cincin itu sebenarnya adalah kumpulan miliaran bongkahan es dan batu angkasa yang melayang mengelilingi planetnya dengan kecepatan peluru.
+      ASR  : Cincin itu sebenarnya adalah kumpulan miliaran bongkahan S dan batu angkasa yang melayang mengelilingi planetnya dengan kecepatan peluru.
+
+[#35] Scene 07 | Mia (BARU) | Src: 131.02s-146.00s (14.97s) | Vid: 265.12s-280.10s | Score: 0.94 | Cut dB: (-74.5, -64.1)
+      File : audio/segments/scene_07/s07_35_mia.wav
+      Teks : Yang bikin melongo: walaupun lebar cincinnya 282.000 kilometer, tebal rata-ratanya cuma 10 meter! Kalau diperkecil seukuran kertas HVS, cincin ini sepuluh ribu kali lebih tipis dari kertas!
+      ASR  : Yang bikin melongok, walaupun lebar cincinnya 282 .000 km, tebal rata -ratanya cuma 10 meter. Kalau diperkecil seukuran kertas hafe S, cincin ini 10 ribu kali lebih tipis dari kertas.
+
+[#36] Scene 07 | Leo (BARU) | Src: 138.92s-149.06s (10.14s) | Vid: 280.10s-290.24s | Score: 0.98 | Cut dB: (-79.1, -79.7)
+      File : audio/segments/scene_07/s07_36_leo.wav
+      Teks : Selain itu, Saturnus adalah satu-satunya planet yang massa jenisnya lebih ringan dari air! Kalau ada kolam raksasa, Saturnus bakal mengapung!
+      ASR  : Selain itu, Saturnus adalah satu -satunya planet yang masa jenisnya lebih ringan dari air. Kalau ada kolang meraksasa, Saturnus bakal mengapung.
+
+[#37] Scene 07 | Mia (BARU) | Src: 146.02s-156.60s (10.58s) | Vid: 290.24s-300.82s | Score: 0.95 | Cut dB: (-64.0, -66.7)
+      File : audio/segments/scene_07/s07_37_mia.wav
+      Teks : Dan kalau kamu intip kutub utaranya dari atas, ada badai jet stream berbentuk Segi Enam sempurna yang lebarnya sanggup menelan dua Bumi!
+      ASR  : Dan kalau kamu intip kutup utaranya dari atas, ada badai jet stream berbentuk segi 6 sempurna, yang lebarnya sangkup menelan 2 bumi.
+
+[#38] Scene 08 | Mia (ASLI) | Src: 157.09s-163.41s ( 6.32s) | Vid: 300.82s-307.14s | Score: 0.99 | Cut dB: (-65.8, -68.5)
+      File : audio/segments/scene_08/s08_38_mia.wav
+      Teks : Uranus adalah planet paling nyeleneh karena dia berputar secara miring alias tiduran!
+      ASR  : Uranus adalah planet paling ngeleneh, karena dia berputar secara miring, alias tiduran.
+
+[#39] Scene 08 | Leo (BARU) | Src: 149.07s-164.81s (15.74s) | Vid: 307.14s-322.88s | Score: 0.99 | Cut dB: (-78.2, -68.7)
+      File : audio/segments/scene_08/s08_39_leo.wav
+      Teks : Gara-gara menggelinding miring, satu kutub Uranus mengalami siang nonstop selama 42 tahun Bumi, lalu malam gelap gulita selama 42 tahun berikutnya! Dia juga planet terdingin, minus 224 derajat Celcius!
+      ASR  : Gara -gara menggelinding miring, satu kutup Uranus mengalami siang non -stop selama 42 tahun bumi, lalu malam gulap gulita selama 42 tahun berikutnya. Dia juga planet terdingin, minus 224 derajat celcius.
+
+[#40] Scene 08 | Leo (ASLI) | Src: 164.81s-174.21s ( 9.39s) | Vid: 322.88s-332.27s | Score: 0.98 | Cut dB: (-68.7, -74.8)
+      File : audio/segments/scene_08/s08_40_leo.wav
+      Teks : Dan di ujung sana ada Neptunus, planet paling berangin dengan kecepatan angin mematikan hingga 2.000 km/jam!
+      ASR  : Dan di ujung sana, ada neptunus, planet paling berangin dengan kecepatan angin mematikan hingga 2 .000 km per jam.
+
+[#41] Scene 08 | Mia (BARU) | Src: 163.83s-179.33s (15.50s) | Vid: 332.27s-347.77s | Score: 0.97 | Cut dB: (-61.3, -65.5)
+      File : audio/segments/scene_08/s08_41_mia.wav
+      Teks : Saking jauhnya, satu tahun di Neptunus setara 165 tahun Bumi! Sejak ditemukan tahun 1846, Neptunus baru menyelesaikan satu putaran penuh pertamanya pada tahun 2011!
+      ASR  : Saking jauhnya, 1 tahun di neptunus setara 165 tahun bumi. Sejak ditemukan tahun 1846, neptunus baru menyelesaikan 1 putaran penuh pertamanya pada tahun 2011.
+
+[#42] Scene 09 | Mia (ASLI) | Src: 179.33s-182.28s ( 2.94s) | Vid: 347.77s-350.72s | Score: 0.95 | Cut dB: (-65.4, -68.3)
+      File : audio/segments/scene_09/s09_42_mia.wav
+      Teks : Itu dia tur kilat tata surya kita!
+      ASR  : Itu dia turkila Tata Suryakita.
+
+[#43] Scene 09 | Mia (BARU) | Src: 182.28s-189.08s ( 6.80s) | Vid: 350.72s-357.52s | Score: 0.94 | Cut dB: (-68.3, -73.0)
+      File : audio/segments/scene_09/s09_43_mia.wav
+      Teks : Dari foton berumur seratus ribu tahun, sunset biru di Mars, sampai hujan berlian di Jupiter!
+      ASR  : Dari foton berumur 100 ribu tahun, sunset biru di Mars sampai hujan berlian di Jupiter.
+
+[#44] Scene 09 | Leo (ASLI) | Src: 174.21s-179.86s ( 5.66s) | Vid: 357.52s-363.18s | Score: 0.98 | Cut dB: (-74.8, -83.0)
+      File : audio/segments/scene_09/s09_44_leo.wav
+      Teks : Fakta planet mana yang menurutmu paling gila? Tulis di kolom komentar, ya! Catch you later!
+      ASR  : Fakta planet mana yang menarutmu paling gila? Tulis di kolam komentar ya. Catch you later.

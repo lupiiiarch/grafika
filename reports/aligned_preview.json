@@ -1,0 +1,6037 @@
+{
+  "leo": [
+    {
+      "index": 1,
+      "scene": 1,
+      "script_time_start": "00:02",
+      "script_time_end": "00:06",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Pernah kepikiran seberapa ekstremnya tata surya kita?",
+      "raw_start": 0.0,
+      "raw_end": 3.5,
+      "duration": 3.5,
+      "match_score": 0.962,
+      "asr_text": "Pernah kepikiran, seberapa ekstrimnya Tata Suria kita?",
+      "words": [
+        {
+          "tok": "pernah",
+          "raw": "Pernah",
+          "start": 0.0,
+          "end": 0.52,
+          "prob": 0.856
+        },
+        {
+          "tok": "kepikiran",
+          "raw": "kepikiran,",
+          "start": 0.52,
+          "end": 1.12,
+          "prob": 0.98
+        },
+        {
+          "tok": "seberapa",
+          "raw": "seberapa",
+          "start": 1.54,
+          "end": 1.94,
+          "prob": 0.965
+        },
+        {
+          "tok": "ekstrimnya",
+          "raw": "ekstrimnya",
+          "start": 1.94,
+          "end": 2.6,
+          "prob": 0.963
+        },
+        {
+          "tok": "tata",
+          "raw": "Tata",
+          "start": 2.6,
+          "end": 2.88,
+          "prob": 0.76
+        },
+        {
+          "tok": "suria",
+          "raw": "Suria",
+          "start": 2.88,
+          "end": 3.18,
+          "prob": 0.747
+        },
+        {
+          "tok": "kita",
+          "raw": "kita?",
+          "start": 3.18,
+          "end": 3.5,
+          "prob": 0.912
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "scene": 1,
+      "script_time_start": "00:11",
+      "script_time_end": "00:18",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Fakta pembuka yang jarang orang tahu: 99,86 persen massa seluruh tata surya itu cuma Matahari seorang diri!",
+      "raw_start": 4.28,
+      "raw_end": 14.86,
+      "duration": 10.58,
+      "match_score": 0.986,
+      "asr_text": "Fakta pembuka yang jarang orang tahu, 99 ,86 persen masa seluruh Tata Suria itu cuma matahari seorang diri.",
+      "words": [
+        {
+          "tok": "fakta",
+          "raw": "Fakta",
+          "start": 4.28,
+          "end": 4.68,
+          "prob": 0.889
+        },
+        {
+          "tok": "pembuka",
+          "raw": "pembuka",
+          "start": 4.68,
+          "end": 5.1,
+          "prob": 0.939
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 5.1,
+          "end": 5.3,
+          "prob": 0.994
+        },
+        {
+          "tok": "jarang",
+          "raw": "jarang",
+          "start": 5.3,
+          "end": 5.56,
+          "prob": 0.993
+        },
+        {
+          "tok": "orang",
+          "raw": "orang",
+          "start": 5.56,
+          "end": 5.74,
+          "prob": 0.997
+        },
+        {
+          "tok": "tahu",
+          "raw": "tahu,",
+          "start": 5.74,
+          "end": 6.14,
+          "prob": 0.87
+        },
+        {
+          "tok": "99",
+          "raw": "99",
+          "start": 6.7,
+          "end": 7.32,
+          "prob": 0.376
+        },
+        {
+          "tok": "86",
+          "raw": ",86",
+          "start": 7.32,
+          "end": 9.48,
+          "prob": 0.924
+        },
+        {
+          "tok": "persen",
+          "raw": "persen",
+          "start": 9.48,
+          "end": 9.92,
+          "prob": 0.707
+        },
+        {
+          "tok": "masa",
+          "raw": "masa",
+          "start": 9.92,
+          "end": 10.2,
+          "prob": 0.981
+        },
+        {
+          "tok": "seluruh",
+          "raw": "seluruh",
+          "start": 10.2,
+          "end": 11.34,
+          "prob": 0.987
+        },
+        {
+          "tok": "tata",
+          "raw": "Tata",
+          "start": 11.34,
+          "end": 11.56,
+          "prob": 0.998
+        },
+        {
+          "tok": "suria",
+          "raw": "Suria",
+          "start": 11.56,
+          "end": 12.1,
+          "prob": 0.98
+        },
+        {
+          "tok": "itu",
+          "raw": "itu",
+          "start": 12.1,
+          "end": 12.66,
+          "prob": 0.536
+        },
+        {
+          "tok": "cuma",
+          "raw": "cuma",
+          "start": 12.66,
+          "end": 12.96,
+          "prob": 0.954
+        },
+        {
+          "tok": "matahari",
+          "raw": "matahari",
+          "start": 12.96,
+          "end": 13.5,
+          "prob": 0.858
+        },
+        {
+          "tok": "seorang",
+          "raw": "seorang",
+          "start": 13.5,
+          "end": 13.76,
+          "prob": 0.996
+        },
+        {
+          "tok": "diri",
+          "raw": "diri.",
+          "start": 13.76,
+          "end": 14.86,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "scene": 1,
+      "script_time_start": "00:24",
+      "script_time_end": "00:30",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Apalagi sekarang seluruh tata surya kita sedang ngebut mengelilingi galaksi Bima Sakti dengan kecepatan 828.000 kilometer per jam!",
+      "raw_start": 14.88,
+      "raw_end": 24.78,
+      "duration": 9.9,
+      "match_score": 0.96,
+      "asr_text": "Apalagi sekarang, seluruh Tata Suria kita sedang ngebut mengelilingi galaksi BIMASakti dengan kecepatan 828 .000 km per jam.",
+      "words": [
+        {
+          "tok": "apalagi",
+          "raw": "Apalagi",
+          "start": 14.88,
+          "end": 15.44,
+          "prob": 0.991
+        },
+        {
+          "tok": "sekarang",
+          "raw": "sekarang,",
+          "start": 15.44,
+          "end": 15.88,
+          "prob": 0.981
+        },
+        {
+          "tok": "seluruh",
+          "raw": "seluruh",
+          "start": 16.44,
+          "end": 16.74,
+          "prob": 0.987
+        },
+        {
+          "tok": "tata",
+          "raw": "Tata",
+          "start": 16.74,
+          "end": 16.92,
+          "prob": 0.996
+        },
+        {
+          "tok": "suria",
+          "raw": "Suria",
+          "start": 16.92,
+          "end": 17.28,
+          "prob": 0.99
+        },
+        {
+          "tok": "kita",
+          "raw": "kita",
+          "start": 17.28,
+          "end": 17.66,
+          "prob": 0.998
+        },
+        {
+          "tok": "sedang",
+          "raw": "sedang",
+          "start": 17.66,
+          "end": 18.2,
+          "prob": 0.973
+        },
+        {
+          "tok": "ngebut",
+          "raw": "ngebut",
+          "start": 18.2,
+          "end": 18.52,
+          "prob": 0.839
+        },
+        {
+          "tok": "mengelilingi",
+          "raw": "mengelilingi",
+          "start": 18.52,
+          "end": 19.18,
+          "prob": 0.879
+        },
+        {
+          "tok": "galaksi",
+          "raw": "galaksi",
+          "start": 19.18,
+          "end": 19.5,
+          "prob": 0.781
+        },
+        {
+          "tok": "bimasakti",
+          "raw": "BIMASakti",
+          "start": 19.5,
+          "end": 20.48,
+          "prob": 0.627
+        },
+        {
+          "tok": "dengan",
+          "raw": "dengan",
+          "start": 20.48,
+          "end": 20.64,
+          "prob": 0.94
+        },
+        {
+          "tok": "kecepatan",
+          "raw": "kecepatan",
+          "start": 20.64,
+          "end": 21.44,
+          "prob": 0.989
+        },
+        {
+          "tok": "828",
+          "raw": "828",
+          "start": 21.44,
+          "end": 22.96,
+          "prob": 0.948
+        },
+        {
+          "tok": "000",
+          "raw": ".000",
+          "start": 22.96,
+          "end": 23.76,
+          "prob": 0.754
+        },
+        {
+          "tok": "km",
+          "raw": "km",
+          "start": 23.76,
+          "end": 24.08,
+          "prob": 0.818
+        },
+        {
+          "tok": "per",
+          "raw": "per",
+          "start": 24.08,
+          "end": 24.42,
+          "prob": 0.03
+        },
+        {
+          "tok": "jam",
+          "raw": "jam.",
+          "start": 24.42,
+          "end": 24.78,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "scene": 2,
+      "script_time_start": "00:30",
+      "script_time_end": "00:32",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Baju astronot siap!",
+      "raw_start": 25.42,
+      "raw_end": 26.62,
+      "duration": 1.2,
+      "match_score": 1.0,
+      "asr_text": "Baju astronot, siap!",
+      "words": [
+        {
+          "tok": "baju",
+          "raw": "Baju",
+          "start": 25.42,
+          "end": 25.66,
+          "prob": 0.877
+        },
+        {
+          "tok": "astronot",
+          "raw": "astronot,",
+          "start": 25.66,
+          "end": 26.12,
+          "prob": 0.638
+        },
+        {
+          "tok": "siap",
+          "raw": "siap!",
+          "start": 26.4,
+          "end": 26.62,
+          "prob": 0.978
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "scene": 2,
+      "script_time_start": "00:36",
+      "script_time_end": "00:41",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Kita menembus Garis Kármán di ketinggian 100 kilometer, batas resmi berakhirnya atmosfer Bumi!",
+      "raw_start": 27.18,
+      "raw_end": 32.4,
+      "duration": 5.22,
+      "match_score": 0.905,
+      "asr_text": "Kita menambu segaris karman di ketinggian 100 km. Batas resmi berakhirnya atmosferi bumi.",
+      "words": [
+        {
+          "tok": "kita",
+          "raw": "Kita",
+          "start": 27.18,
+          "end": 27.54,
+          "prob": 0.789
+        },
+        {
+          "tok": "menambu",
+          "raw": "menambu",
+          "start": 27.54,
+          "end": 27.98,
+          "prob": 0.655
+        },
+        {
+          "tok": "segaris",
+          "raw": "segaris",
+          "start": 27.98,
+          "end": 28.34,
+          "prob": 0.88
+        },
+        {
+          "tok": "karman",
+          "raw": "karman",
+          "start": 28.34,
+          "end": 28.7,
+          "prob": 0.626
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 28.7,
+          "end": 28.9,
+          "prob": 0.993
+        },
+        {
+          "tok": "ketinggian",
+          "raw": "ketinggian",
+          "start": 28.9,
+          "end": 29.28,
+          "prob": 0.878
+        },
+        {
+          "tok": "100",
+          "raw": "100",
+          "start": 29.28,
+          "end": 29.54,
+          "prob": 0.992
+        },
+        {
+          "tok": "km",
+          "raw": "km.",
+          "start": 29.54,
+          "end": 30.04,
+          "prob": 0.679
+        },
+        {
+          "tok": "batas",
+          "raw": "Batas",
+          "start": 30.54,
+          "end": 30.92,
+          "prob": 0.925
+        },
+        {
+          "tok": "resmi",
+          "raw": "resmi",
+          "start": 30.92,
+          "end": 31.16,
+          "prob": 0.965
+        },
+        {
+          "tok": "berakhirnya",
+          "raw": "berakhirnya",
+          "start": 31.16,
+          "end": 31.62,
+          "prob": 0.887
+        },
+        {
+          "tok": "atmosferi",
+          "raw": "atmosferi",
+          "start": 31.62,
+          "end": 32.12,
+          "prob": 0.674
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi.",
+          "start": 32.12,
+          "end": 32.4,
+          "prob": 0.932
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "scene": 3,
+      "script_time_start": "00:45",
+      "script_time_end": "00:49",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Kita mulai dari sang bos besar: Matahari!",
+      "raw_start": 33.04,
+      "raw_end": 35.9,
+      "duration": 2.86,
+      "match_score": 1.0,
+      "asr_text": "Kita mulai dari sang bos besar, Matahari.",
+      "words": [
+        {
+          "tok": "kita",
+          "raw": "Kita",
+          "start": 33.04,
+          "end": 33.4,
+          "prob": 0.994
+        },
+        {
+          "tok": "mulai",
+          "raw": "mulai",
+          "start": 33.4,
+          "end": 33.82,
+          "prob": 0.996
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 33.82,
+          "end": 34.04,
+          "prob": 0.995
+        },
+        {
+          "tok": "sang",
+          "raw": "sang",
+          "start": 34.04,
+          "end": 34.28,
+          "prob": 0.691
+        },
+        {
+          "tok": "bos",
+          "raw": "bos",
+          "start": 34.28,
+          "end": 34.46,
+          "prob": 0.59
+        },
+        {
+          "tok": "besar",
+          "raw": "besar,",
+          "start": 34.46,
+          "end": 34.82,
+          "prob": 0.995
+        },
+        {
+          "tok": "matahari",
+          "raw": "Matahari.",
+          "start": 35.44,
+          "end": 35.9,
+          "prob": 0.701
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "scene": 3,
+      "script_time_start": "00:57",
+      "script_time_end": "01:05",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Setiap detiknya, inti Matahari membakar 600 juta ton hidrogen dan mengubah 4 juta ton massa menjadi energi murni!",
+      "raw_start": 36.68,
+      "raw_end": 45.26,
+      "duration": 8.58,
+      "match_score": 0.995,
+      "asr_text": "Setiap detiknya, inti matahari membakar 600 juta ton hidrogen dan mengubah 4 juta ton masa menjadi energi murni.",
+      "words": [
+        {
+          "tok": "setiap",
+          "raw": "Setiap",
+          "start": 36.68,
+          "end": 37.16,
+          "prob": 0.99
+        },
+        {
+          "tok": "detiknya",
+          "raw": "detiknya,",
+          "start": 37.16,
+          "end": 37.64,
+          "prob": 0.992
+        },
+        {
+          "tok": "inti",
+          "raw": "inti",
+          "start": 37.96,
+          "end": 38.16,
+          "prob": 0.798
+        },
+        {
+          "tok": "matahari",
+          "raw": "matahari",
+          "start": 38.16,
+          "end": 38.66,
+          "prob": 0.909
+        },
+        {
+          "tok": "membakar",
+          "raw": "membakar",
+          "start": 38.66,
+          "end": 39.22,
+          "prob": 0.702
+        },
+        {
+          "tok": "600",
+          "raw": "600",
+          "start": 39.22,
+          "end": 39.74,
+          "prob": 0.874
+        },
+        {
+          "tok": "juta",
+          "raw": "juta",
+          "start": 39.74,
+          "end": 40.72,
+          "prob": 0.928
+        },
+        {
+          "tok": "ton",
+          "raw": "ton",
+          "start": 40.72,
+          "end": 40.92,
+          "prob": 0.876
+        },
+        {
+          "tok": "hidrogen",
+          "raw": "hidrogen",
+          "start": 40.92,
+          "end": 41.46,
+          "prob": 0.612
+        },
+        {
+          "tok": "dan",
+          "raw": "dan",
+          "start": 41.46,
+          "end": 42.1,
+          "prob": 0.567
+        },
+        {
+          "tok": "mengubah",
+          "raw": "mengubah",
+          "start": 42.1,
+          "end": 42.64,
+          "prob": 0.988
+        },
+        {
+          "tok": "4",
+          "raw": "4",
+          "start": 42.64,
+          "end": 43.08,
+          "prob": 0.974
+        },
+        {
+          "tok": "juta",
+          "raw": "juta",
+          "start": 43.08,
+          "end": 43.36,
+          "prob": 0.997
+        },
+        {
+          "tok": "ton",
+          "raw": "ton",
+          "start": 43.36,
+          "end": 43.56,
+          "prob": 0.948
+        },
+        {
+          "tok": "masa",
+          "raw": "masa",
+          "start": 43.56,
+          "end": 43.92,
+          "prob": 0.946
+        },
+        {
+          "tok": "menjadi",
+          "raw": "menjadi",
+          "start": 43.92,
+          "end": 44.4,
+          "prob": 0.991
+        },
+        {
+          "tok": "energi",
+          "raw": "energi",
+          "start": 44.4,
+          "end": 44.9,
+          "prob": 0.958
+        },
+        {
+          "tok": "murni",
+          "raw": "murni.",
+          "start": 44.9,
+          "end": 45.26,
+          "prob": 0.876
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "scene": 3,
+      "script_time_start": "01:13",
+      "script_time_end": "01:20",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Yap! Foton butuh seratus ribu tahun buat keluar dari inti yang padat, tapi begitu lepas ke angkasa cuma butuh 8 menit 20 detik buat sampai ke Bumi!",
+      "raw_start": 45.68,
+      "raw_end": 54.0,
+      "duration": 8.32,
+      "match_score": 0.933,
+      "asr_text": "Yup, foton butuh 100 .000 tahun buat keluar dari inti yang padat, tapi begitu lepas ke angkasa, cuma butuh 8 menit 20 detik buat sampai ke bumi.",
+      "words": [
+        {
+          "tok": "yup",
+          "raw": "Yup,",
+          "start": 45.68,
+          "end": 45.86,
+          "prob": 0.364
+        },
+        {
+          "tok": "foton",
+          "raw": "foton",
+          "start": 46.38,
+          "end": 46.56,
+          "prob": 0.835
+        },
+        {
+          "tok": "butuh",
+          "raw": "butuh",
+          "start": 46.56,
+          "end": 46.76,
+          "prob": 0.939
+        },
+        {
+          "tok": "100",
+          "raw": "100",
+          "start": 46.76,
+          "end": 46.92,
+          "prob": 0.941
+        },
+        {
+          "tok": "000",
+          "raw": ".000",
+          "start": 46.92,
+          "end": 47.28,
+          "prob": 0.57
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 47.28,
+          "end": 47.54,
+          "prob": 0.99
+        },
+        {
+          "tok": "buat",
+          "raw": "buat",
+          "start": 47.54,
+          "end": 47.82,
+          "prob": 0.972
+        },
+        {
+          "tok": "keluar",
+          "raw": "keluar",
+          "start": 47.82,
+          "end": 48.08,
+          "prob": 0.985
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 48.08,
+          "end": 48.32,
+          "prob": 0.992
+        },
+        {
+          "tok": "inti",
+          "raw": "inti",
+          "start": 48.32,
+          "end": 48.66,
+          "prob": 0.981
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 48.66,
+          "end": 48.74,
+          "prob": 0.991
+        },
+        {
+          "tok": "padat",
+          "raw": "padat,",
+          "start": 48.74,
+          "end": 49.14,
+          "prob": 0.986
+        },
+        {
+          "tok": "tapi",
+          "raw": "tapi",
+          "start": 49.32,
+          "end": 49.72,
+          "prob": 0.978
+        },
+        {
+          "tok": "begitu",
+          "raw": "begitu",
+          "start": 49.72,
+          "end": 50.02,
+          "prob": 0.897
+        },
+        {
+          "tok": "lepas",
+          "raw": "lepas",
+          "start": 50.02,
+          "end": 50.26,
+          "prob": 0.981
+        },
+        {
+          "tok": "ke",
+          "raw": "ke",
+          "start": 50.26,
+          "end": 50.42,
+          "prob": 0.992
+        },
+        {
+          "tok": "angkasa",
+          "raw": "angkasa,",
+          "start": 50.42,
+          "end": 50.84,
+          "prob": 0.811
+        },
+        {
+          "tok": "cuma",
+          "raw": "cuma",
+          "start": 51.1,
+          "end": 51.28,
+          "prob": 0.972
+        },
+        {
+          "tok": "butuh",
+          "raw": "butuh",
+          "start": 51.28,
+          "end": 51.64,
+          "prob": 0.992
+        },
+        {
+          "tok": "8",
+          "raw": "8",
+          "start": 51.64,
+          "end": 51.92,
+          "prob": 0.989
+        },
+        {
+          "tok": "menit",
+          "raw": "menit",
+          "start": 51.92,
+          "end": 52.34,
+          "prob": 0.972
+        },
+        {
+          "tok": "20",
+          "raw": "20",
+          "start": 52.34,
+          "end": 52.72,
+          "prob": 0.87
+        },
+        {
+          "tok": "detik",
+          "raw": "detik",
+          "start": 52.72,
+          "end": 53.08,
+          "prob": 0.995
+        },
+        {
+          "tok": "buat",
+          "raw": "buat",
+          "start": 53.08,
+          "end": 53.26,
+          "prob": 0.996
+        },
+        {
+          "tok": "sampai",
+          "raw": "sampai",
+          "start": 53.26,
+          "end": 53.56,
+          "prob": 0.977
+        },
+        {
+          "tok": "ke",
+          "raw": "ke",
+          "start": 53.56,
+          "end": 53.74,
+          "prob": 0.998
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi.",
+          "start": 53.74,
+          "end": 54.0,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "scene": 4,
+      "script_time_start": "01:20",
+      "script_time_end": "01:27",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Ini Merkurius, si pelari cepat. Satu tahun di sini cuma butuh 88 hari Bumi!",
+      "raw_start": 54.0,
+      "raw_end": 60.06,
+      "duration": 6.06,
+      "match_score": 0.95,
+      "asr_text": "Ini Mercurius, si pelari cepat. 1 tahun di sini, cuma butuh 88 hari bumi.",
+      "words": [
+        {
+          "tok": "ini",
+          "raw": "Ini",
+          "start": 54.0,
+          "end": 54.82,
+          "prob": 0.79
+        },
+        {
+          "tok": "mercurius",
+          "raw": "Mercurius,",
+          "start": 54.82,
+          "end": 55.44,
+          "prob": 0.718
+        },
+        {
+          "tok": "si",
+          "raw": "si",
+          "start": 55.72,
+          "end": 55.8,
+          "prob": 0.473
+        },
+        {
+          "tok": "pelari",
+          "raw": "pelari",
+          "start": 55.8,
+          "end": 56.02,
+          "prob": 0.749
+        },
+        {
+          "tok": "cepat",
+          "raw": "cepat.",
+          "start": 56.02,
+          "end": 56.4,
+          "prob": 0.991
+        },
+        {
+          "tok": "1",
+          "raw": "1",
+          "start": 56.88,
+          "end": 57.08,
+          "prob": 0.465
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 57.08,
+          "end": 57.32,
+          "prob": 0.997
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 57.32,
+          "end": 57.5,
+          "prob": 0.568
+        },
+        {
+          "tok": "sini",
+          "raw": "sini,",
+          "start": 57.5,
+          "end": 57.82,
+          "prob": 0.998
+        },
+        {
+          "tok": "cuma",
+          "raw": "cuma",
+          "start": 58.06,
+          "end": 58.26,
+          "prob": 0.976
+        },
+        {
+          "tok": "butuh",
+          "raw": "butuh",
+          "start": 58.26,
+          "end": 58.6,
+          "prob": 0.977
+        },
+        {
+          "tok": "88",
+          "raw": "88",
+          "start": 58.6,
+          "end": 59.1,
+          "prob": 0.984
+        },
+        {
+          "tok": "hari",
+          "raw": "hari",
+          "start": 59.1,
+          "end": 59.64,
+          "prob": 0.921
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi.",
+          "start": 59.64,
+          "end": 60.06,
+          "prob": 0.902
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "scene": 4,
+      "script_time_start": "01:35",
+      "script_time_end": "01:41",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Dan meski dekat Matahari, kawah kutub Merkurius yang nggak pernah kena sinar matahari justru menyimpan miliaran ton es abadi!",
+      "raw_start": 60.34,
+      "raw_end": 66.98,
+      "duration": 6.64,
+      "match_score": 0.967,
+      "asr_text": "Dan meski dekat matahari, kawak kutup Mercurius yang gak pernah kena sinar matahari justru menyimpan miliaran ton es abadi.",
+      "words": [
+        {
+          "tok": "dan",
+          "raw": "Dan",
+          "start": 60.34,
+          "end": 60.74,
+          "prob": 0.933
+        },
+        {
+          "tok": "meski",
+          "raw": "meski",
+          "start": 60.74,
+          "end": 61.08,
+          "prob": 0.854
+        },
+        {
+          "tok": "dekat",
+          "raw": "dekat",
+          "start": 61.08,
+          "end": 61.3,
+          "prob": 0.983
+        },
+        {
+          "tok": "matahari",
+          "raw": "matahari,",
+          "start": 61.3,
+          "end": 61.94,
+          "prob": 0.845
+        },
+        {
+          "tok": "kawak",
+          "raw": "kawak",
+          "start": 62.34,
+          "end": 62.62,
+          "prob": 0.713
+        },
+        {
+          "tok": "kutup",
+          "raw": "kutup",
+          "start": 62.62,
+          "end": 62.82,
+          "prob": 0.714
+        },
+        {
+          "tok": "mercurius",
+          "raw": "Mercurius",
+          "start": 62.82,
+          "end": 63.44,
+          "prob": 0.981
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 63.44,
+          "end": 63.62,
+          "prob": 0.945
+        },
+        {
+          "tok": "gak",
+          "raw": "gak",
+          "start": 63.62,
+          "end": 63.76,
+          "prob": 0.44
+        },
+        {
+          "tok": "pernah",
+          "raw": "pernah",
+          "start": 63.76,
+          "end": 63.96,
+          "prob": 0.997
+        },
+        {
+          "tok": "kena",
+          "raw": "kena",
+          "start": 63.96,
+          "end": 64.14,
+          "prob": 0.732
+        },
+        {
+          "tok": "sinar",
+          "raw": "sinar",
+          "start": 64.14,
+          "end": 64.38,
+          "prob": 0.6
+        },
+        {
+          "tok": "matahari",
+          "raw": "matahari",
+          "start": 64.38,
+          "end": 64.92,
+          "prob": 0.955
+        },
+        {
+          "tok": "justru",
+          "raw": "justru",
+          "start": 64.92,
+          "end": 65.46,
+          "prob": 0.867
+        },
+        {
+          "tok": "menyimpan",
+          "raw": "menyimpan",
+          "start": 65.46,
+          "end": 65.82,
+          "prob": 0.883
+        },
+        {
+          "tok": "miliaran",
+          "raw": "miliaran",
+          "start": 65.82,
+          "end": 66.3,
+          "prob": 0.824
+        },
+        {
+          "tok": "ton",
+          "raw": "ton",
+          "start": 66.3,
+          "end": 66.36,
+          "prob": 0.923
+        },
+        {
+          "tok": "es",
+          "raw": "es",
+          "start": 66.36,
+          "end": 66.54,
+          "prob": 0.38
+        },
+        {
+          "tok": "abadi",
+          "raw": "abadi.",
+          "start": 66.54,
+          "end": 66.98,
+          "prob": 0.928
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "scene": 4,
+      "script_time_start": "01:51",
+      "script_time_end": "02:00",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Di Venus, putaran porosnya lambat banget dan terbalik! Satu hari di Venus itu 243 hari Bumi, lebih lama daripada satu tahunnya yang cuma 225 hari!",
+      "raw_start": 67.54,
+      "raw_end": 77.96,
+      "duration": 10.42,
+      "match_score": 0.964,
+      "asr_text": "Di Venus, putaran porosnya lambat banget dan terbalik. 1 hari di Venus itu 243 hari bumi, lebih lama daripada 1 tahunnya, yang cuma 225 hari.",
+      "words": [
+        {
+          "tok": "di",
+          "raw": "Di",
+          "start": 67.54,
+          "end": 67.8,
+          "prob": 0.564
+        },
+        {
+          "tok": "venus",
+          "raw": "Venus,",
+          "start": 67.8,
+          "end": 68.06,
+          "prob": 0.938
+        },
+        {
+          "tok": "putaran",
+          "raw": "putaran",
+          "start": 68.48,
+          "end": 68.76,
+          "prob": 0.979
+        },
+        {
+          "tok": "porosnya",
+          "raw": "porosnya",
+          "start": 68.76,
+          "end": 69.26,
+          "prob": 0.964
+        },
+        {
+          "tok": "lambat",
+          "raw": "lambat",
+          "start": 69.26,
+          "end": 69.66,
+          "prob": 0.989
+        },
+        {
+          "tok": "banget",
+          "raw": "banget",
+          "start": 69.66,
+          "end": 69.92,
+          "prob": 0.996
+        },
+        {
+          "tok": "dan",
+          "raw": "dan",
+          "start": 69.92,
+          "end": 70.12,
+          "prob": 0.977
+        },
+        {
+          "tok": "terbalik",
+          "raw": "terbalik.",
+          "start": 70.12,
+          "end": 70.64,
+          "prob": 0.998
+        },
+        {
+          "tok": "1",
+          "raw": "1",
+          "start": 71.02,
+          "end": 71.24,
+          "prob": 0.764
+        },
+        {
+          "tok": "hari",
+          "raw": "hari",
+          "start": 71.24,
+          "end": 71.48,
+          "prob": 0.965
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 71.48,
+          "end": 71.62,
+          "prob": 0.996
+        },
+        {
+          "tok": "venus",
+          "raw": "Venus",
+          "start": 71.62,
+          "end": 71.98,
+          "prob": 0.995
+        },
+        {
+          "tok": "itu",
+          "raw": "itu",
+          "start": 71.98,
+          "end": 72.34,
+          "prob": 0.643
+        },
+        {
+          "tok": "243",
+          "raw": "243",
+          "start": 72.34,
+          "end": 73.38,
+          "prob": 0.994
+        },
+        {
+          "tok": "hari",
+          "raw": "hari",
+          "start": 73.38,
+          "end": 73.64,
+          "prob": 0.987
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi,",
+          "start": 73.64,
+          "end": 74.02,
+          "prob": 0.994
+        },
+        {
+          "tok": "lebih",
+          "raw": "lebih",
+          "start": 74.3,
+          "end": 74.5,
+          "prob": 0.995
+        },
+        {
+          "tok": "lama",
+          "raw": "lama",
+          "start": 74.5,
+          "end": 74.8,
+          "prob": 0.998
+        },
+        {
+          "tok": "daripada",
+          "raw": "daripada",
+          "start": 74.8,
+          "end": 75.26,
+          "prob": 0.939
+        },
+        {
+          "tok": "1",
+          "raw": "1",
+          "start": 75.26,
+          "end": 75.48,
+          "prob": 0.924
+        },
+        {
+          "tok": "tahunnya",
+          "raw": "tahunnya,",
+          "start": 75.48,
+          "end": 76.04,
+          "prob": 0.945
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 76.26,
+          "end": 76.34,
+          "prob": 0.99
+        },
+        {
+          "tok": "cuma",
+          "raw": "cuma",
+          "start": 76.34,
+          "end": 76.58,
+          "prob": 0.986
+        },
+        {
+          "tok": "225",
+          "raw": "225",
+          "start": 76.58,
+          "end": 77.56,
+          "prob": 0.994
+        },
+        {
+          "tok": "hari",
+          "raw": "hari.",
+          "start": 77.56,
+          "end": 77.96,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "scene": 5,
+      "script_time_start": "02:10",
+      "script_time_end": "02:17",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Bumi kita tercinta adalah satu-satunya planet yang tidak dinamai dari nama dewa-dewi mitologi!",
+      "raw_start": 78.49,
+      "raw_end": 84.06,
+      "duration": 5.57,
+      "match_score": 0.984,
+      "asr_text": "Bumi kita tercinta adalah satu -satunya planet yang tidak dinamai dari nama dewa -dewey mitologi.",
+      "words": [
+        {
+          "tok": "bumi",
+          "raw": "Bumi",
+          "start": 78.49,
+          "end": 78.82,
+          "prob": 0.633
+        },
+        {
+          "tok": "kita",
+          "raw": "kita",
+          "start": 78.82,
+          "end": 79.08,
+          "prob": 0.954
+        },
+        {
+          "tok": "tercinta",
+          "raw": "tercinta",
+          "start": 79.08,
+          "end": 79.6,
+          "prob": 0.97
+        },
+        {
+          "tok": "adalah",
+          "raw": "adalah",
+          "start": 79.6,
+          "end": 80.26,
+          "prob": 0.921
+        },
+        {
+          "tok": "satu",
+          "raw": "satu",
+          "start": 80.26,
+          "end": 80.52,
+          "prob": 0.871
+        },
+        {
+          "tok": "satunya",
+          "raw": "-satunya",
+          "start": 80.52,
+          "end": 80.82,
+          "prob": 0.989
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 80.82,
+          "end": 81.24,
+          "prob": 0.973
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 81.24,
+          "end": 81.56,
+          "prob": 0.944
+        },
+        {
+          "tok": "tidak",
+          "raw": "tidak",
+          "start": 81.56,
+          "end": 81.8,
+          "prob": 0.995
+        },
+        {
+          "tok": "dinamai",
+          "raw": "dinamai",
+          "start": 81.8,
+          "end": 82.4,
+          "prob": 0.988
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 82.4,
+          "end": 82.6,
+          "prob": 0.971
+        },
+        {
+          "tok": "nama",
+          "raw": "nama",
+          "start": 82.6,
+          "end": 82.86,
+          "prob": 0.968
+        },
+        {
+          "tok": "dewa",
+          "raw": "dewa",
+          "start": 82.86,
+          "end": 83.14,
+          "prob": 0.67
+        },
+        {
+          "tok": "dewey",
+          "raw": "-dewey",
+          "start": 83.14,
+          "end": 83.42,
+          "prob": 0.741
+        },
+        {
+          "tok": "mitologi",
+          "raw": "mitologi.",
+          "start": 83.42,
+          "end": 84.06,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "scene": 5,
+      "script_time_start": "02:25",
+      "script_time_end": "02:32",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Apalagi 4,5 miliar tahun lalu, Bumi pernah ditabrak planet seukuran Mars bernama Theia, yang serpihannya sempat jadi cincin sebelum menyatu jadi Bulan!",
+      "raw_start": 84.24,
+      "raw_end": 93.18,
+      "duration": 8.94,
+      "match_score": 0.99,
+      "asr_text": "Apalagi 4 .5 miliar tahun lalu, bumi pernah ditabrak planet seukuran Mars bernama Tea, yang serpihannya sempat jadi cincin, sebelum menyatuh jadi bulan.",
+      "words": [
+        {
+          "tok": "apalagi",
+          "raw": "Apalagi",
+          "start": 84.24,
+          "end": 84.8,
+          "prob": 0.988
+        },
+        {
+          "tok": "4",
+          "raw": "4",
+          "start": 84.8,
+          "end": 85.1,
+          "prob": 0.777
+        },
+        {
+          "tok": "5",
+          "raw": ".5",
+          "start": 85.1,
+          "end": 85.56,
+          "prob": 0.686
+        },
+        {
+          "tok": "miliar",
+          "raw": "miliar",
+          "start": 85.56,
+          "end": 85.84,
+          "prob": 0.917
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 85.84,
+          "end": 86.04,
+          "prob": 0.998
+        },
+        {
+          "tok": "lalu",
+          "raw": "lalu,",
+          "start": 86.04,
+          "end": 86.44,
+          "prob": 0.999
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi",
+          "start": 86.76,
+          "end": 87.02,
+          "prob": 0.874
+        },
+        {
+          "tok": "pernah",
+          "raw": "pernah",
+          "start": 87.02,
+          "end": 87.2,
+          "prob": 0.999
+        },
+        {
+          "tok": "ditabrak",
+          "raw": "ditabrak",
+          "start": 87.2,
+          "end": 87.64,
+          "prob": 0.948
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 87.64,
+          "end": 88.0,
+          "prob": 0.912
+        },
+        {
+          "tok": "seukuran",
+          "raw": "seukuran",
+          "start": 88.0,
+          "end": 88.4,
+          "prob": 0.969
+        },
+        {
+          "tok": "mars",
+          "raw": "Mars",
+          "start": 88.4,
+          "end": 88.68,
+          "prob": 0.933
+        },
+        {
+          "tok": "bernama",
+          "raw": "bernama",
+          "start": 88.68,
+          "end": 89.16,
+          "prob": 0.99
+        },
+        {
+          "tok": "tea",
+          "raw": "Tea,",
+          "start": 89.16,
+          "end": 89.62,
+          "prob": 0.664
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 90.14,
+          "end": 90.34,
+          "prob": 0.984
+        },
+        {
+          "tok": "serpihannya",
+          "raw": "serpihannya",
+          "start": 90.34,
+          "end": 90.84,
+          "prob": 0.827
+        },
+        {
+          "tok": "sempat",
+          "raw": "sempat",
+          "start": 90.84,
+          "end": 91.1,
+          "prob": 0.981
+        },
+        {
+          "tok": "jadi",
+          "raw": "jadi",
+          "start": 91.1,
+          "end": 91.28,
+          "prob": 0.962
+        },
+        {
+          "tok": "cincin",
+          "raw": "cincin,",
+          "start": 91.28,
+          "end": 91.76,
+          "prob": 0.812
+        },
+        {
+          "tok": "sebelum",
+          "raw": "sebelum",
+          "start": 91.98,
+          "end": 92.3,
+          "prob": 0.991
+        },
+        {
+          "tok": "menyatuh",
+          "raw": "menyatuh",
+          "start": 92.3,
+          "end": 92.66,
+          "prob": 0.804
+        },
+        {
+          "tok": "jadi",
+          "raw": "jadi",
+          "start": 92.66,
+          "end": 92.82,
+          "prob": 0.861
+        },
+        {
+          "tok": "bulan",
+          "raw": "bulan.",
+          "start": 92.82,
+          "end": 93.18,
+          "prob": 0.982
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "scene": 5,
+      "script_time_start": "02:38",
+      "script_time_end": "02:45",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "...yang tingginya tiga kali lipat dari Gunung Everest! Pendaki pasti menangis melihat ini.",
+      "raw_start": 93.92,
+      "raw_end": 98.32,
+      "duration": 4.4,
+      "match_score": 0.914,
+      "asr_text": "Yang tingginya 3x lipat dari gunuh Everest. Pendaki pasti menangis melihat ini.",
+      "words": [
+        {
+          "tok": "yang",
+          "raw": "Yang",
+          "start": 93.92,
+          "end": 94.06,
+          "prob": 0.963
+        },
+        {
+          "tok": "tingginya",
+          "raw": "tingginya",
+          "start": 94.06,
+          "end": 94.56,
+          "prob": 0.979
+        },
+        {
+          "tok": "3x",
+          "raw": "3x",
+          "start": 94.56,
+          "end": 94.96,
+          "prob": 0.64
+        },
+        {
+          "tok": "lipat",
+          "raw": "lipat",
+          "start": 94.96,
+          "end": 95.36,
+          "prob": 0.986
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 95.36,
+          "end": 95.56,
+          "prob": 0.996
+        },
+        {
+          "tok": "gunuh",
+          "raw": "gunuh",
+          "start": 95.56,
+          "end": 95.76,
+          "prob": 0.755
+        },
+        {
+          "tok": "everest",
+          "raw": "Everest.",
+          "start": 95.76,
+          "end": 96.14,
+          "prob": 0.834
+        },
+        {
+          "tok": "pendaki",
+          "raw": "Pendaki",
+          "start": 96.68,
+          "end": 97.0,
+          "prob": 0.941
+        },
+        {
+          "tok": "pasti",
+          "raw": "pasti",
+          "start": 97.0,
+          "end": 97.26,
+          "prob": 0.968
+        },
+        {
+          "tok": "menangis",
+          "raw": "menangis",
+          "start": 97.26,
+          "end": 97.74,
+          "prob": 0.988
+        },
+        {
+          "tok": "melihat",
+          "raw": "melihat",
+          "start": 97.74,
+          "end": 98.04,
+          "prob": 0.971
+        },
+        {
+          "tok": "ini",
+          "raw": "ini.",
+          "start": 98.04,
+          "end": 98.32,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "scene": 5,
+      "script_time_start": "02:53",
+      "script_time_end": "03:00",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Satu lagi rahasia Mars: langit siangnya memang merah berdebu, tapi saat matahari terbenam, langit senja di Mars justru berwarna BIRU!",
+      "raw_start": 99.1,
+      "raw_end": 106.96,
+      "duration": 7.86,
+      "match_score": 0.964,
+      "asr_text": "1 lagi rasiya Mars. Langit siangnya memang merah berdebu, tapi saat matahari terbenam, langit senjadi Mars justru berwarna biru.",
+      "words": [
+        {
+          "tok": "1",
+          "raw": "1",
+          "start": 99.1,
+          "end": 99.44,
+          "prob": 0.087
+        },
+        {
+          "tok": "lagi",
+          "raw": "lagi",
+          "start": 99.44,
+          "end": 99.74,
+          "prob": 0.816
+        },
+        {
+          "tok": "rasiya",
+          "raw": "rasiya",
+          "start": 99.74,
+          "end": 100.18,
+          "prob": 0.394
+        },
+        {
+          "tok": "mars",
+          "raw": "Mars.",
+          "start": 100.18,
+          "end": 100.48,
+          "prob": 0.982
+        },
+        {
+          "tok": "langit",
+          "raw": "Langit",
+          "start": 100.92,
+          "end": 101.18,
+          "prob": 0.947
+        },
+        {
+          "tok": "siangnya",
+          "raw": "siangnya",
+          "start": 101.18,
+          "end": 101.72,
+          "prob": 0.979
+        },
+        {
+          "tok": "memang",
+          "raw": "memang",
+          "start": 101.72,
+          "end": 102.08,
+          "prob": 0.911
+        },
+        {
+          "tok": "merah",
+          "raw": "merah",
+          "start": 102.08,
+          "end": 102.38,
+          "prob": 0.959
+        },
+        {
+          "tok": "berdebu",
+          "raw": "berdebu,",
+          "start": 102.38,
+          "end": 102.86,
+          "prob": 0.904
+        },
+        {
+          "tok": "tapi",
+          "raw": "tapi",
+          "start": 103.14,
+          "end": 103.4,
+          "prob": 0.983
+        },
+        {
+          "tok": "saat",
+          "raw": "saat",
+          "start": 103.4,
+          "end": 103.58,
+          "prob": 0.997
+        },
+        {
+          "tok": "matahari",
+          "raw": "matahari",
+          "start": 103.58,
+          "end": 103.96,
+          "prob": 0.891
+        },
+        {
+          "tok": "terbenam",
+          "raw": "terbenam,",
+          "start": 103.96,
+          "end": 104.56,
+          "prob": 0.993
+        },
+        {
+          "tok": "langit",
+          "raw": "langit",
+          "start": 104.86,
+          "end": 105.0,
+          "prob": 0.881
+        },
+        {
+          "tok": "senjadi",
+          "raw": "senjadi",
+          "start": 105.0,
+          "end": 105.28,
+          "prob": 0.633
+        },
+        {
+          "tok": "mars",
+          "raw": "Mars",
+          "start": 105.28,
+          "end": 105.68,
+          "prob": 0.972
+        },
+        {
+          "tok": "justru",
+          "raw": "justru",
+          "start": 105.68,
+          "end": 106.16,
+          "prob": 0.95
+        },
+        {
+          "tok": "berwarna",
+          "raw": "berwarna",
+          "start": 106.16,
+          "end": 106.54,
+          "prob": 0.958
+        },
+        {
+          "tok": "biru",
+          "raw": "biru.",
+          "start": 106.54,
+          "end": 106.96,
+          "prob": 0.971
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "scene": 6,
+      "script_time_start": "03:04",
+      "script_time_end": "03:13",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Kalian lihat titik merah raksasa itu? Itu bukan jerawat, melainkan badai berkecepatan tinggi yang ukurannya lebih besar dari Bumi dan sudah badai selama ratusan tahun!",
+      "raw_start": 107.43,
+      "raw_end": 116.9,
+      "duration": 9.47,
+      "match_score": 1.0,
+      "asr_text": "Kalian lihat titik merah raksasa itu? Itu bukan jerawat, melainkan badai berkecepatan tinggi yang ukurannya lebih besar dari bumi dan sudah badai selama ratusan tahun.",
+      "words": [
+        {
+          "tok": "kalian",
+          "raw": "Kalian",
+          "start": 107.43,
+          "end": 107.86,
+          "prob": 0.746
+        },
+        {
+          "tok": "lihat",
+          "raw": "lihat",
+          "start": 107.86,
+          "end": 108.1,
+          "prob": 0.936
+        },
+        {
+          "tok": "titik",
+          "raw": "titik",
+          "start": 108.1,
+          "end": 108.36,
+          "prob": 0.855
+        },
+        {
+          "tok": "merah",
+          "raw": "merah",
+          "start": 108.36,
+          "end": 108.6,
+          "prob": 0.963
+        },
+        {
+          "tok": "raksasa",
+          "raw": "raksasa",
+          "start": 108.6,
+          "end": 108.9,
+          "prob": 0.911
+        },
+        {
+          "tok": "itu",
+          "raw": "itu?",
+          "start": 108.9,
+          "end": 109.26,
+          "prob": 0.994
+        },
+        {
+          "tok": "itu",
+          "raw": "Itu",
+          "start": 109.8,
+          "end": 110.02,
+          "prob": 0.956
+        },
+        {
+          "tok": "bukan",
+          "raw": "bukan",
+          "start": 110.02,
+          "end": 110.26,
+          "prob": 0.992
+        },
+        {
+          "tok": "jerawat",
+          "raw": "jerawat,",
+          "start": 110.26,
+          "end": 110.76,
+          "prob": 0.763
+        },
+        {
+          "tok": "melainkan",
+          "raw": "melainkan",
+          "start": 111.14,
+          "end": 111.54,
+          "prob": 0.816
+        },
+        {
+          "tok": "badai",
+          "raw": "badai",
+          "start": 111.54,
+          "end": 111.92,
+          "prob": 0.941
+        },
+        {
+          "tok": "berkecepatan",
+          "raw": "berkecepatan",
+          "start": 111.92,
+          "end": 112.52,
+          "prob": 0.943
+        },
+        {
+          "tok": "tinggi",
+          "raw": "tinggi",
+          "start": 112.52,
+          "end": 112.98,
+          "prob": 0.998
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 112.98,
+          "end": 113.22,
+          "prob": 0.783
+        },
+        {
+          "tok": "ukurannya",
+          "raw": "ukurannya",
+          "start": 113.22,
+          "end": 113.66,
+          "prob": 0.98
+        },
+        {
+          "tok": "lebih",
+          "raw": "lebih",
+          "start": 113.66,
+          "end": 113.98,
+          "prob": 0.996
+        },
+        {
+          "tok": "besar",
+          "raw": "besar",
+          "start": 113.98,
+          "end": 114.46,
+          "prob": 0.997
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 114.46,
+          "end": 114.72,
+          "prob": 0.993
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi",
+          "start": 114.72,
+          "end": 115.16,
+          "prob": 0.988
+        },
+        {
+          "tok": "dan",
+          "raw": "dan",
+          "start": 115.16,
+          "end": 115.36,
+          "prob": 0.88
+        },
+        {
+          "tok": "sudah",
+          "raw": "sudah",
+          "start": 115.36,
+          "end": 115.58,
+          "prob": 0.981
+        },
+        {
+          "tok": "badai",
+          "raw": "badai",
+          "start": 115.58,
+          "end": 116.02,
+          "prob": 0.988
+        },
+        {
+          "tok": "selama",
+          "raw": "selama",
+          "start": 116.02,
+          "end": 116.28,
+          "prob": 0.992
+        },
+        {
+          "tok": "ratusan",
+          "raw": "ratusan",
+          "start": 116.28,
+          "end": 116.58,
+          "prob": 0.976
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun.",
+          "start": 116.58,
+          "end": 116.9,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "scene": 6,
+      "script_time_start": "03:22",
+      "script_time_end": "03:31",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Di kedalaman atmosfernya, tekanan ekstrem mengubah gas hidrogen menjadi samudra hidrogen cair metalik yang menghasilkan medan magnet terbesar di tata surya!",
+      "raw_start": 117.42,
+      "raw_end": 128.26,
+      "duration": 10.84,
+      "match_score": 0.974,
+      "asr_text": "Di kedalaman atmosfernya, tekanan ekstrim mengubahgas hidrogen menjadi samudra hidrogen cair metallic, yang menghasilkan medan magnet terbesar di Tata Suria.",
+      "words": [
+        {
+          "tok": "di",
+          "raw": "Di",
+          "start": 117.42,
+          "end": 117.68,
+          "prob": 0.98
+        },
+        {
+          "tok": "kedalaman",
+          "raw": "kedalaman",
+          "start": 117.68,
+          "end": 118.22,
+          "prob": 0.959
+        },
+        {
+          "tok": "atmosfernya",
+          "raw": "atmosfernya,",
+          "start": 118.22,
+          "end": 119.24,
+          "prob": 0.974
+        },
+        {
+          "tok": "tekanan",
+          "raw": "tekanan",
+          "start": 119.7,
+          "end": 120.18,
+          "prob": 0.97
+        },
+        {
+          "tok": "ekstrim",
+          "raw": "ekstrim",
+          "start": 120.18,
+          "end": 120.8,
+          "prob": 0.911
+        },
+        {
+          "tok": "mengubahgas",
+          "raw": "mengubahgas",
+          "start": 120.8,
+          "end": 121.64,
+          "prob": 0.865
+        },
+        {
+          "tok": "hidrogen",
+          "raw": "hidrogen",
+          "start": 121.64,
+          "end": 122.16,
+          "prob": 0.722
+        },
+        {
+          "tok": "menjadi",
+          "raw": "menjadi",
+          "start": 122.16,
+          "end": 122.58,
+          "prob": 0.983
+        },
+        {
+          "tok": "samudra",
+          "raw": "samudra",
+          "start": 122.58,
+          "end": 123.28,
+          "prob": 0.755
+        },
+        {
+          "tok": "hidrogen",
+          "raw": "hidrogen",
+          "start": 123.28,
+          "end": 123.68,
+          "prob": 0.932
+        },
+        {
+          "tok": "cair",
+          "raw": "cair",
+          "start": 123.68,
+          "end": 124.02,
+          "prob": 0.781
+        },
+        {
+          "tok": "metallic",
+          "raw": "metallic,",
+          "start": 124.02,
+          "end": 124.52,
+          "prob": 0.292
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 124.96,
+          "end": 125.14,
+          "prob": 0.997
+        },
+        {
+          "tok": "menghasilkan",
+          "raw": "menghasilkan",
+          "start": 125.14,
+          "end": 125.8,
+          "prob": 0.994
+        },
+        {
+          "tok": "medan",
+          "raw": "medan",
+          "start": 125.8,
+          "end": 126.08,
+          "prob": 0.834
+        },
+        {
+          "tok": "magnet",
+          "raw": "magnet",
+          "start": 126.08,
+          "end": 126.46,
+          "prob": 0.748
+        },
+        {
+          "tok": "terbesar",
+          "raw": "terbesar",
+          "start": 126.46,
+          "end": 127.26,
+          "prob": 0.997
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 127.26,
+          "end": 127.46,
+          "prob": 0.966
+        },
+        {
+          "tok": "tata",
+          "raw": "Tata",
+          "start": 127.46,
+          "end": 127.76,
+          "prob": 0.899
+        },
+        {
+          "tok": "suria",
+          "raw": "Suria.",
+          "start": 127.76,
+          "end": 128.26,
+          "prob": 0.731
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "scene": 7,
+      "script_time_start": "03:47",
+      "script_time_end": "03:55",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Cincin itu sebenarnya adalah kumpulan miliaran bongkahan es dan batu angkasa yang melayang mengelilingi planetnya dengan kecepatan peluru.",
+      "raw_start": 128.98,
+      "raw_end": 138.3,
+      "duration": 9.32,
+      "match_score": 0.996,
+      "asr_text": "Cincin itu sebenarnya adalah kumpulan miliaran bongkahan S dan batu angkasa yang melayang mengelilingi planetnya dengan kecepatan peluru.",
+      "words": [
+        {
+          "tok": "cincin",
+          "raw": "Cincin",
+          "start": 128.98,
+          "end": 129.52,
+          "prob": 0.853
+        },
+        {
+          "tok": "itu",
+          "raw": "itu",
+          "start": 129.52,
+          "end": 130.0,
+          "prob": 0.995
+        },
+        {
+          "tok": "sebenarnya",
+          "raw": "sebenarnya",
+          "start": 130.0,
+          "end": 130.96,
+          "prob": 0.779
+        },
+        {
+          "tok": "adalah",
+          "raw": "adalah",
+          "start": 130.96,
+          "end": 131.34,
+          "prob": 0.962
+        },
+        {
+          "tok": "kumpulan",
+          "raw": "kumpulan",
+          "start": 131.34,
+          "end": 131.86,
+          "prob": 0.975
+        },
+        {
+          "tok": "miliaran",
+          "raw": "miliaran",
+          "start": 131.86,
+          "end": 132.7,
+          "prob": 0.939
+        },
+        {
+          "tok": "bongkahan",
+          "raw": "bongkahan",
+          "start": 132.7,
+          "end": 133.14,
+          "prob": 0.765
+        },
+        {
+          "tok": "s",
+          "raw": "S",
+          "start": 133.14,
+          "end": 133.46,
+          "prob": 0.783
+        },
+        {
+          "tok": "dan",
+          "raw": "dan",
+          "start": 133.46,
+          "end": 133.64,
+          "prob": 0.986
+        },
+        {
+          "tok": "batu",
+          "raw": "batu",
+          "start": 133.64,
+          "end": 133.94,
+          "prob": 0.875
+        },
+        {
+          "tok": "angkasa",
+          "raw": "angkasa",
+          "start": 133.94,
+          "end": 134.52,
+          "prob": 0.95
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 134.52,
+          "end": 135.1,
+          "prob": 0.62
+        },
+        {
+          "tok": "melayang",
+          "raw": "melayang",
+          "start": 135.1,
+          "end": 135.64,
+          "prob": 0.96
+        },
+        {
+          "tok": "mengelilingi",
+          "raw": "mengelilingi",
+          "start": 135.64,
+          "end": 136.22,
+          "prob": 0.966
+        },
+        {
+          "tok": "planetnya",
+          "raw": "planetnya",
+          "start": 136.22,
+          "end": 136.86,
+          "prob": 0.984
+        },
+        {
+          "tok": "dengan",
+          "raw": "dengan",
+          "start": 136.86,
+          "end": 137.2,
+          "prob": 0.944
+        },
+        {
+          "tok": "kecepatan",
+          "raw": "kecepatan",
+          "start": 137.2,
+          "end": 137.82,
+          "prob": 0.991
+        },
+        {
+          "tok": "peluru",
+          "raw": "peluru.",
+          "start": 137.82,
+          "end": 138.3,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "scene": 7,
+      "script_time_start": "04:04",
+      "script_time_end": "04:12",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Selain itu, Saturnus adalah satu-satunya planet yang massa jenisnya lebih ringan dari air! Kalau ada kolam raksasa, Saturnus bakal mengapung!",
+      "raw_start": 138.94,
+      "raw_end": 148.8,
+      "duration": 9.86,
+      "match_score": 0.978,
+      "asr_text": "Selain itu, Saturnus adalah satu -satunya planet yang masa jenisnya lebih ringan dari air. Kalau ada kolang meraksasa, Saturnus bakal mengapung.",
+      "words": [
+        {
+          "tok": "selain",
+          "raw": "Selain",
+          "start": 138.94,
+          "end": 139.46,
+          "prob": 0.981
+        },
+        {
+          "tok": "itu",
+          "raw": "itu,",
+          "start": 139.46,
+          "end": 140.02,
+          "prob": 0.994
+        },
+        {
+          "tok": "saturnus",
+          "raw": "Saturnus",
+          "start": 140.36,
+          "end": 141.08,
+          "prob": 0.92
+        },
+        {
+          "tok": "adalah",
+          "raw": "adalah",
+          "start": 141.08,
+          "end": 141.34,
+          "prob": 0.994
+        },
+        {
+          "tok": "satu",
+          "raw": "satu",
+          "start": 141.34,
+          "end": 141.8,
+          "prob": 0.834
+        },
+        {
+          "tok": "satunya",
+          "raw": "-satunya",
+          "start": 141.8,
+          "end": 142.2,
+          "prob": 0.949
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 142.2,
+          "end": 142.66,
+          "prob": 0.99
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 142.66,
+          "end": 142.98,
+          "prob": 0.922
+        },
+        {
+          "tok": "masa",
+          "raw": "masa",
+          "start": 142.98,
+          "end": 143.22,
+          "prob": 0.845
+        },
+        {
+          "tok": "jenisnya",
+          "raw": "jenisnya",
+          "start": 143.22,
+          "end": 143.76,
+          "prob": 0.968
+        },
+        {
+          "tok": "lebih",
+          "raw": "lebih",
+          "start": 143.76,
+          "end": 143.94,
+          "prob": 0.999
+        },
+        {
+          "tok": "ringan",
+          "raw": "ringan",
+          "start": 143.94,
+          "end": 144.34,
+          "prob": 0.985
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 144.34,
+          "end": 144.52,
+          "prob": 0.997
+        },
+        {
+          "tok": "air",
+          "raw": "air.",
+          "start": 144.52,
+          "end": 144.9,
+          "prob": 0.998
+        },
+        {
+          "tok": "kalau",
+          "raw": "Kalau",
+          "start": 145.38,
+          "end": 145.74,
+          "prob": 0.937
+        },
+        {
+          "tok": "ada",
+          "raw": "ada",
+          "start": 145.74,
+          "end": 146.02,
+          "prob": 0.985
+        },
+        {
+          "tok": "kolang",
+          "raw": "kolang",
+          "start": 146.02,
+          "end": 146.3,
+          "prob": 0.864
+        },
+        {
+          "tok": "meraksasa",
+          "raw": "meraksasa,",
+          "start": 146.3,
+          "end": 146.96,
+          "prob": 0.938
+        },
+        {
+          "tok": "saturnus",
+          "raw": "Saturnus",
+          "start": 147.4,
+          "end": 147.88,
+          "prob": 0.999
+        },
+        {
+          "tok": "bakal",
+          "raw": "bakal",
+          "start": 147.88,
+          "end": 148.16,
+          "prob": 0.923
+        },
+        {
+          "tok": "mengapung",
+          "raw": "mengapung.",
+          "start": 148.16,
+          "end": 148.8,
+          "prob": 0.884
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "scene": 8,
+      "script_time_start": "04:26",
+      "script_time_end": "04:34",
+      "speaker": "Leo",
+      "tag": "BARU",
+      "text": "Gara-gara menggelinding miring, satu kutub Uranus mengalami siang nonstop selama 42 tahun Bumi, lalu malam gelap gulita selama 42 tahun berikutnya! Dia juga planet terdingin, minus 224 derajat Celcius!",
+      "raw_start": 149.42,
+      "raw_end": 164.78,
+      "duration": 15.36,
+      "match_score": 0.987,
+      "asr_text": "Gara -gara menggelinding miring, satu kutup Uranus mengalami siang non -stop selama 42 tahun bumi, lalu malam gulap gulita selama 42 tahun berikutnya. Dia juga planet terdingin, minus 224 derajat celcius.",
+      "words": [
+        {
+          "tok": "gara",
+          "raw": "Gara",
+          "start": 149.42,
+          "end": 149.78,
+          "prob": 0.697
+        },
+        {
+          "tok": "gara",
+          "raw": "-gara",
+          "start": 149.78,
+          "end": 150.02,
+          "prob": 0.985
+        },
+        {
+          "tok": "menggelinding",
+          "raw": "menggelinding",
+          "start": 150.02,
+          "end": 150.48,
+          "prob": 0.905
+        },
+        {
+          "tok": "miring",
+          "raw": "miring,",
+          "start": 150.48,
+          "end": 151.0,
+          "prob": 0.884
+        },
+        {
+          "tok": "satu",
+          "raw": "satu",
+          "start": 151.28,
+          "end": 151.5,
+          "prob": 0.967
+        },
+        {
+          "tok": "kutup",
+          "raw": "kutup",
+          "start": 151.5,
+          "end": 151.8,
+          "prob": 0.885
+        },
+        {
+          "tok": "uranus",
+          "raw": "Uranus",
+          "start": 151.8,
+          "end": 152.36,
+          "prob": 0.982
+        },
+        {
+          "tok": "mengalami",
+          "raw": "mengalami",
+          "start": 152.36,
+          "end": 152.86,
+          "prob": 0.973
+        },
+        {
+          "tok": "siang",
+          "raw": "siang",
+          "start": 152.86,
+          "end": 153.28,
+          "prob": 0.987
+        },
+        {
+          "tok": "non",
+          "raw": "non",
+          "start": 153.28,
+          "end": 153.46,
+          "prob": 0.947
+        },
+        {
+          "tok": "stop",
+          "raw": "-stop",
+          "start": 153.46,
+          "end": 153.78,
+          "prob": 0.908
+        },
+        {
+          "tok": "selama",
+          "raw": "selama",
+          "start": 153.78,
+          "end": 154.24,
+          "prob": 0.988
+        },
+        {
+          "tok": "42",
+          "raw": "42",
+          "start": 154.24,
+          "end": 154.76,
+          "prob": 0.975
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 154.76,
+          "end": 155.2,
+          "prob": 0.997
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi,",
+          "start": 155.2,
+          "end": 155.72,
+          "prob": 0.971
+        },
+        {
+          "tok": "lalu",
+          "raw": "lalu",
+          "start": 156.12,
+          "end": 156.56,
+          "prob": 0.991
+        },
+        {
+          "tok": "malam",
+          "raw": "malam",
+          "start": 156.56,
+          "end": 156.98,
+          "prob": 0.919
+        },
+        {
+          "tok": "gulap",
+          "raw": "gulap",
+          "start": 156.98,
+          "end": 157.22,
+          "prob": 0.798
+        },
+        {
+          "tok": "gulita",
+          "raw": "gulita",
+          "start": 157.22,
+          "end": 157.74,
+          "prob": 0.876
+        },
+        {
+          "tok": "selama",
+          "raw": "selama",
+          "start": 157.74,
+          "end": 158.08,
+          "prob": 0.995
+        },
+        {
+          "tok": "42",
+          "raw": "42",
+          "start": 158.08,
+          "end": 158.54,
+          "prob": 0.995
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 158.54,
+          "end": 158.92,
+          "prob": 0.997
+        },
+        {
+          "tok": "berikutnya",
+          "raw": "berikutnya.",
+          "start": 158.92,
+          "end": 159.56,
+          "prob": 0.998
+        },
+        {
+          "tok": "dia",
+          "raw": "Dia",
+          "start": 160.12,
+          "end": 160.42,
+          "prob": 0.975
+        },
+        {
+          "tok": "juga",
+          "raw": "juga",
+          "start": 160.42,
+          "end": 160.68,
+          "prob": 0.992
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 160.68,
+          "end": 160.98,
+          "prob": 0.984
+        },
+        {
+          "tok": "terdingin",
+          "raw": "terdingin,",
+          "start": 160.98,
+          "end": 161.58,
+          "prob": 0.521
+        },
+        {
+          "tok": "minus",
+          "raw": "minus",
+          "start": 161.58,
+          "end": 162.04,
+          "prob": 0.262
+        },
+        {
+          "tok": "224",
+          "raw": "224",
+          "start": 162.04,
+          "end": 163.56,
+          "prob": 0.961
+        },
+        {
+          "tok": "derajat",
+          "raw": "derajat",
+          "start": 163.56,
+          "end": 164.1,
+          "prob": 0.805
+        },
+        {
+          "tok": "celcius",
+          "raw": "celcius.",
+          "start": 164.1,
+          "end": 164.78,
+          "prob": 0.773
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "scene": 8,
+      "script_time_start": "04:34",
+      "script_time_end": "04:42",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Dan di ujung sana ada Neptunus, planet paling berangin dengan kecepatan angin mematikan hingga 2.000 km/jam!",
+      "raw_start": 165.0,
+      "raw_end": 173.78,
+      "duration": 8.78,
+      "match_score": 0.981,
+      "asr_text": "Dan di ujung sana, ada neptunus, planet paling berangin dengan kecepatan angin mematikan hingga 2 .000 km per jam.",
+      "words": [
+        {
+          "tok": "dan",
+          "raw": "Dan",
+          "start": 165.0,
+          "end": 165.64,
+          "prob": 0.97
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 165.64,
+          "end": 165.8,
+          "prob": 0.994
+        },
+        {
+          "tok": "ujung",
+          "raw": "ujung",
+          "start": 165.8,
+          "end": 166.06,
+          "prob": 0.97
+        },
+        {
+          "tok": "sana",
+          "raw": "sana,",
+          "start": 166.06,
+          "end": 166.46,
+          "prob": 0.997
+        },
+        {
+          "tok": "ada",
+          "raw": "ada",
+          "start": 166.82,
+          "end": 167.04,
+          "prob": 0.971
+        },
+        {
+          "tok": "neptunus",
+          "raw": "neptunus,",
+          "start": 167.04,
+          "end": 167.84,
+          "prob": 0.817
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 168.14,
+          "end": 168.48,
+          "prob": 0.884
+        },
+        {
+          "tok": "paling",
+          "raw": "paling",
+          "start": 168.48,
+          "end": 169.08,
+          "prob": 0.993
+        },
+        {
+          "tok": "berangin",
+          "raw": "berangin",
+          "start": 169.08,
+          "end": 169.7,
+          "prob": 0.972
+        },
+        {
+          "tok": "dengan",
+          "raw": "dengan",
+          "start": 169.7,
+          "end": 170.04,
+          "prob": 0.878
+        },
+        {
+          "tok": "kecepatan",
+          "raw": "kecepatan",
+          "start": 170.04,
+          "end": 170.62,
+          "prob": 0.988
+        },
+        {
+          "tok": "angin",
+          "raw": "angin",
+          "start": 170.62,
+          "end": 170.92,
+          "prob": 0.967
+        },
+        {
+          "tok": "mematikan",
+          "raw": "mematikan",
+          "start": 170.92,
+          "end": 171.66,
+          "prob": 0.973
+        },
+        {
+          "tok": "hingga",
+          "raw": "hingga",
+          "start": 171.66,
+          "end": 172.22,
+          "prob": 0.945
+        },
+        {
+          "tok": "2",
+          "raw": "2",
+          "start": 172.22,
+          "end": 172.42,
+          "prob": 0.427
+        },
+        {
+          "tok": "000",
+          "raw": ".000",
+          "start": 172.42,
+          "end": 172.72,
+          "prob": 0.831
+        },
+        {
+          "tok": "km",
+          "raw": "km",
+          "start": 172.72,
+          "end": 173.02,
+          "prob": 0.634
+        },
+        {
+          "tok": "per",
+          "raw": "per",
+          "start": 173.02,
+          "end": 173.38,
+          "prob": 0.037
+        },
+        {
+          "tok": "jam",
+          "raw": "jam.",
+          "start": 173.38,
+          "end": 173.78,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "scene": 9,
+      "script_time_start": "04:56",
+      "script_time_end": "05:00",
+      "speaker": "Leo",
+      "tag": "ASLI",
+      "text": "Fakta planet mana yang menurutmu paling gila? Tulis di kolom komentar, ya! Catch you later!",
+      "raw_start": 174.32,
+      "raw_end": 179.48,
+      "duration": 5.16,
+      "match_score": 0.977,
+      "asr_text": "Fakta planet mana yang menarutmu paling gila? Tulis di kolam komentar ya. Catch you later.",
+      "words": [
+        {
+          "tok": "fakta",
+          "raw": "Fakta",
+          "start": 174.32,
+          "end": 174.86,
+          "prob": 0.853
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 174.86,
+          "end": 175.18,
+          "prob": 0.969
+        },
+        {
+          "tok": "mana",
+          "raw": "mana",
+          "start": 175.18,
+          "end": 175.46,
+          "prob": 0.998
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 175.46,
+          "end": 175.68,
+          "prob": 0.988
+        },
+        {
+          "tok": "menarutmu",
+          "raw": "menarutmu",
+          "start": 175.68,
+          "end": 176.14,
+          "prob": 0.939
+        },
+        {
+          "tok": "paling",
+          "raw": "paling",
+          "start": 176.14,
+          "end": 176.6,
+          "prob": 0.994
+        },
+        {
+          "tok": "gila",
+          "raw": "gila?",
+          "start": 176.6,
+          "end": 177.04,
+          "prob": 0.981
+        },
+        {
+          "tok": "tulis",
+          "raw": "Tulis",
+          "start": 177.34,
+          "end": 177.7,
+          "prob": 0.981
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 177.7,
+          "end": 177.82,
+          "prob": 0.987
+        },
+        {
+          "tok": "kolam",
+          "raw": "kolam",
+          "start": 177.82,
+          "end": 178.02,
+          "prob": 0.612
+        },
+        {
+          "tok": "komentar",
+          "raw": "komentar",
+          "start": 178.02,
+          "end": 178.42,
+          "prob": 0.97
+        },
+        {
+          "tok": "ya",
+          "raw": "ya.",
+          "start": 178.42,
+          "end": 178.62,
+          "prob": 0.88
+        },
+        {
+          "tok": "catch",
+          "raw": "Catch",
+          "start": 179.0,
+          "end": 179.14,
+          "prob": 0.776
+        },
+        {
+          "tok": "you",
+          "raw": "you",
+          "start": 179.14,
+          "end": 179.32,
+          "prob": 0.924
+        },
+        {
+          "tok": "later",
+          "raw": "later.",
+          "start": 179.32,
+          "end": 179.48,
+          "prob": 0.988
+        }
+      ]
+    }
+  ],
+  "mia": [
+    {
+      "index": 2,
+      "scene": 1,
+      "script_time_start": "00:06",
+      "script_time_end": "00:11",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Siapkan dirimu, karena kita akan bahas fakta-fakta gilanya dalam 5 menit!",
+      "raw_start": 0.0,
+      "raw_end": 5.7,
+      "duration": 5.7,
+      "match_score": 0.966,
+      "asr_text": "Siapkan dirimu karena kita akan bahas fakta -fakta gilanya dalam lima menit.",
+      "words": [
+        {
+          "tok": "siapkan",
+          "raw": "Siapkan",
+          "start": 0.0,
+          "end": 0.58,
+          "prob": 0.812
+        },
+        {
+          "tok": "dirimu",
+          "raw": "dirimu",
+          "start": 0.58,
+          "end": 1.24,
+          "prob": 0.949
+        },
+        {
+          "tok": "karena",
+          "raw": "karena",
+          "start": 1.24,
+          "end": 1.62,
+          "prob": 0.805
+        },
+        {
+          "tok": "kita",
+          "raw": "kita",
+          "start": 1.62,
+          "end": 2.1,
+          "prob": 0.995
+        },
+        {
+          "tok": "akan",
+          "raw": "akan",
+          "start": 2.1,
+          "end": 2.42,
+          "prob": 0.967
+        },
+        {
+          "tok": "bahas",
+          "raw": "bahas",
+          "start": 2.42,
+          "end": 2.94,
+          "prob": 0.991
+        },
+        {
+          "tok": "fakta",
+          "raw": "fakta",
+          "start": 2.94,
+          "end": 3.3,
+          "prob": 0.948
+        },
+        {
+          "tok": "fakta",
+          "raw": "-fakta",
+          "start": 3.3,
+          "end": 3.66,
+          "prob": 0.952
+        },
+        {
+          "tok": "gilanya",
+          "raw": "gilanya",
+          "start": 3.66,
+          "end": 4.26,
+          "prob": 0.894
+        },
+        {
+          "tok": "dalam",
+          "raw": "dalam",
+          "start": 4.26,
+          "end": 4.8,
+          "prob": 0.991
+        },
+        {
+          "tok": "lima",
+          "raw": "lima",
+          "start": 4.8,
+          "end": 5.18,
+          "prob": 0.602
+        },
+        {
+          "tok": "menit",
+          "raw": "menit.",
+          "start": 5.18,
+          "end": 5.7,
+          "prob": 0.986
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "scene": 1,
+      "script_time_start": "00:18",
+      "script_time_end": "00:24",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Artinya, semua delapan planet, ratusan bulan, dan jutaan asteroid kalau digabung cuma 0,14 persen sisanya!",
+      "raw_start": 6.2,
+      "raw_end": 14.88,
+      "duration": 8.68,
+      "match_score": 1.0,
+      "asr_text": "Artinya semua delapan planet ratusan bulan dan jutaan asteroid kalau digabung cuma 0 ,14 persen sisanya.",
+      "words": [
+        {
+          "tok": "artinya",
+          "raw": "Artinya",
+          "start": 6.2,
+          "end": 6.96,
+          "prob": 0.99
+        },
+        {
+          "tok": "semua",
+          "raw": "semua",
+          "start": 6.96,
+          "end": 7.64,
+          "prob": 0.537
+        },
+        {
+          "tok": "delapan",
+          "raw": "delapan",
+          "start": 7.64,
+          "end": 8.08,
+          "prob": 0.846
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 8.08,
+          "end": 8.74,
+          "prob": 0.972
+        },
+        {
+          "tok": "ratusan",
+          "raw": "ratusan",
+          "start": 8.74,
+          "end": 9.4,
+          "prob": 0.813
+        },
+        {
+          "tok": "bulan",
+          "raw": "bulan",
+          "start": 9.4,
+          "end": 10.04,
+          "prob": 0.995
+        },
+        {
+          "tok": "dan",
+          "raw": "dan",
+          "start": 10.04,
+          "end": 10.38,
+          "prob": 0.957
+        },
+        {
+          "tok": "jutaan",
+          "raw": "jutaan",
+          "start": 10.38,
+          "end": 10.88,
+          "prob": 0.998
+        },
+        {
+          "tok": "asteroid",
+          "raw": "asteroid",
+          "start": 10.88,
+          "end": 11.62,
+          "prob": 0.77
+        },
+        {
+          "tok": "kalau",
+          "raw": "kalau",
+          "start": 11.62,
+          "end": 12.0,
+          "prob": 0.821
+        },
+        {
+          "tok": "digabung",
+          "raw": "digabung",
+          "start": 12.0,
+          "end": 12.64,
+          "prob": 0.964
+        },
+        {
+          "tok": "cuma",
+          "raw": "cuma",
+          "start": 12.64,
+          "end": 13.08,
+          "prob": 0.747
+        },
+        {
+          "tok": "0",
+          "raw": "0",
+          "start": 13.08,
+          "end": 13.38,
+          "prob": 0.961
+        },
+        {
+          "tok": "14",
+          "raw": ",14",
+          "start": 13.38,
+          "end": 13.96,
+          "prob": 0.81
+        },
+        {
+          "tok": "persen",
+          "raw": "persen",
+          "start": 13.96,
+          "end": 14.32,
+          "prob": 0.842
+        },
+        {
+          "tok": "sisanya",
+          "raw": "sisanya.",
+          "start": 14.32,
+          "end": 14.88,
+          "prob": 0.913
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "scene": 2,
+      "script_time_start": "00:32",
+      "script_time_end": "00:36",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Tiga, dua, satu... Liftoff!",
+      "raw_start": 15.68,
+      "raw_end": 20.34,
+      "duration": 4.66,
+      "match_score": 0.977,
+      "asr_text": "Tiga, dua, satu, lift off!",
+      "words": [
+        {
+          "tok": "tiga",
+          "raw": "Tiga,",
+          "start": 15.68,
+          "end": 16.52,
+          "prob": 0.693
+        },
+        {
+          "tok": "dua",
+          "raw": "dua,",
+          "start": 17.02,
+          "end": 17.58,
+          "prob": 0.989
+        },
+        {
+          "tok": "satu",
+          "raw": "satu,",
+          "start": 18.26,
+          "end": 18.72,
+          "prob": 0.992
+        },
+        {
+          "tok": "lift",
+          "raw": "lift",
+          "start": 19.22,
+          "end": 19.62,
+          "prob": 0.333
+        },
+        {
+          "tok": "off",
+          "raw": "off!",
+          "start": 19.62,
+          "end": 20.34,
+          "prob": 0.871
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "scene": 2,
+      "script_time_start": "00:41",
+      "script_time_end": "00:45",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Di ruang hampa ini suara nggak bisa merambat, dan dua logam polos yang nempel bisa menyatu sendiri alias Cold Welding!",
+      "raw_start": 21.44,
+      "raw_end": 30.08,
+      "duration": 8.64,
+      "match_score": 1.0,
+      "asr_text": "Di ruang hampa ini suara nggak bisa merambat. Dan dua logam polos yang nempel bisa menyatu sendiri, alias cold welding.",
+      "words": [
+        {
+          "tok": "di",
+          "raw": "Di",
+          "start": 21.44,
+          "end": 22.14,
+          "prob": 0.928
+        },
+        {
+          "tok": "ruang",
+          "raw": "ruang",
+          "start": 22.14,
+          "end": 22.38,
+          "prob": 0.997
+        },
+        {
+          "tok": "hampa",
+          "raw": "hampa",
+          "start": 22.38,
+          "end": 22.7,
+          "prob": 0.803
+        },
+        {
+          "tok": "ini",
+          "raw": "ini",
+          "start": 22.7,
+          "end": 23.08,
+          "prob": 0.996
+        },
+        {
+          "tok": "suara",
+          "raw": "suara",
+          "start": 23.08,
+          "end": 23.62,
+          "prob": 0.859
+        },
+        {
+          "tok": "nggak",
+          "raw": "nggak",
+          "start": 23.62,
+          "end": 23.8,
+          "prob": 0.521
+        },
+        {
+          "tok": "bisa",
+          "raw": "bisa",
+          "start": 23.8,
+          "end": 24.02,
+          "prob": 0.997
+        },
+        {
+          "tok": "merambat",
+          "raw": "merambat.",
+          "start": 24.02,
+          "end": 24.68,
+          "prob": 0.977
+        },
+        {
+          "tok": "dan",
+          "raw": "Dan",
+          "start": 24.88,
+          "end": 25.5,
+          "prob": 0.979
+        },
+        {
+          "tok": "dua",
+          "raw": "dua",
+          "start": 25.5,
+          "end": 25.84,
+          "prob": 0.694
+        },
+        {
+          "tok": "logam",
+          "raw": "logam",
+          "start": 25.84,
+          "end": 26.2,
+          "prob": 0.823
+        },
+        {
+          "tok": "polos",
+          "raw": "polos",
+          "start": 26.2,
+          "end": 26.5,
+          "prob": 0.966
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 26.5,
+          "end": 26.68,
+          "prob": 0.994
+        },
+        {
+          "tok": "nempel",
+          "raw": "nempel",
+          "start": 26.68,
+          "end": 27.26,
+          "prob": 0.976
+        },
+        {
+          "tok": "bisa",
+          "raw": "bisa",
+          "start": 27.26,
+          "end": 27.6,
+          "prob": 0.991
+        },
+        {
+          "tok": "menyatu",
+          "raw": "menyatu",
+          "start": 27.6,
+          "end": 27.94,
+          "prob": 0.667
+        },
+        {
+          "tok": "sendiri",
+          "raw": "sendiri,",
+          "start": 27.94,
+          "end": 28.38,
+          "prob": 0.985
+        },
+        {
+          "tok": "alias",
+          "raw": "alias",
+          "start": 28.38,
+          "end": 29.22,
+          "prob": 0.721
+        },
+        {
+          "tok": "cold",
+          "raw": "cold",
+          "start": 29.22,
+          "end": 29.64,
+          "prob": 0.821
+        },
+        {
+          "tok": "welding",
+          "raw": "welding.",
+          "start": 29.64,
+          "end": 30.08,
+          "prob": 0.8
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "scene": 3,
+      "script_time_start": "00:49",
+      "script_time_end": "00:57",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Tahu nggak? Ukuran Matahari itu sangat masif sampai-sampai 1 JUTA planet seukuran Bumi bisa muat di dalamnya!",
+      "raw_start": 30.8,
+      "raw_end": 38.4,
+      "duration": 7.6,
+      "match_score": 0.995,
+      "asr_text": "Tahu nggak, ukuran matahari itu sangat masif. Sampai -sampai 1 juta planet seukuran bumi bisa muat didalamnya.",
+      "words": [
+        {
+          "tok": "tahu",
+          "raw": "Tahu",
+          "start": 30.8,
+          "end": 31.12,
+          "prob": 0.507
+        },
+        {
+          "tok": "nggak",
+          "raw": "nggak,",
+          "start": 31.12,
+          "end": 31.34,
+          "prob": 0.461
+        },
+        {
+          "tok": "ukuran",
+          "raw": "ukuran",
+          "start": 31.74,
+          "end": 32.02,
+          "prob": 0.973
+        },
+        {
+          "tok": "matahari",
+          "raw": "matahari",
+          "start": 32.02,
+          "end": 32.5,
+          "prob": 0.964
+        },
+        {
+          "tok": "itu",
+          "raw": "itu",
+          "start": 32.5,
+          "end": 32.8,
+          "prob": 0.995
+        },
+        {
+          "tok": "sangat",
+          "raw": "sangat",
+          "start": 32.8,
+          "end": 33.08,
+          "prob": 0.982
+        },
+        {
+          "tok": "masif",
+          "raw": "masif.",
+          "start": 33.08,
+          "end": 33.68,
+          "prob": 0.967
+        },
+        {
+          "tok": "sampai",
+          "raw": "Sampai",
+          "start": 33.86,
+          "end": 34.24,
+          "prob": 0.957
+        },
+        {
+          "tok": "sampai",
+          "raw": "-sampai",
+          "start": 34.24,
+          "end": 34.86,
+          "prob": 0.885
+        },
+        {
+          "tok": "1",
+          "raw": "1",
+          "start": 34.86,
+          "end": 35.3,
+          "prob": 0.557
+        },
+        {
+          "tok": "juta",
+          "raw": "juta",
+          "start": 35.3,
+          "end": 35.68,
+          "prob": 0.972
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 35.68,
+          "end": 36.1,
+          "prob": 0.84
+        },
+        {
+          "tok": "seukuran",
+          "raw": "seukuran",
+          "start": 36.1,
+          "end": 36.58,
+          "prob": 0.956
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi",
+          "start": 36.58,
+          "end": 37.06,
+          "prob": 0.966
+        },
+        {
+          "tok": "bisa",
+          "raw": "bisa",
+          "start": 37.06,
+          "end": 37.38,
+          "prob": 0.984
+        },
+        {
+          "tok": "muat",
+          "raw": "muat",
+          "start": 37.38,
+          "end": 37.84,
+          "prob": 0.651
+        },
+        {
+          "tok": "didalamnya",
+          "raw": "didalamnya.",
+          "start": 37.84,
+          "end": 38.4,
+          "prob": 0.846
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "scene": 3,
+      "script_time_start": "01:05",
+      "script_time_end": "01:13",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Tapi ini yang paling gila: cahaya Matahari yang menyentuh wajahmu hari ini sebenarnya lahir di inti Matahari 100.000 tahun lalu!",
+      "raw_start": 39.12,
+      "raw_end": 48.16,
+      "duration": 9.04,
+      "match_score": 0.996,
+      "asr_text": "Tapi ini yang paling gila. Cahaya matahari yang menyentuh wajahmu hari ini sebenarnya lahir diinti matahari 100 .000 tahun lalu.",
+      "words": [
+        {
+          "tok": "tapi",
+          "raw": "Tapi",
+          "start": 39.12,
+          "end": 39.88,
+          "prob": 0.994
+        },
+        {
+          "tok": "ini",
+          "raw": "ini",
+          "start": 39.88,
+          "end": 40.5,
+          "prob": 0.66
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 40.5,
+          "end": 40.7,
+          "prob": 0.986
+        },
+        {
+          "tok": "paling",
+          "raw": "paling",
+          "start": 40.7,
+          "end": 40.9,
+          "prob": 0.999
+        },
+        {
+          "tok": "gila",
+          "raw": "gila.",
+          "start": 40.9,
+          "end": 41.2,
+          "prob": 0.991
+        },
+        {
+          "tok": "cahaya",
+          "raw": "Cahaya",
+          "start": 41.78,
+          "end": 42.12,
+          "prob": 0.966
+        },
+        {
+          "tok": "matahari",
+          "raw": "matahari",
+          "start": 42.12,
+          "end": 42.7,
+          "prob": 0.996
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 42.7,
+          "end": 42.9,
+          "prob": 0.99
+        },
+        {
+          "tok": "menyentuh",
+          "raw": "menyentuh",
+          "start": 42.9,
+          "end": 43.24,
+          "prob": 0.905
+        },
+        {
+          "tok": "wajahmu",
+          "raw": "wajahmu",
+          "start": 43.24,
+          "end": 43.68,
+          "prob": 0.822
+        },
+        {
+          "tok": "hari",
+          "raw": "hari",
+          "start": 43.68,
+          "end": 43.86,
+          "prob": 0.997
+        },
+        {
+          "tok": "ini",
+          "raw": "ini",
+          "start": 43.86,
+          "end": 44.26,
+          "prob": 0.999
+        },
+        {
+          "tok": "sebenarnya",
+          "raw": "sebenarnya",
+          "start": 44.26,
+          "end": 45.14,
+          "prob": 0.796
+        },
+        {
+          "tok": "lahir",
+          "raw": "lahir",
+          "start": 45.14,
+          "end": 45.68,
+          "prob": 0.993
+        },
+        {
+          "tok": "diinti",
+          "raw": "diinti",
+          "start": 45.68,
+          "end": 46.08,
+          "prob": 0.853
+        },
+        {
+          "tok": "matahari",
+          "raw": "matahari",
+          "start": 46.08,
+          "end": 46.64,
+          "prob": 0.998
+        },
+        {
+          "tok": "100",
+          "raw": "100",
+          "start": 46.64,
+          "end": 47.02,
+          "prob": 0.847
+        },
+        {
+          "tok": "000",
+          "raw": ".000",
+          "start": 47.02,
+          "end": 47.54,
+          "prob": 0.853
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 47.54,
+          "end": 47.76,
+          "prob": 0.998
+        },
+        {
+          "tok": "lalu",
+          "raw": "lalu.",
+          "start": 47.76,
+          "end": 48.16,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "scene": 4,
+      "script_time_start": "01:27",
+      "script_time_end": "01:35",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Uniknya, karena inti besinya mendingin, Merkurius terus menyusut dan keriput! Diameternya sudah mengecil lebih dari 14 kilometer!",
+      "raw_start": 48.88,
+      "raw_end": 57.86,
+      "duration": 8.98,
+      "match_score": 0.971,
+      "asr_text": "Uniknya karena inti besinya mendingin, merkurius terus menyusut dan keriput. Diameternya sudah mengecil lebih dari 14 km.",
+      "words": [
+        {
+          "tok": "uniknya",
+          "raw": "Uniknya",
+          "start": 48.88,
+          "end": 49.72,
+          "prob": 0.988
+        },
+        {
+          "tok": "karena",
+          "raw": "karena",
+          "start": 49.72,
+          "end": 50.2,
+          "prob": 0.688
+        },
+        {
+          "tok": "inti",
+          "raw": "inti",
+          "start": 50.2,
+          "end": 50.54,
+          "prob": 0.668
+        },
+        {
+          "tok": "besinya",
+          "raw": "besinya",
+          "start": 50.54,
+          "end": 50.86,
+          "prob": 0.93
+        },
+        {
+          "tok": "mendingin",
+          "raw": "mendingin,",
+          "start": 50.86,
+          "end": 51.62,
+          "prob": 0.8
+        },
+        {
+          "tok": "merkurius",
+          "raw": "merkurius",
+          "start": 51.98,
+          "end": 52.56,
+          "prob": 0.683
+        },
+        {
+          "tok": "terus",
+          "raw": "terus",
+          "start": 52.56,
+          "end": 52.86,
+          "prob": 0.714
+        },
+        {
+          "tok": "menyusut",
+          "raw": "menyusut",
+          "start": 52.86,
+          "end": 53.52,
+          "prob": 0.954
+        },
+        {
+          "tok": "dan",
+          "raw": "dan",
+          "start": 53.52,
+          "end": 53.8,
+          "prob": 0.949
+        },
+        {
+          "tok": "keriput",
+          "raw": "keriput.",
+          "start": 53.8,
+          "end": 54.4,
+          "prob": 0.924
+        },
+        {
+          "tok": "diameternya",
+          "raw": "Diameternya",
+          "start": 54.76,
+          "end": 55.58,
+          "prob": 0.803
+        },
+        {
+          "tok": "sudah",
+          "raw": "sudah",
+          "start": 55.58,
+          "end": 55.8,
+          "prob": 0.981
+        },
+        {
+          "tok": "mengecil",
+          "raw": "mengecil",
+          "start": 55.8,
+          "end": 56.36,
+          "prob": 0.801
+        },
+        {
+          "tok": "lebih",
+          "raw": "lebih",
+          "start": 56.36,
+          "end": 56.78,
+          "prob": 0.978
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 56.78,
+          "end": 56.98,
+          "prob": 0.966
+        },
+        {
+          "tok": "14",
+          "raw": "14",
+          "start": 56.98,
+          "end": 57.54,
+          "prob": 0.995
+        },
+        {
+          "tok": "km",
+          "raw": "km.",
+          "start": 57.54,
+          "end": 57.86,
+          "prob": 0.532
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "scene": 4,
+      "script_time_start": "01:41",
+      "script_time_end": "01:51",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Tapi jangan salah! Biarpun Merkurius paling dekat, Venus adalah planet paling panas berkat efek rumah kaca ekstrem yang bisa melelehkan logam timah!",
+      "raw_start": 58.74,
+      "raw_end": 68.38,
+      "duration": 9.64,
+      "match_score": 0.993,
+      "asr_text": "Tapi jangan salah biarpun merkurius paling dekat, Venus adalah planet paling panas, berkat efek rumah kaca ekstrim yang bisa melelehkan logam timah.",
+      "words": [
+        {
+          "tok": "tapi",
+          "raw": "Tapi",
+          "start": 58.74,
+          "end": 59.54,
+          "prob": 0.548
+        },
+        {
+          "tok": "jangan",
+          "raw": "jangan",
+          "start": 59.54,
+          "end": 60.0,
+          "prob": 0.839
+        },
+        {
+          "tok": "salah",
+          "raw": "salah",
+          "start": 60.0,
+          "end": 60.44,
+          "prob": 0.997
+        },
+        {
+          "tok": "biarpun",
+          "raw": "biarpun",
+          "start": 60.44,
+          "end": 61.22,
+          "prob": 0.783
+        },
+        {
+          "tok": "merkurius",
+          "raw": "merkurius",
+          "start": 61.22,
+          "end": 61.7,
+          "prob": 0.52
+        },
+        {
+          "tok": "paling",
+          "raw": "paling",
+          "start": 61.7,
+          "end": 61.94,
+          "prob": 0.987
+        },
+        {
+          "tok": "dekat",
+          "raw": "dekat,",
+          "start": 61.94,
+          "end": 62.46,
+          "prob": 0.994
+        },
+        {
+          "tok": "venus",
+          "raw": "Venus",
+          "start": 62.82,
+          "end": 63.12,
+          "prob": 0.926
+        },
+        {
+          "tok": "adalah",
+          "raw": "adalah",
+          "start": 63.12,
+          "end": 63.46,
+          "prob": 0.997
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 63.46,
+          "end": 63.86,
+          "prob": 0.911
+        },
+        {
+          "tok": "paling",
+          "raw": "paling",
+          "start": 63.86,
+          "end": 64.12,
+          "prob": 0.981
+        },
+        {
+          "tok": "panas",
+          "raw": "panas,",
+          "start": 64.12,
+          "end": 64.68,
+          "prob": 0.987
+        },
+        {
+          "tok": "berkat",
+          "raw": "berkat",
+          "start": 64.92,
+          "end": 65.44,
+          "prob": 0.988
+        },
+        {
+          "tok": "efek",
+          "raw": "efek",
+          "start": 65.44,
+          "end": 65.84,
+          "prob": 0.976
+        },
+        {
+          "tok": "rumah",
+          "raw": "rumah",
+          "start": 65.84,
+          "end": 66.0,
+          "prob": 0.975
+        },
+        {
+          "tok": "kaca",
+          "raw": "kaca",
+          "start": 66.0,
+          "end": 66.34,
+          "prob": 0.986
+        },
+        {
+          "tok": "ekstrim",
+          "raw": "ekstrim",
+          "start": 66.34,
+          "end": 66.82,
+          "prob": 0.843
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 66.82,
+          "end": 66.98,
+          "prob": 0.971
+        },
+        {
+          "tok": "bisa",
+          "raw": "bisa",
+          "start": 66.98,
+          "end": 67.18,
+          "prob": 0.992
+        },
+        {
+          "tok": "melelehkan",
+          "raw": "melelehkan",
+          "start": 67.18,
+          "end": 67.72,
+          "prob": 0.944
+        },
+        {
+          "tok": "logam",
+          "raw": "logam",
+          "start": 67.72,
+          "end": 67.98,
+          "prob": 0.886
+        },
+        {
+          "tok": "timah",
+          "raw": "timah.",
+          "start": 67.98,
+          "end": 68.38,
+          "prob": 0.876
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "scene": 4,
+      "script_time_start": "02:00",
+      "script_time_end": "02:10",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Belum cukup ekstrem? Awan Venus menurunkan hujan asam sulfat, dan puncak pegunungannya diselimuti salju dari logam timbal dan bismut!",
+      "raw_start": 68.84,
+      "raw_end": 77.14,
+      "duration": 8.3,
+      "match_score": 0.992,
+      "asr_text": "Belum cukup ekstrim, awan Venus menurunkan hujan asam sulfat dan puncak pegunungannya diselimuti salju dari logam timbal dan bismut.",
+      "words": [
+        {
+          "tok": "belum",
+          "raw": "Belum",
+          "start": 68.84,
+          "end": 69.32,
+          "prob": 0.915
+        },
+        {
+          "tok": "cukup",
+          "raw": "cukup",
+          "start": 69.32,
+          "end": 69.58,
+          "prob": 0.999
+        },
+        {
+          "tok": "ekstrim",
+          "raw": "ekstrim,",
+          "start": 69.58,
+          "end": 70.04,
+          "prob": 0.991
+        },
+        {
+          "tok": "awan",
+          "raw": "awan",
+          "start": 70.6,
+          "end": 70.84,
+          "prob": 0.908
+        },
+        {
+          "tok": "venus",
+          "raw": "Venus",
+          "start": 70.84,
+          "end": 71.24,
+          "prob": 0.98
+        },
+        {
+          "tok": "menurunkan",
+          "raw": "menurunkan",
+          "start": 71.24,
+          "end": 71.8,
+          "prob": 0.897
+        },
+        {
+          "tok": "hujan",
+          "raw": "hujan",
+          "start": 71.8,
+          "end": 72.06,
+          "prob": 0.962
+        },
+        {
+          "tok": "asam",
+          "raw": "asam",
+          "start": 72.06,
+          "end": 72.36,
+          "prob": 0.907
+        },
+        {
+          "tok": "sulfat",
+          "raw": "sulfat",
+          "start": 72.36,
+          "end": 72.9,
+          "prob": 0.746
+        },
+        {
+          "tok": "dan",
+          "raw": "dan",
+          "start": 72.9,
+          "end": 73.34,
+          "prob": 0.822
+        },
+        {
+          "tok": "puncak",
+          "raw": "puncak",
+          "start": 73.34,
+          "end": 73.64,
+          "prob": 0.975
+        },
+        {
+          "tok": "pegunungannya",
+          "raw": "pegunungannya",
+          "start": 73.64,
+          "end": 74.44,
+          "prob": 0.911
+        },
+        {
+          "tok": "diselimuti",
+          "raw": "diselimuti",
+          "start": 74.44,
+          "end": 74.98,
+          "prob": 0.76
+        },
+        {
+          "tok": "salju",
+          "raw": "salju",
+          "start": 74.98,
+          "end": 75.54,
+          "prob": 0.885
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 75.54,
+          "end": 75.86,
+          "prob": 0.983
+        },
+        {
+          "tok": "logam",
+          "raw": "logam",
+          "start": 75.86,
+          "end": 76.2,
+          "prob": 0.962
+        },
+        {
+          "tok": "timbal",
+          "raw": "timbal",
+          "start": 76.2,
+          "end": 76.6,
+          "prob": 0.985
+        },
+        {
+          "tok": "dan",
+          "raw": "dan",
+          "start": 76.6,
+          "end": 76.78,
+          "prob": 0.996
+        },
+        {
+          "tok": "bismut",
+          "raw": "bismut.",
+          "start": 76.78,
+          "end": 77.14,
+          "prob": 0.622
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "scene": 5,
+      "script_time_start": "02:17",
+      "script_time_end": "02:25",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Dan Bumi itu nggak bulat sempurna lho! Putaran porosnya bikin garis khatulistiwa menggembung 43 kilometer lebih lebar dibanding kutubnya!",
+      "raw_start": 78.08,
+      "raw_end": 86.96,
+      "duration": 8.88,
+      "match_score": 0.943,
+      "asr_text": "Dan bumi itu nggak bulat sempurna loh, putaran polosnya bikin garis katul istiwa menggembung 43 km lebih lebar dibanding kutupnya.",
+      "words": [
+        {
+          "tok": "dan",
+          "raw": "Dan",
+          "start": 78.08,
+          "end": 78.42,
+          "prob": 0.986
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi",
+          "start": 78.42,
+          "end": 78.98,
+          "prob": 0.754
+        },
+        {
+          "tok": "itu",
+          "raw": "itu",
+          "start": 78.98,
+          "end": 79.26,
+          "prob": 0.991
+        },
+        {
+          "tok": "nggak",
+          "raw": "nggak",
+          "start": 79.26,
+          "end": 79.44,
+          "prob": 0.281
+        },
+        {
+          "tok": "bulat",
+          "raw": "bulat",
+          "start": 79.44,
+          "end": 79.7,
+          "prob": 0.96
+        },
+        {
+          "tok": "sempurna",
+          "raw": "sempurna",
+          "start": 79.7,
+          "end": 80.18,
+          "prob": 0.966
+        },
+        {
+          "tok": "loh",
+          "raw": "loh,",
+          "start": 80.18,
+          "end": 80.4,
+          "prob": 0.784
+        },
+        {
+          "tok": "putaran",
+          "raw": "putaran",
+          "start": 80.86,
+          "end": 81.16,
+          "prob": 0.967
+        },
+        {
+          "tok": "polosnya",
+          "raw": "polosnya",
+          "start": 81.16,
+          "end": 81.84,
+          "prob": 0.645
+        },
+        {
+          "tok": "bikin",
+          "raw": "bikin",
+          "start": 81.84,
+          "end": 82.3,
+          "prob": 0.927
+        },
+        {
+          "tok": "garis",
+          "raw": "garis",
+          "start": 82.3,
+          "end": 82.48,
+          "prob": 0.57
+        },
+        {
+          "tok": "katul",
+          "raw": "katul",
+          "start": 82.48,
+          "end": 82.82,
+          "prob": 0.817
+        },
+        {
+          "tok": "istiwa",
+          "raw": "istiwa",
+          "start": 82.82,
+          "end": 83.26,
+          "prob": 0.639
+        },
+        {
+          "tok": "menggembung",
+          "raw": "menggembung",
+          "start": 83.26,
+          "end": 83.82,
+          "prob": 0.91
+        },
+        {
+          "tok": "43",
+          "raw": "43",
+          "start": 83.82,
+          "end": 84.46,
+          "prob": 0.995
+        },
+        {
+          "tok": "km",
+          "raw": "km",
+          "start": 84.46,
+          "end": 85.1,
+          "prob": 0.531
+        },
+        {
+          "tok": "lebih",
+          "raw": "lebih",
+          "start": 85.1,
+          "end": 85.64,
+          "prob": 0.964
+        },
+        {
+          "tok": "lebar",
+          "raw": "lebar",
+          "start": 85.64,
+          "end": 86.04,
+          "prob": 0.98
+        },
+        {
+          "tok": "dibanding",
+          "raw": "dibanding",
+          "start": 86.04,
+          "end": 86.44,
+          "prob": 0.968
+        },
+        {
+          "tok": "kutupnya",
+          "raw": "kutupnya.",
+          "start": 86.44,
+          "end": 86.96,
+          "prob": 0.838
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "scene": 5,
+      "script_time_start": "02:32",
+      "script_time_end": "02:38",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Lalu geser ke Mars. Di planet merah ini ada gunung berapi Olympus Mons...",
+      "raw_start": 87.76,
+      "raw_end": 92.7,
+      "duration": 4.94,
+      "match_score": 1.0,
+      "asr_text": "Lalu geser ke Mars. Di planet merah ini ada gunung berapi Olympus Mons.",
+      "words": [
+        {
+          "tok": "lalu",
+          "raw": "Lalu",
+          "start": 87.76,
+          "end": 88.16,
+          "prob": 0.844
+        },
+        {
+          "tok": "geser",
+          "raw": "geser",
+          "start": 88.16,
+          "end": 88.52,
+          "prob": 0.83
+        },
+        {
+          "tok": "ke",
+          "raw": "ke",
+          "start": 88.52,
+          "end": 88.66,
+          "prob": 0.996
+        },
+        {
+          "tok": "mars",
+          "raw": "Mars.",
+          "start": 88.66,
+          "end": 88.88,
+          "prob": 0.884
+        },
+        {
+          "tok": "di",
+          "raw": "Di",
+          "start": 89.36,
+          "end": 89.54,
+          "prob": 0.992
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 89.54,
+          "end": 89.8,
+          "prob": 0.921
+        },
+        {
+          "tok": "merah",
+          "raw": "merah",
+          "start": 89.8,
+          "end": 90.16,
+          "prob": 0.99
+        },
+        {
+          "tok": "ini",
+          "raw": "ini",
+          "start": 90.16,
+          "end": 90.52,
+          "prob": 0.991
+        },
+        {
+          "tok": "ada",
+          "raw": "ada",
+          "start": 90.52,
+          "end": 91.02,
+          "prob": 0.709
+        },
+        {
+          "tok": "gunung",
+          "raw": "gunung",
+          "start": 91.02,
+          "end": 91.3,
+          "prob": 0.913
+        },
+        {
+          "tok": "berapi",
+          "raw": "berapi",
+          "start": 91.3,
+          "end": 91.7,
+          "prob": 0.96
+        },
+        {
+          "tok": "olympus",
+          "raw": "Olympus",
+          "start": 91.7,
+          "end": 92.36,
+          "prob": 0.721
+        },
+        {
+          "tok": "mons",
+          "raw": "Mons.",
+          "start": 92.36,
+          "end": 92.7,
+          "prob": 0.719
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "scene": 5,
+      "script_time_start": "02:45",
+      "script_time_end": "02:53",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Saking lebarnya—seukuran negara Prancis—kalau kamu berdiri di puncaknya, kamu nggak bakal sadar lagi di atas gunung karena lerengnya tertutup lengkungan planet!",
+      "raw_start": 92.96,
+      "raw_end": 101.98,
+      "duration": 9.02,
+      "match_score": 0.99,
+      "asr_text": "Saking lebarnya, seukuran negara Perancis, kalau kamu berdiri di puncaknya, kamu nggak bakal sadar lagi di atas gunung karena lerenya tertutup lengkungan planet.",
+      "words": [
+        {
+          "tok": "saking",
+          "raw": "Saking",
+          "start": 92.96,
+          "end": 93.4,
+          "prob": 0.865
+        },
+        {
+          "tok": "lebarnya",
+          "raw": "lebarnya,",
+          "start": 93.4,
+          "end": 94.1,
+          "prob": 0.865
+        },
+        {
+          "tok": "seukuran",
+          "raw": "seukuran",
+          "start": 94.4,
+          "end": 94.78,
+          "prob": 0.95
+        },
+        {
+          "tok": "negara",
+          "raw": "negara",
+          "start": 94.78,
+          "end": 95.1,
+          "prob": 0.972
+        },
+        {
+          "tok": "perancis",
+          "raw": "Perancis,",
+          "start": 95.1,
+          "end": 95.68,
+          "prob": 0.739
+        },
+        {
+          "tok": "kalau",
+          "raw": "kalau",
+          "start": 95.96,
+          "end": 96.14,
+          "prob": 0.739
+        },
+        {
+          "tok": "kamu",
+          "raw": "kamu",
+          "start": 96.14,
+          "end": 96.36,
+          "prob": 0.989
+        },
+        {
+          "tok": "berdiri",
+          "raw": "berdiri",
+          "start": 96.36,
+          "end": 96.7,
+          "prob": 0.984
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 96.7,
+          "end": 96.86,
+          "prob": 0.93
+        },
+        {
+          "tok": "puncaknya",
+          "raw": "puncaknya,",
+          "start": 96.86,
+          "end": 97.46,
+          "prob": 0.935
+        },
+        {
+          "tok": "kamu",
+          "raw": "kamu",
+          "start": 97.68,
+          "end": 97.88,
+          "prob": 0.989
+        },
+        {
+          "tok": "nggak",
+          "raw": "nggak",
+          "start": 97.88,
+          "end": 98.04,
+          "prob": 0.399
+        },
+        {
+          "tok": "bakal",
+          "raw": "bakal",
+          "start": 98.04,
+          "end": 98.3,
+          "prob": 0.954
+        },
+        {
+          "tok": "sadar",
+          "raw": "sadar",
+          "start": 98.3,
+          "end": 98.7,
+          "prob": 0.985
+        },
+        {
+          "tok": "lagi",
+          "raw": "lagi",
+          "start": 98.7,
+          "end": 98.9,
+          "prob": 0.995
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 98.9,
+          "end": 99.02,
+          "prob": 0.998
+        },
+        {
+          "tok": "atas",
+          "raw": "atas",
+          "start": 99.02,
+          "end": 99.22,
+          "prob": 0.905
+        },
+        {
+          "tok": "gunung",
+          "raw": "gunung",
+          "start": 99.22,
+          "end": 99.6,
+          "prob": 0.989
+        },
+        {
+          "tok": "karena",
+          "raw": "karena",
+          "start": 99.6,
+          "end": 100.22,
+          "prob": 0.573
+        },
+        {
+          "tok": "lerenya",
+          "raw": "lerenya",
+          "start": 100.22,
+          "end": 100.82,
+          "prob": 0.586
+        },
+        {
+          "tok": "tertutup",
+          "raw": "tertutup",
+          "start": 100.82,
+          "end": 101.22,
+          "prob": 0.994
+        },
+        {
+          "tok": "lengkungan",
+          "raw": "lengkungan",
+          "start": 101.22,
+          "end": 101.62,
+          "prob": 0.882
+        },
+        {
+          "tok": "planet",
+          "raw": "planet.",
+          "start": 101.62,
+          "end": 101.98,
+          "prob": 0.992
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "scene": 6,
+      "script_time_start": "03:00",
+      "script_time_end": "03:04",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Masuk ke zona raksasa gas! Ini Jupiter.",
+      "raw_start": 102.7,
+      "raw_end": 105.22,
+      "duration": 2.52,
+      "match_score": 0.986,
+      "asr_text": "Masuk ke zona Raksasagas, ini Jupiter.",
+      "words": [
+        {
+          "tok": "masuk",
+          "raw": "Masuk",
+          "start": 102.7,
+          "end": 103.24,
+          "prob": 0.948
+        },
+        {
+          "tok": "ke",
+          "raw": "ke",
+          "start": 103.24,
+          "end": 103.4,
+          "prob": 0.999
+        },
+        {
+          "tok": "zona",
+          "raw": "zona",
+          "start": 103.4,
+          "end": 103.62,
+          "prob": 0.851
+        },
+        {
+          "tok": "raksasagas",
+          "raw": "Raksasagas,",
+          "start": 103.62,
+          "end": 104.36,
+          "prob": 0.859
+        },
+        {
+          "tok": "ini",
+          "raw": "ini",
+          "start": 104.64,
+          "end": 104.94,
+          "prob": 0.971
+        },
+        {
+          "tok": "jupiter",
+          "raw": "Jupiter.",
+          "start": 104.94,
+          "end": 105.22,
+          "prob": 0.732
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "scene": 6,
+      "script_time_start": "03:13",
+      "script_time_end": "03:22",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Fakta langkanya: Jupiter itu punya hari terpendek di tata surya! Meski badannya raksasa, dia berputar super ngebut cuma dalam 9 jam 55 menit!",
+      "raw_start": 106.06,
+      "raw_end": 116.22,
+      "duration": 10.16,
+      "match_score": 0.985,
+      "asr_text": "Faktal angkanya, Jupiter itu punya hari terpendek di Tata Suria. Meski badannya raksasa, dia berputar super ngebut, cuma dalam 9 jam 55 menit.",
+      "words": [
+        {
+          "tok": "faktal",
+          "raw": "Faktal",
+          "start": 106.06,
+          "end": 106.46,
+          "prob": 0.756
+        },
+        {
+          "tok": "angkanya",
+          "raw": "angkanya,",
+          "start": 106.46,
+          "end": 107.04,
+          "prob": 0.89
+        },
+        {
+          "tok": "jupiter",
+          "raw": "Jupiter",
+          "start": 107.36,
+          "end": 107.58,
+          "prob": 0.982
+        },
+        {
+          "tok": "itu",
+          "raw": "itu",
+          "start": 107.58,
+          "end": 108.02,
+          "prob": 0.995
+        },
+        {
+          "tok": "punya",
+          "raw": "punya",
+          "start": 108.02,
+          "end": 108.3,
+          "prob": 0.989
+        },
+        {
+          "tok": "hari",
+          "raw": "hari",
+          "start": 108.3,
+          "end": 108.54,
+          "prob": 0.954
+        },
+        {
+          "tok": "terpendek",
+          "raw": "terpendek",
+          "start": 108.54,
+          "end": 109.12,
+          "prob": 0.931
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 109.12,
+          "end": 109.3,
+          "prob": 0.95
+        },
+        {
+          "tok": "tata",
+          "raw": "Tata",
+          "start": 109.3,
+          "end": 109.42,
+          "prob": 0.806
+        },
+        {
+          "tok": "suria",
+          "raw": "Suria.",
+          "start": 109.42,
+          "end": 109.86,
+          "prob": 0.825
+        },
+        {
+          "tok": "meski",
+          "raw": "Meski",
+          "start": 110.3,
+          "end": 110.68,
+          "prob": 0.97
+        },
+        {
+          "tok": "badannya",
+          "raw": "badannya",
+          "start": 110.68,
+          "end": 110.98,
+          "prob": 0.806
+        },
+        {
+          "tok": "raksasa",
+          "raw": "raksasa,",
+          "start": 110.98,
+          "end": 111.58,
+          "prob": 0.831
+        },
+        {
+          "tok": "dia",
+          "raw": "dia",
+          "start": 112.04,
+          "end": 112.24,
+          "prob": 0.975
+        },
+        {
+          "tok": "berputar",
+          "raw": "berputar",
+          "start": 112.24,
+          "end": 112.76,
+          "prob": 0.987
+        },
+        {
+          "tok": "super",
+          "raw": "super",
+          "start": 112.76,
+          "end": 113.18,
+          "prob": 0.9
+        },
+        {
+          "tok": "ngebut",
+          "raw": "ngebut,",
+          "start": 113.18,
+          "end": 113.6,
+          "prob": 0.729
+        },
+        {
+          "tok": "cuma",
+          "raw": "cuma",
+          "start": 113.88,
+          "end": 114.18,
+          "prob": 0.917
+        },
+        {
+          "tok": "dalam",
+          "raw": "dalam",
+          "start": 114.18,
+          "end": 114.5,
+          "prob": 0.998
+        },
+        {
+          "tok": "9",
+          "raw": "9",
+          "start": 114.5,
+          "end": 114.74,
+          "prob": 0.554
+        },
+        {
+          "tok": "jam",
+          "raw": "jam",
+          "start": 114.74,
+          "end": 115.16,
+          "prob": 0.992
+        },
+        {
+          "tok": "55",
+          "raw": "55",
+          "start": 115.16,
+          "end": 115.64,
+          "prob": 0.972
+        },
+        {
+          "tok": "menit",
+          "raw": "menit.",
+          "start": 115.64,
+          "end": 116.22,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "scene": 6,
+      "script_time_start": "03:31",
+      "script_time_end": "03:40",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Dan petir raksasa Jupiter membakar gas metana jadi jelaga karbon yang saat jatuh ke bawah berubah menjadi hujan berlian asli!",
+      "raw_start": 116.22,
+      "raw_end": 124.3,
+      "duration": 8.08,
+      "match_score": 0.992,
+      "asr_text": "Dan petir raksasa Jupiter membakar gas metana jadi jelaga karbon, yang saat jatuh ke bawah berubah menjadi hujan merlian asli.",
+      "words": [
+        {
+          "tok": "dan",
+          "raw": "Dan",
+          "start": 116.22,
+          "end": 117.02,
+          "prob": 0.827
+        },
+        {
+          "tok": "petir",
+          "raw": "petir",
+          "start": 117.02,
+          "end": 117.34,
+          "prob": 0.908
+        },
+        {
+          "tok": "raksasa",
+          "raw": "raksasa",
+          "start": 117.34,
+          "end": 117.6,
+          "prob": 0.685
+        },
+        {
+          "tok": "jupiter",
+          "raw": "Jupiter",
+          "start": 117.6,
+          "end": 118.1,
+          "prob": 0.621
+        },
+        {
+          "tok": "membakar",
+          "raw": "membakar",
+          "start": 118.1,
+          "end": 118.92,
+          "prob": 0.822
+        },
+        {
+          "tok": "gas",
+          "raw": "gas",
+          "start": 118.92,
+          "end": 119.12,
+          "prob": 0.918
+        },
+        {
+          "tok": "metana",
+          "raw": "metana",
+          "start": 119.12,
+          "end": 119.56,
+          "prob": 0.775
+        },
+        {
+          "tok": "jadi",
+          "raw": "jadi",
+          "start": 119.56,
+          "end": 119.82,
+          "prob": 0.953
+        },
+        {
+          "tok": "jelaga",
+          "raw": "jelaga",
+          "start": 119.82,
+          "end": 120.14,
+          "prob": 0.908
+        },
+        {
+          "tok": "karbon",
+          "raw": "karbon,",
+          "start": 120.14,
+          "end": 120.62,
+          "prob": 0.89
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 120.96,
+          "end": 121.14,
+          "prob": 0.978
+        },
+        {
+          "tok": "saat",
+          "raw": "saat",
+          "start": 121.14,
+          "end": 121.34,
+          "prob": 0.992
+        },
+        {
+          "tok": "jatuh",
+          "raw": "jatuh",
+          "start": 121.34,
+          "end": 121.72,
+          "prob": 0.938
+        },
+        {
+          "tok": "ke",
+          "raw": "ke",
+          "start": 121.72,
+          "end": 121.82,
+          "prob": 0.989
+        },
+        {
+          "tok": "bawah",
+          "raw": "bawah",
+          "start": 121.82,
+          "end": 122.32,
+          "prob": 0.794
+        },
+        {
+          "tok": "berubah",
+          "raw": "berubah",
+          "start": 122.32,
+          "end": 122.82,
+          "prob": 0.95
+        },
+        {
+          "tok": "menjadi",
+          "raw": "menjadi",
+          "start": 122.82,
+          "end": 123.12,
+          "prob": 0.998
+        },
+        {
+          "tok": "hujan",
+          "raw": "hujan",
+          "start": 123.12,
+          "end": 123.54,
+          "prob": 0.966
+        },
+        {
+          "tok": "merlian",
+          "raw": "merlian",
+          "start": 123.54,
+          "end": 123.86,
+          "prob": 0.799
+        },
+        {
+          "tok": "asli",
+          "raw": "asli.",
+          "start": 123.86,
+          "end": 124.3,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "scene": 7,
+      "script_time_start": "03:40",
+      "script_time_end": "03:47",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Bicara soal fashion, Saturnus juaranya! Tapi cincin cantiknya itu tidak padat lho.",
+      "raw_start": 124.98,
+      "raw_end": 130.56,
+      "duration": 5.58,
+      "match_score": 0.975,
+      "asr_text": "Bicara soal fashion, satu urnus juaranya. Tapi, cincin cantiknya itu tidak padat loh.",
+      "words": [
+        {
+          "tok": "bicara",
+          "raw": "Bicara",
+          "start": 124.98,
+          "end": 125.32,
+          "prob": 0.975
+        },
+        {
+          "tok": "soal",
+          "raw": "soal",
+          "start": 125.32,
+          "end": 125.58,
+          "prob": 0.914
+        },
+        {
+          "tok": "fashion",
+          "raw": "fashion,",
+          "start": 125.58,
+          "end": 126.04,
+          "prob": 0.945
+        },
+        {
+          "tok": "satu",
+          "raw": "satu",
+          "start": 126.36,
+          "end": 126.6,
+          "prob": 0.427
+        },
+        {
+          "tok": "urnus",
+          "raw": "urnus",
+          "start": 126.6,
+          "end": 126.96,
+          "prob": 0.822
+        },
+        {
+          "tok": "juaranya",
+          "raw": "juaranya.",
+          "start": 126.96,
+          "end": 127.42,
+          "prob": 0.795
+        },
+        {
+          "tok": "tapi",
+          "raw": "Tapi,",
+          "start": 127.94,
+          "end": 128.5,
+          "prob": 0.993
+        },
+        {
+          "tok": "cincin",
+          "raw": "cincin",
+          "start": 128.78,
+          "end": 129.02,
+          "prob": 0.849
+        },
+        {
+          "tok": "cantiknya",
+          "raw": "cantiknya",
+          "start": 129.02,
+          "end": 129.44,
+          "prob": 0.945
+        },
+        {
+          "tok": "itu",
+          "raw": "itu",
+          "start": 129.44,
+          "end": 129.78,
+          "prob": 0.981
+        },
+        {
+          "tok": "tidak",
+          "raw": "tidak",
+          "start": 129.78,
+          "end": 129.98,
+          "prob": 0.984
+        },
+        {
+          "tok": "padat",
+          "raw": "padat",
+          "start": 129.98,
+          "end": 130.38,
+          "prob": 0.974
+        },
+        {
+          "tok": "loh",
+          "raw": "loh.",
+          "start": 130.38,
+          "end": 130.56,
+          "prob": 0.716
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "scene": 7,
+      "script_time_start": "03:55",
+      "script_time_end": "04:04",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Yang bikin melongo: walaupun lebar cincinnya 282.000 kilometer, tebal rata-ratanya cuma 10 meter! Kalau diperkecil seukuran kertas HVS, cincin ini sepuluh ribu kali lebih tipis dari kertas!",
+      "raw_start": 131.08,
+      "raw_end": 145.56,
+      "duration": 14.48,
+      "match_score": 0.939,
+      "asr_text": "Yang bikin melongok, walaupun lebar cincinnya 282 .000 km, tebal rata -ratanya cuma 10 meter. Kalau diperkecil seukuran kertas hafe S, cincin ini 10 ribu kali lebih tipis dari kertas.",
+      "words": [
+        {
+          "tok": "yang",
+          "raw": "Yang",
+          "start": 131.08,
+          "end": 131.2,
+          "prob": 0.972
+        },
+        {
+          "tok": "bikin",
+          "raw": "bikin",
+          "start": 131.2,
+          "end": 131.46,
+          "prob": 0.989
+        },
+        {
+          "tok": "melongok",
+          "raw": "melongok,",
+          "start": 131.46,
+          "end": 131.96,
+          "prob": 0.818
+        },
+        {
+          "tok": "walaupun",
+          "raw": "walaupun",
+          "start": 132.22,
+          "end": 132.58,
+          "prob": 0.986
+        },
+        {
+          "tok": "lebar",
+          "raw": "lebar",
+          "start": 132.58,
+          "end": 132.84,
+          "prob": 0.942
+        },
+        {
+          "tok": "cincinnya",
+          "raw": "cincinnya",
+          "start": 132.84,
+          "end": 133.32,
+          "prob": 0.981
+        },
+        {
+          "tok": "282",
+          "raw": "282",
+          "start": 133.32,
+          "end": 134.4,
+          "prob": 0.948
+        },
+        {
+          "tok": "000",
+          "raw": ".000",
+          "start": 134.4,
+          "end": 134.72,
+          "prob": 0.801
+        },
+        {
+          "tok": "km",
+          "raw": "km,",
+          "start": 134.72,
+          "end": 135.1,
+          "prob": 0.667
+        },
+        {
+          "tok": "tebal",
+          "raw": "tebal",
+          "start": 135.74,
+          "end": 135.96,
+          "prob": 0.844
+        },
+        {
+          "tok": "rata",
+          "raw": "rata",
+          "start": 135.96,
+          "end": 136.18,
+          "prob": 0.898
+        },
+        {
+          "tok": "ratanya",
+          "raw": "-ratanya",
+          "start": 136.18,
+          "end": 136.68,
+          "prob": 0.884
+        },
+        {
+          "tok": "cuma",
+          "raw": "cuma",
+          "start": 136.68,
+          "end": 137.04,
+          "prob": 0.76
+        },
+        {
+          "tok": "10",
+          "raw": "10",
+          "start": 137.04,
+          "end": 137.36,
+          "prob": 0.973
+        },
+        {
+          "tok": "meter",
+          "raw": "meter.",
+          "start": 137.36,
+          "end": 137.76,
+          "prob": 0.79
+        },
+        {
+          "tok": "kalau",
+          "raw": "Kalau",
+          "start": 138.38,
+          "end": 138.74,
+          "prob": 0.9
+        },
+        {
+          "tok": "diperkecil",
+          "raw": "diperkecil",
+          "start": 138.74,
+          "end": 139.52,
+          "prob": 0.91
+        },
+        {
+          "tok": "seukuran",
+          "raw": "seukuran",
+          "start": 139.52,
+          "end": 140.1,
+          "prob": 0.971
+        },
+        {
+          "tok": "kertas",
+          "raw": "kertas",
+          "start": 140.1,
+          "end": 140.52,
+          "prob": 0.906
+        },
+        {
+          "tok": "hafe",
+          "raw": "hafe",
+          "start": 140.52,
+          "end": 140.92,
+          "prob": 0.609
+        },
+        {
+          "tok": "s",
+          "raw": "S,",
+          "start": 140.92,
+          "end": 141.44,
+          "prob": 0.793
+        },
+        {
+          "tok": "cincin",
+          "raw": "cincin",
+          "start": 141.94,
+          "end": 142.32,
+          "prob": 0.986
+        },
+        {
+          "tok": "ini",
+          "raw": "ini",
+          "start": 142.32,
+          "end": 142.7,
+          "prob": 0.996
+        },
+        {
+          "tok": "10",
+          "raw": "10",
+          "start": 142.7,
+          "end": 143.24,
+          "prob": 0.81
+        },
+        {
+          "tok": "ribu",
+          "raw": "ribu",
+          "start": 143.24,
+          "end": 143.7,
+          "prob": 0.666
+        },
+        {
+          "tok": "kali",
+          "raw": "kali",
+          "start": 143.7,
+          "end": 144.1,
+          "prob": 0.904
+        },
+        {
+          "tok": "lebih",
+          "raw": "lebih",
+          "start": 144.1,
+          "end": 144.38,
+          "prob": 0.997
+        },
+        {
+          "tok": "tipis",
+          "raw": "tipis",
+          "start": 144.38,
+          "end": 144.84,
+          "prob": 0.991
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 144.84,
+          "end": 145.02,
+          "prob": 0.998
+        },
+        {
+          "tok": "kertas",
+          "raw": "kertas.",
+          "start": 145.02,
+          "end": 145.56,
+          "prob": 0.985
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "scene": 7,
+      "script_time_start": "04:12",
+      "script_time_end": "04:20",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Dan kalau kamu intip kutub utaranya dari atas, ada badai jet stream berbentuk Segi Enam sempurna yang lebarnya sanggup menelan dua Bumi!",
+      "raw_start": 146.36,
+      "raw_end": 156.2,
+      "duration": 9.84,
+      "match_score": 0.951,
+      "asr_text": "Dan kalau kamu intip kutup utaranya dari atas, ada badai jet stream berbentuk segi 6 sempurna, yang lebarnya sangkup menelan 2 bumi.",
+      "words": [
+        {
+          "tok": "dan",
+          "raw": "Dan",
+          "start": 146.36,
+          "end": 146.82,
+          "prob": 0.272
+        },
+        {
+          "tok": "kalau",
+          "raw": "kalau",
+          "start": 146.82,
+          "end": 147.14,
+          "prob": 0.789
+        },
+        {
+          "tok": "kamu",
+          "raw": "kamu",
+          "start": 147.14,
+          "end": 147.44,
+          "prob": 0.987
+        },
+        {
+          "tok": "intip",
+          "raw": "intip",
+          "start": 147.44,
+          "end": 147.84,
+          "prob": 0.909
+        },
+        {
+          "tok": "kutup",
+          "raw": "kutup",
+          "start": 147.84,
+          "end": 148.2,
+          "prob": 0.832
+        },
+        {
+          "tok": "utaranya",
+          "raw": "utaranya",
+          "start": 148.2,
+          "end": 148.64,
+          "prob": 0.872
+        },
+        {
+          "tok": "dari",
+          "raw": "dari",
+          "start": 148.64,
+          "end": 148.92,
+          "prob": 0.994
+        },
+        {
+          "tok": "atas",
+          "raw": "atas,",
+          "start": 148.92,
+          "end": 149.7,
+          "prob": 0.994
+        },
+        {
+          "tok": "ada",
+          "raw": "ada",
+          "start": 150.0,
+          "end": 150.34,
+          "prob": 0.822
+        },
+        {
+          "tok": "badai",
+          "raw": "badai",
+          "start": 150.34,
+          "end": 150.72,
+          "prob": 0.913
+        },
+        {
+          "tok": "jet",
+          "raw": "jet",
+          "start": 150.72,
+          "end": 151.0,
+          "prob": 0.494
+        },
+        {
+          "tok": "stream",
+          "raw": "stream",
+          "start": 151.0,
+          "end": 151.4,
+          "prob": 0.762
+        },
+        {
+          "tok": "berbentuk",
+          "raw": "berbentuk",
+          "start": 151.4,
+          "end": 151.94,
+          "prob": 0.906
+        },
+        {
+          "tok": "segi",
+          "raw": "segi",
+          "start": 151.94,
+          "end": 152.24,
+          "prob": 0.746
+        },
+        {
+          "tok": "6",
+          "raw": "6",
+          "start": 152.24,
+          "end": 152.56,
+          "prob": 0.726
+        },
+        {
+          "tok": "sempurna",
+          "raw": "sempurna,",
+          "start": 152.56,
+          "end": 153.36,
+          "prob": 0.98
+        },
+        {
+          "tok": "yang",
+          "raw": "yang",
+          "start": 153.82,
+          "end": 154.08,
+          "prob": 0.982
+        },
+        {
+          "tok": "lebarnya",
+          "raw": "lebarnya",
+          "start": 154.08,
+          "end": 154.64,
+          "prob": 0.942
+        },
+        {
+          "tok": "sangkup",
+          "raw": "sangkup",
+          "start": 154.64,
+          "end": 154.96,
+          "prob": 0.685
+        },
+        {
+          "tok": "menelan",
+          "raw": "menelan",
+          "start": 154.96,
+          "end": 155.44,
+          "prob": 0.841
+        },
+        {
+          "tok": "2",
+          "raw": "2",
+          "start": 155.44,
+          "end": 155.76,
+          "prob": 0.763
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi.",
+          "start": 155.76,
+          "end": 156.2,
+          "prob": 0.864
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "scene": 8,
+      "script_time_start": "04:20",
+      "script_time_end": "04:26",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Uranus adalah planet paling nyeleneh karena dia berputar secara miring alias tiduran!",
+      "raw_start": 157.14,
+      "raw_end": 163.04,
+      "duration": 5.9,
+      "match_score": 0.988,
+      "asr_text": "Uranus adalah planet paling ngeleneh, karena dia berputar secara miring, alias tiduran.",
+      "words": [
+        {
+          "tok": "uranus",
+          "raw": "Uranus",
+          "start": 157.14,
+          "end": 157.92,
+          "prob": 0.951
+        },
+        {
+          "tok": "adalah",
+          "raw": "adalah",
+          "start": 157.92,
+          "end": 158.22,
+          "prob": 0.995
+        },
+        {
+          "tok": "planet",
+          "raw": "planet",
+          "start": 158.22,
+          "end": 158.66,
+          "prob": 0.902
+        },
+        {
+          "tok": "paling",
+          "raw": "paling",
+          "start": 158.66,
+          "end": 158.92,
+          "prob": 0.995
+        },
+        {
+          "tok": "ngeleneh",
+          "raw": "ngeleneh,",
+          "start": 158.92,
+          "end": 159.58,
+          "prob": 0.565
+        },
+        {
+          "tok": "karena",
+          "raw": "karena",
+          "start": 159.86,
+          "end": 160.14,
+          "prob": 0.992
+        },
+        {
+          "tok": "dia",
+          "raw": "dia",
+          "start": 160.14,
+          "end": 160.38,
+          "prob": 0.943
+        },
+        {
+          "tok": "berputar",
+          "raw": "berputar",
+          "start": 160.38,
+          "end": 160.9,
+          "prob": 0.981
+        },
+        {
+          "tok": "secara",
+          "raw": "secara",
+          "start": 160.9,
+          "end": 161.26,
+          "prob": 0.999
+        },
+        {
+          "tok": "miring",
+          "raw": "miring,",
+          "start": 161.26,
+          "end": 161.8,
+          "prob": 0.989
+        },
+        {
+          "tok": "alias",
+          "raw": "alias",
+          "start": 162.12,
+          "end": 162.52,
+          "prob": 0.975
+        },
+        {
+          "tok": "tiduran",
+          "raw": "tiduran.",
+          "start": 162.52,
+          "end": 163.04,
+          "prob": 0.971
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "scene": 8,
+      "script_time_start": "04:42",
+      "script_time_end": "04:50",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Saking jauhnya, satu tahun di Neptunus setara 165 tahun Bumi! Sejak ditemukan tahun 1846, Neptunus baru menyelesaikan satu putaran penuh pertamanya pada tahun 2011!",
+      "raw_start": 163.8,
+      "raw_end": 178.88,
+      "duration": 15.08,
+      "match_score": 0.968,
+      "asr_text": "Saking jauhnya, 1 tahun di neptunus setara 165 tahun bumi. Sejak ditemukan tahun 1846, neptunus baru menyelesaikan 1 putaran penuh pertamanya pada tahun 2011.",
+      "words": [
+        {
+          "tok": "saking",
+          "raw": "Saking",
+          "start": 163.8,
+          "end": 164.24,
+          "prob": 0.84
+        },
+        {
+          "tok": "jauhnya",
+          "raw": "jauhnya,",
+          "start": 164.24,
+          "end": 165.02,
+          "prob": 0.993
+        },
+        {
+          "tok": "1",
+          "raw": "1",
+          "start": 165.5,
+          "end": 165.78,
+          "prob": 0.555
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 165.78,
+          "end": 166.12,
+          "prob": 0.997
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 166.12,
+          "end": 166.32,
+          "prob": 0.897
+        },
+        {
+          "tok": "neptunus",
+          "raw": "neptunus",
+          "start": 166.32,
+          "end": 167.12,
+          "prob": 0.827
+        },
+        {
+          "tok": "setara",
+          "raw": "setara",
+          "start": 167.12,
+          "end": 167.68,
+          "prob": 0.978
+        },
+        {
+          "tok": "165",
+          "raw": "165",
+          "start": 167.68,
+          "end": 169.24,
+          "prob": 0.976
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 169.24,
+          "end": 169.52,
+          "prob": 0.994
+        },
+        {
+          "tok": "bumi",
+          "raw": "bumi.",
+          "start": 169.52,
+          "end": 170.0,
+          "prob": 0.995
+        },
+        {
+          "tok": "sejak",
+          "raw": "Sejak",
+          "start": 170.58,
+          "end": 170.98,
+          "prob": 0.979
+        },
+        {
+          "tok": "ditemukan",
+          "raw": "ditemukan",
+          "start": 170.98,
+          "end": 171.44,
+          "prob": 0.973
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 171.44,
+          "end": 171.8,
+          "prob": 0.974
+        },
+        {
+          "tok": "1846",
+          "raw": "1846,",
+          "start": 171.8,
+          "end": 173.4,
+          "prob": 0.989
+        },
+        {
+          "tok": "neptunus",
+          "raw": "neptunus",
+          "start": 173.4,
+          "end": 174.98,
+          "prob": 0.647
+        },
+        {
+          "tok": "baru",
+          "raw": "baru",
+          "start": 174.98,
+          "end": 175.2,
+          "prob": 0.989
+        },
+        {
+          "tok": "menyelesaikan",
+          "raw": "menyelesaikan",
+          "start": 175.2,
+          "end": 175.9,
+          "prob": 0.968
+        },
+        {
+          "tok": "1",
+          "raw": "1",
+          "start": 175.9,
+          "end": 176.38,
+          "prob": 0.088
+        },
+        {
+          "tok": "putaran",
+          "raw": "putaran",
+          "start": 176.38,
+          "end": 176.84,
+          "prob": 0.971
+        },
+        {
+          "tok": "penuh",
+          "raw": "penuh",
+          "start": 176.84,
+          "end": 177.14,
+          "prob": 0.701
+        },
+        {
+          "tok": "pertamanya",
+          "raw": "pertamanya",
+          "start": 177.14,
+          "end": 177.72,
+          "prob": 0.91
+        },
+        {
+          "tok": "pada",
+          "raw": "pada",
+          "start": 177.72,
+          "end": 177.98,
+          "prob": 0.995
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun",
+          "start": 177.98,
+          "end": 178.28,
+          "prob": 0.96
+        },
+        {
+          "tok": "2011",
+          "raw": "2011.",
+          "start": 178.28,
+          "end": 178.88,
+          "prob": 0.945
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "scene": 9,
+      "script_time_start": "04:50",
+      "script_time_end": "04:53",
+      "speaker": "Mia",
+      "tag": "ASLI",
+      "text": "Itu dia tur kilat tata surya kita!",
+      "raw_start": 179.66,
+      "raw_end": 182.0,
+      "duration": 2.34,
+      "match_score": 0.952,
+      "asr_text": "Itu dia turkila Tata Suryakita.",
+      "words": [
+        {
+          "tok": "itu",
+          "raw": "Itu",
+          "start": 179.66,
+          "end": 180.0,
+          "prob": 0.948
+        },
+        {
+          "tok": "dia",
+          "raw": "dia",
+          "start": 180.0,
+          "end": 180.32,
+          "prob": 0.991
+        },
+        {
+          "tok": "turkila",
+          "raw": "turkila",
+          "start": 180.32,
+          "end": 180.96,
+          "prob": 0.639
+        },
+        {
+          "tok": "tata",
+          "raw": "Tata",
+          "start": 180.96,
+          "end": 181.4,
+          "prob": 0.685
+        },
+        {
+          "tok": "suryakita",
+          "raw": "Suryakita.",
+          "start": 181.4,
+          "end": 182.0,
+          "prob": 0.639
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "scene": 9,
+      "script_time_start": "04:53",
+      "script_time_end": "04:56",
+      "speaker": "Mia",
+      "tag": "BARU",
+      "text": "Dari foton berumur seratus ribu tahun, sunset biru di Mars, sampai hujan berlian di Jupiter!",
+      "raw_start": 182.52,
+      "raw_end": 188.44,
+      "duration": 5.92,
+      "match_score": 0.943,
+      "asr_text": "Dari foton berumur 100 ribu tahun, sunset biru di Mars sampai hujan berlian di Jupiter.",
+      "words": [
+        {
+          "tok": "dari",
+          "raw": "Dari",
+          "start": 182.52,
+          "end": 182.84,
+          "prob": 0.992
+        },
+        {
+          "tok": "foton",
+          "raw": "foton",
+          "start": 182.84,
+          "end": 183.24,
+          "prob": 0.687
+        },
+        {
+          "tok": "berumur",
+          "raw": "berumur",
+          "start": 183.24,
+          "end": 183.68,
+          "prob": 0.995
+        },
+        {
+          "tok": "100",
+          "raw": "100",
+          "start": 183.68,
+          "end": 183.88,
+          "prob": 0.953
+        },
+        {
+          "tok": "ribu",
+          "raw": "ribu",
+          "start": 183.88,
+          "end": 184.4,
+          "prob": 0.793
+        },
+        {
+          "tok": "tahun",
+          "raw": "tahun,",
+          "start": 184.4,
+          "end": 184.72,
+          "prob": 0.997
+        },
+        {
+          "tok": "sunset",
+          "raw": "sunset",
+          "start": 185.2,
+          "end": 185.52,
+          "prob": 0.44
+        },
+        {
+          "tok": "biru",
+          "raw": "biru",
+          "start": 185.52,
+          "end": 185.96,
+          "prob": 0.912
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 185.96,
+          "end": 186.08,
+          "prob": 0.416
+        },
+        {
+          "tok": "mars",
+          "raw": "Mars",
+          "start": 186.08,
+          "end": 186.46,
+          "prob": 0.831
+        },
+        {
+          "tok": "sampai",
+          "raw": "sampai",
+          "start": 186.46,
+          "end": 187.12,
+          "prob": 0.641
+        },
+        {
+          "tok": "hujan",
+          "raw": "hujan",
+          "start": 187.12,
+          "end": 187.52,
+          "prob": 0.99
+        },
+        {
+          "tok": "berlian",
+          "raw": "berlian",
+          "start": 187.52,
+          "end": 188.02,
+          "prob": 0.929
+        },
+        {
+          "tok": "di",
+          "raw": "di",
+          "start": 188.02,
+          "end": 188.24,
+          "prob": 0.998
+        },
+        {
+          "tok": "jupiter",
+          "raw": "Jupiter.",
+          "start": 188.24,
+          "end": 188.44,
+          "prob": 0.716
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,873 @@
+{
+  "leo_bumi": {
+    "file": "D:\\SEMESTER 5\\PRAKTIK GRAFIKA KOMPUTER\\FUN_FACT_TATA_SURYA\\assets\\models\\leo_bumi.blend",
+    "file_size_kb": 324.3,
+    "objects": {
+      "Face_Animated": {
+        "type": "MESH",
+        "bb_min": [
+          -0.092,
+          -0.161,
+          0.88
+        ],
+        "bb_max": [
+          0.092,
+          -0.105,
+          1.018
+        ],
+        "verts": 1246,
+        "faces": 1344,
+        "materials": [
+          "Lip",
+          "Mouth_Inside",
+          "Skin"
+        ]
+      },
+      "leo_bumi_Body": {
+        "type": "MESH",
+        "bb_min": [
+          -0.355,
+          -0.186,
+          -0.0
+        ],
+        "bb_max": [
+          0.355,
+          0.2563,
+          1.168
+        ],
+        "verts": 6426,
+        "faces": 6554,
+        "materials": [
+          "Skin",
+          "Cheek",
+          "Eye_Sclera",
+          "Eye_Iris",
+          "Eye_Pupil",
+          "Eye_Highlight",
+          "Hair_Brown",
+          "Leo_Blue",
+          "Yellow_Shorts",
+          "Glove_Brown",
+          "White_Fabric"
+        ]
+      },
+      "leo_bumi_Rig": {
+        "type": "ARMATURE",
+        "bb_min": [
+          -0.335,
+          -0.1,
+          0.0
+        ],
+        "bb_max": [
+          0.335,
+          0.15,
+          1.12
+        ]
+      }
+    },
+    "armature": {
+      "name": "leo_bumi_Rig",
+      "bone_count": 18,
+      "bones": [
+        "Root",
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "UpperArm.L",
+        "Forearm.L",
+        "Hand.L",
+        "UpperArm.R",
+        "Forearm.R",
+        "Hand.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R"
+      ]
+    },
+    "shape_keys": {
+      "Face_Animated": {
+        "count": 14,
+        "keys": [
+          "Basis",
+          "viseme_X",
+          "viseme_A",
+          "viseme_B",
+          "viseme_C",
+          "viseme_D",
+          "viseme_E",
+          "viseme_F",
+          "viseme_G",
+          "viseme_H",
+          "smile",
+          "surprised",
+          "blink_L",
+          "blink_R"
+        ],
+        "values": {
+          "Basis": 1.0,
+          "viseme_X": 0.0,
+          "viseme_A": 0.0,
+          "viseme_B": 0.0,
+          "viseme_C": 0.0,
+          "viseme_D": 0.0,
+          "viseme_E": 0.0,
+          "viseme_F": 0.0,
+          "viseme_G": 0.0,
+          "viseme_H": 0.0,
+          "smile": 0.0,
+          "surprised": 0.0,
+          "blink_L": 0.0,
+          "blink_R": 0.0
+        }
+      }
+    },
+    "materials": {
+      "Cheek": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      },
+      "Eye_Highlight": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.05,
+        "blend_method": "HASHED"
+      },
+      "Eye_Iris": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.15,
+        "blend_method": "HASHED"
+      },
+      "Eye_Pupil": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.08,
+        "blend_method": "HASHED"
+      },
+      "Eye_Sclera": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.18,
+        "blend_method": "HASHED"
+      },
+      "Glove_Brown": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.68,
+        "blend_method": "HASHED"
+      },
+      "Hair_Brown": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.48,
+        "blend_method": "HASHED"
+      },
+      "Leo_Blue": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.62,
+        "blend_method": "HASHED"
+      },
+      "Lip": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.45,
+        "blend_method": "HASHED"
+      },
+      "Mouth_Inside": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      },
+      "Skin": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.52,
+        "blend_method": "HASHED"
+      },
+      "White_Fabric": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.55,
+        "blend_method": "HASHED"
+      },
+      "Yellow_Shorts": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      }
+    },
+    "issues": []
+  },
+  "leo_astronaut": {
+    "file": "D:\\SEMESTER 5\\PRAKTIK GRAFIKA KOMPUTER\\FUN_FACT_TATA_SURYA\\assets\\models\\leo_astronaut.blend",
+    "file_size_kb": 386.2,
+    "objects": {
+      "Face_Animated": {
+        "type": "MESH",
+        "bb_min": [
+          -0.092,
+          -0.161,
+          0.88
+        ],
+        "bb_max": [
+          0.092,
+          -0.105,
+          1.018
+        ],
+        "verts": 1246,
+        "faces": 1344,
+        "materials": [
+          "Lip",
+          "Mouth_Inside",
+          "Skin"
+        ]
+      },
+      "leo_astronaut_Body": {
+        "type": "MESH",
+        "bb_min": [
+          -0.366,
+          -0.215,
+          -0.001
+        ],
+        "bb_max": [
+          0.366,
+          0.246,
+          1.187
+        ],
+        "verts": 8900,
+        "faces": 9044,
+        "materials": [
+          "Skin",
+          "Cheek",
+          "Eye_Sclera",
+          "Eye_Iris",
+          "Eye_Pupil",
+          "Eye_Highlight",
+          "Hair_Brown",
+          "Suit_White",
+          "Helmet_Visor",
+          "Suit_Blue",
+          "Suit_Yellow",
+          "White_Fabric",
+          "Coral_Red",
+          "Suit_Orange"
+        ]
+      },
+      "leo_astronaut_Rig": {
+        "type": "ARMATURE",
+        "bb_min": [
+          -0.335,
+          -0.1,
+          0.0
+        ],
+        "bb_max": [
+          0.335,
+          0.15,
+          1.12
+        ]
+      }
+    },
+    "armature": {
+      "name": "leo_astronaut_Rig",
+      "bone_count": 18,
+      "bones": [
+        "Root",
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "UpperArm.L",
+        "Forearm.L",
+        "Hand.L",
+        "UpperArm.R",
+        "Forearm.R",
+        "Hand.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R"
+      ]
+    },
+    "shape_keys": {
+      "Face_Animated": {
+        "count": 14,
+        "keys": [
+          "Basis",
+          "viseme_X",
+          "viseme_A",
+          "viseme_B",
+          "viseme_C",
+          "viseme_D",
+          "viseme_E",
+          "viseme_F",
+          "viseme_G",
+          "viseme_H",
+          "smile",
+          "surprised",
+          "blink_L",
+          "blink_R"
+        ],
+        "values": {
+          "Basis": 1.0,
+          "viseme_X": 0.0,
+          "viseme_A": 0.0,
+          "viseme_B": 0.0,
+          "viseme_C": 0.0,
+          "viseme_D": 0.0,
+          "viseme_E": 0.0,
+          "viseme_F": 0.0,
+          "viseme_G": 0.0,
+          "viseme_H": 0.0,
+          "smile": 0.0,
+          "surprised": 0.0,
+          "blink_L": 0.0,
+          "blink_R": 0.0
+        }
+      }
+    },
+    "materials": {
+      "Cheek": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      },
+      "Coral_Red": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.52,
+        "blend_method": "HASHED"
+      },
+      "Eye_Highlight": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.05,
+        "blend_method": "HASHED"
+      },
+      "Eye_Iris": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.15,
+        "blend_method": "HASHED"
+      },
+      "Eye_Pupil": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.08,
+        "blend_method": "HASHED"
+      },
+      "Eye_Sclera": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.18,
+        "blend_method": "HASHED"
+      },
+      "Hair_Brown": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.48,
+        "blend_method": "HASHED"
+      },
+      "Helmet_Visor": {
+        "alpha": 0.14,
+        "transmission": 0.0,
+        "roughness": 0.05,
+        "blend_method": "BLEND"
+      },
+      "Lip": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.45,
+        "blend_method": "HASHED"
+      },
+      "Mouth_Inside": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      },
+      "Skin": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.52,
+        "blend_method": "HASHED"
+      },
+      "Suit_Blue": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.38,
+        "blend_method": "HASHED"
+      },
+      "Suit_Orange": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.4,
+        "blend_method": "HASHED"
+      },
+      "Suit_White": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.42,
+        "blend_method": "HASHED"
+      },
+      "Suit_Yellow": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.4,
+        "blend_method": "HASHED"
+      },
+      "White_Fabric": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.55,
+        "blend_method": "HASHED"
+      }
+    },
+    "issues": []
+  },
+  "mia_bumi": {
+    "file": "D:\\SEMESTER 5\\PRAKTIK GRAFIKA KOMPUTER\\FUN_FACT_TATA_SURYA\\assets\\models\\mia_bumi.blend",
+    "file_size_kb": 347.6,
+    "objects": {
+      "Face_Animated": {
+        "type": "MESH",
+        "bb_min": [
+          -0.092,
+          -0.161,
+          0.88
+        ],
+        "bb_max": [
+          0.092,
+          -0.105,
+          1.018
+        ],
+        "verts": 1246,
+        "faces": 1344,
+        "materials": [
+          "Lip",
+          "Mouth_Inside",
+          "Skin"
+        ]
+      },
+      "mia_bumi_Body": {
+        "type": "MESH",
+        "bb_min": [
+          -0.355,
+          -0.186,
+          -0.0
+        ],
+        "bb_max": [
+          0.355,
+          0.263,
+          1.1882
+        ],
+        "verts": 7414,
+        "faces": 7558,
+        "materials": [
+          "Skin",
+          "Cheek",
+          "Eye_Sclera",
+          "Eye_Iris",
+          "Eye_Pupil",
+          "Eye_Highlight",
+          "Hair_Brown",
+          "Coral_Red",
+          "Mia_SkyBlue",
+          "Yellow_Shorts",
+          "White_Fabric"
+        ]
+      },
+      "mia_bumi_Rig": {
+        "type": "ARMATURE",
+        "bb_min": [
+          -0.335,
+          -0.1,
+          0.0
+        ],
+        "bb_max": [
+          0.335,
+          0.15,
+          1.12
+        ]
+      }
+    },
+    "armature": {
+      "name": "mia_bumi_Rig",
+      "bone_count": 18,
+      "bones": [
+        "Root",
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "UpperArm.L",
+        "Forearm.L",
+        "Hand.L",
+        "UpperArm.R",
+        "Forearm.R",
+        "Hand.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R"
+      ]
+    },
+    "shape_keys": {
+      "Face_Animated": {
+        "count": 14,
+        "keys": [
+          "Basis",
+          "viseme_X",
+          "viseme_A",
+          "viseme_B",
+          "viseme_C",
+          "viseme_D",
+          "viseme_E",
+          "viseme_F",
+          "viseme_G",
+          "viseme_H",
+          "smile",
+          "surprised",
+          "blink_L",
+          "blink_R"
+        ],
+        "values": {
+          "Basis": 1.0,
+          "viseme_X": 0.0,
+          "viseme_A": 0.0,
+          "viseme_B": 0.0,
+          "viseme_C": 0.0,
+          "viseme_D": 0.0,
+          "viseme_E": 0.0,
+          "viseme_F": 0.0,
+          "viseme_G": 0.0,
+          "viseme_H": 0.0,
+          "smile": 0.0,
+          "surprised": 0.0,
+          "blink_L": 0.0,
+          "blink_R": 0.0
+        }
+      }
+    },
+    "materials": {
+      "Cheek": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      },
+      "Coral_Red": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.52,
+        "blend_method": "HASHED"
+      },
+      "Eye_Highlight": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.05,
+        "blend_method": "HASHED"
+      },
+      "Eye_Iris": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.15,
+        "blend_method": "HASHED"
+      },
+      "Eye_Pupil": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.08,
+        "blend_method": "HASHED"
+      },
+      "Eye_Sclera": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.18,
+        "blend_method": "HASHED"
+      },
+      "Hair_Brown": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.48,
+        "blend_method": "HASHED"
+      },
+      "Lip": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.45,
+        "blend_method": "HASHED"
+      },
+      "Mia_SkyBlue": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.62,
+        "blend_method": "HASHED"
+      },
+      "Mouth_Inside": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      },
+      "Skin": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.52,
+        "blend_method": "HASHED"
+      },
+      "White_Fabric": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.55,
+        "blend_method": "HASHED"
+      },
+      "Yellow_Shorts": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      }
+    },
+    "issues": []
+  },
+  "mia_astronaut": {
+    "file": "D:\\SEMESTER 5\\PRAKTIK GRAFIKA KOMPUTER\\FUN_FACT_TATA_SURYA\\assets\\models\\mia_astronaut.blend",
+    "file_size_kb": 407.4,
+    "objects": {
+      "Face_Animated": {
+        "type": "MESH",
+        "bb_min": [
+          -0.092,
+          -0.161,
+          0.88
+        ],
+        "bb_max": [
+          0.092,
+          -0.105,
+          1.018
+        ],
+        "verts": 1246,
+        "faces": 1344,
+        "materials": [
+          "Lip",
+          "Mouth_Inside",
+          "Skin"
+        ]
+      },
+      "mia_astronaut_Body": {
+        "type": "MESH",
+        "bb_min": [
+          -0.366,
+          -0.215,
+          -0.001
+        ],
+        "bb_max": [
+          0.366,
+          0.246,
+          1.187
+        ],
+        "verts": 9832,
+        "faces": 9990,
+        "materials": [
+          "Skin",
+          "Cheek",
+          "Eye_Sclera",
+          "Eye_Iris",
+          "Eye_Pupil",
+          "Eye_Highlight",
+          "Hair_Brown",
+          "Suit_White",
+          "Helmet_Visor",
+          "Suit_Blue",
+          "Coral_Red",
+          "Suit_Yellow",
+          "Suit_Orange"
+        ]
+      },
+      "mia_astronaut_Rig": {
+        "type": "ARMATURE",
+        "bb_min": [
+          -0.335,
+          -0.1,
+          0.0
+        ],
+        "bb_max": [
+          0.335,
+          0.15,
+          1.12
+        ]
+      }
+    },
+    "armature": {
+      "name": "mia_astronaut_Rig",
+      "bone_count": 18,
+      "bones": [
+        "Root",
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "UpperArm.L",
+        "Forearm.L",
+        "Hand.L",
+        "UpperArm.R",
+        "Forearm.R",
+        "Hand.R",
+        "Thigh.L",
+        "Shin.L",
+        "Foot.L",
+        "Thigh.R",
+        "Shin.R",
+        "Foot.R"
+      ]
+    },
+    "shape_keys": {
+      "Face_Animated": {
+        "count": 14,
+        "keys": [
+          "Basis",
+          "viseme_X",
+          "viseme_A",
+          "viseme_B",
+          "viseme_C",
+          "viseme_D",
+          "viseme_E",
+          "viseme_F",
+          "viseme_G",
+          "viseme_H",
+          "smile",
+          "surprised",
+          "blink_L",
+          "blink_R"
+        ],
+        "values": {
+          "Basis": 1.0,
+          "viseme_X": 0.0,
+          "viseme_A": 0.0,
+          "viseme_B": 0.0,
+          "viseme_C": 0.0,
+          "viseme_D": 0.0,
+          "viseme_E": 0.0,
+          "viseme_F": 0.0,
+          "viseme_G": 0.0,
+          "viseme_H": 0.0,
+          "smile": 0.0,
+          "surprised": 0.0,
+          "blink_L": 0.0,
+          "blink_R": 0.0
+        }
+      }
+    },
+    "materials": {
+      "Cheek": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      },
+      "Coral_Red": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.52,
+        "blend_method": "HASHED"
+      },
+      "Eye_Highlight": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.05,
+        "blend_method": "HASHED"
+      },
+      "Eye_Iris": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.15,
+        "blend_method": "HASHED"
+      },
+      "Eye_Pupil": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.08,
+        "blend_method": "HASHED"
+      },
+      "Eye_Sclera": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.18,
+        "blend_method": "HASHED"
+      },
+      "Hair_Brown": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.48,
+        "blend_method": "HASHED"
+      },
+      "Helmet_Visor": {
+        "alpha": 0.14,
+        "transmission": 0.0,
+        "roughness": 0.05,
+        "blend_method": "BLEND"
+      },
+      "Lip": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.45,
+        "blend_method": "HASHED"
+      },
+      "Mouth_Inside": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.6,
+        "blend_method": "HASHED"
+      },
+      "Skin": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.52,
+        "blend_method": "HASHED"
+      },
+      "Suit_Blue": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.38,
+        "blend_method": "HASHED"
+      },
+      "Suit_Orange": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.4,
+        "blend_method": "HASHED"
+      },
+      "Suit_White": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.42,
+        "blend_method": "HASHED"
+      },
+      "Suit_Yellow": {
+        "alpha": 1.0,
+        "transmission": 0.0,
+        "roughness": 0.4,
+        "blend_method": "HASHED"
+      }
+    },
+    "issues": []
+  }
+}

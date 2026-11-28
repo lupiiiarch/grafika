@@ -1,0 +1,92 @@
+# Rencana Perbaikan Total: Integrasi Desain Karakter Asli (`1.png`–`4.jpg`), Visual 3D Bersih & Naskah 5 Menit
+
+## 1. Integrasi Desain Karakter Aslimu (`Desain karakter anak dan astronot/`)
+
+Saya sudah memeriksa keempat file desain karakter di folder [Desain karakter anak dan astronot](file:///d:/praktik%20Grafika%20Komputer/Animasi_project_akhir/Desain%20karakter%20anak%20dan%20astronot):
+- [1.png](file:///d:/praktik%20Grafika%20Komputer/Animasi_project_akhir/Desain%20karakter%20anak%20dan%20astronot/1.png) — **Leo (Pakaian Bumi):** Kaos biru muda bersaku, celana pendek kuning, sneaker merah-oranye, melambai ceria.
+- [2.png](file:///d:/praktik%20Grafika%20Komputer/Animasi_project_akhir/Desain%20karakter%20anak%20dan%20astronot/2.png) — **Mia (Pakaian Bumi):** Kaos biru muda berkerah & saku kuning, celana pendek kuning berpita coral, rambut kuncir ekor kuda bergelombang, melambai ramah.
+- [3.png](file:///d:/praktik%20Grafika%20Komputer/Animasi_project_akhir/Desain%20karakter%20anak%20dan%20astronot/3.png) — **Leo (Pakaian Astronot):** Baju astronot putih dengan panel dada biru-tombol merah, sabuk biru, sarung tangan biru, sepatu biru-sol merah, helm bulat dengan kaca visor penuh.
+- [4.jpg](file:///d:/praktik%20Grafika%20Komputer/Animasi_project_akhir/Desain%20karakter%20anak%20dan%20astronot/4.jpg) — **Mia (Pakaian Astronot):** Baju astronot putih dengan panel dada biru, sabuk kuning-gesper oranye, kantong paha & pelindung lutut biru, helm kaca transparan penuh dengan seluruh rambut Mia masuk rapi di dalam helm.
+
+### Cara Penggunaan Desain Karakter Ini di Dalam Dunia 3D (2.5D Rigged Character in Three.js):
+1. **Ekstraksi Alpha Transparan Bersih (`prep_chars.py`):**
+   - Menghapus latar belakang krem, bingkai garis, lingkaran pastel, dan garis orbit dekoratif di belakang karakter pada `1.png`, `2.png`, `3.png`, dan `4.jpg` sehingga menjadi aset karakter transparan beresolusi tinggi yang bersih.
+2. **Rigging 2.5D Berartikulasi di Dalam Scene 3D (`world.js`):**
+   - Mengganti boneka primitif Three.js yang lama dengan **mesh karakter 2.5D dari gambar aslimu** yang dipisahkan menjadi bagian **Kepala (dapat mengangguk & menoleh), Tubuh (dapat bernapas & miring), Lengan Penunjuk Berartikulasi (dapat terangkat menunjuk langsung ke arah objek 3D yang sedang dijelaskan), Kelopak Mata (berkedip natural), dan Mulut Lip-Sync** yang disesuaikan warna dan posisinya dengan wajah asli pada gambar `1.png`–`4.jpg`.
+   - Saat **Leo** atau **Mia** menjelaskan bagian planet (misalnya kawah es Merkurius, gunung *Olympus Mons* di Mars, *Great Red Spot* di Jupiter, atau cincin tipis Saturnus), karakter aslimu **condong menghadap planet 3D tersebut dan mengangkat tangannya menunjuk ke titik objek**, dilengkapi **garis penunjuk holografik & cincin sorot 3D (*Target Callout Ring*)** tepat di bagian planet yang dibahas!
+   - Pada **Scene 2 (00:30)**, wujud `1.png` & `2.png` bersinar terkena efek *Zaaap!* lalu berubah mulus menjadi wujud astronot `3.png` & `4.jpg`.
+
+---
+
+## 2. Pembersihan Teks/HUD & Perbaikan Visual Planet 3D
+
+1. **Hapus Semua Tulisan & Kotak yang Tidak Perlu (`main.js`):**
+   - **Dihapus total:** Badge permanen kiri-atas (`#1 FAKTA #1`), kotak progress bar kanan-atas (`3D MOTION GRAPHICS 00:55 / 05:00`), kartu label `HOST ANTUSIAS / HOST CERIA`, dan kotak-kotak hitam besar yang menutupi planet.
+   - **Tipografi Kinetik Bersih:** Hanya menampilkan **angka/kata kunci singkat (1–3 kata)** tanpa kotak latar besar yang menutupi planet, diletakkan di dekat bagian objek yang sedang ditunjuk oleh Leo/Mia, dan langsung hilang setelah kalimat fakta tersebut selesai.
+2. **Perbaikan Visual Objek 3D (`scenes.js`):**
+   - Menghapus cincin torus kuning silang pada Matahari; menggantinya dengan korona cahaya lembut dan animasi ribuan bola Bumi 3D kecil yang mengalir masuk ke belahan Matahari saat Mia menunjuknya (**`1 JUTA`**).
+   - Memperbaiki gunung 3D *Olympus Mons* langsung di atas permukaan lengkung Mars (lengkap dengan perbandingan skala siluet Gunung Everest dan transisi atmosfer **sunset biru Mars**).
+   - Memperbaiki pusaran 3D *Great Red Spot* Jupiter, efek **hujan berlian 3D**, kamera *edge-on* cincin Saturnus setipis **`10 METER`**, dan badai **Hexagon** di kutub utara Saturnus.
+
+---
+
+## 3. Keputusan yang Perlu Kamu Pilih (Open Questions)
+
+> [!IMPORTANT]
+> **1. Pengisian Suara (`leo.wav` & `mia.wav`) untuk Naskah 5 Menit (44 Baris Dialog):**
+> Agar video 5 menit penuh dengan fakta menarik tanpa jeda kosong panjang, pilih salah satu opsi suara untuk 25 kalimat fakta tambahan di bawah:
+> - **Opsi 1 (Rekam Sendiri):** Kamu merekam file `leo.wav` & `mia.wav` baru berdasarkan naskah 44 baris di bawah ini.
+> - **Opsi 2 (Hybrid — Rekaman Aslimu + TTS Bahasa Indonesia):** 19 kalimat asli tetap memakai `leo.wav` & `mia.wav` milikmu, sedangkan 25 kalimat fakta baru diisi otomatis dengan TTS Bahasa Indonesia.
+> - **Opsi 3 (Full TTS Otomatis):** Seluruh 44 kalimat di-generate otomatis dengan TTS Bahasa Indonesia agar warna suara Leo & Mia konsisten sepanjang 5 menit.
+
+---
+
+## 4. Naskah Lengkap 5 Menit & Koreografi Karakter Menunjuk Objek (Scene 1–9)
+
+| Scene & Waktu | Pembicara | Naskah Dialog | Aksi Karakter (`1.png`–`4.jpg`) & Objek 3D yang Ditunjuk | Teks Kinetik (Hanya Kata Kunci) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Scene 1**<br>`00:00–00:02` | *(Intro)* | *(Zoom-in & Musik Masuk)* | Kamera 3D *zoom-in* ke Leo (`1.png`) & Mia (`2.png`) di samping roket 3D di atas Bumi. | **`FUN FACT TATA SURYA!`** |
+| `00:02–00:06` | **Leo** `[ASLI]` | *"Pernah kepikiran seberapa ekstremnya tata surya kita?"* | Leo (`1.png`) melambai dan menunjuk ke arah langit kosmik 3D di atas roket. | — |
+| `00:06–00:11` | **Mia** `[ASLI]` | *"Siapkan dirimu, karena kita akan bahas fakta-fakta gilanya dalam 5 menit!"* | Mia (`2.png`) menunjuk hologram 3D orbit 8 planet yang muncul melayang di tengah. | **`5 MENIT!`** |
+| `00:11–00:18` | **Leo** `[BARU]` | *"Fakta pembuka yang jarang orang tahu: 99,86 persen massa seluruh tata surya itu cuma Matahari seorang diri!"* | Leo menunjuk langsung ke bola Matahari di pusat hologram 3D yang membesar. | **`99,86% MASSA`** |
+| `00:18–00:24` | **Mia** `[BARU]` | *"Artinya, semua delapan planet, ratusan bulan, dan jutaan asteroid kalau digabung cuma 0,14 persen sisanya!"* | Mia menunjuk deretan 8 planet 3D kecil yang berkumpul di sisi diagram. | **`8 PLANET = 0,14%`** |
+| `00:24–00:30` | **Leo** `[BARU]` | *"Apalagi sekarang seluruh tata surya kita sedang ngebut mengelilingi galaksi Bima Sakti dengan kecepatan 828.000 kilometer per jam!"* | Leo menunjuk lintasan spiral galaksi 3D yang melesat di bawah hologram tata surya. | **`828.000 KM/JAM`** |
+| **Scene 2**<br>`00:30–00:32` | **Leo** `[ASLI]` | *"Baju astronot siap!"* | Efek kilatan energi 3D (*Zaaap!*) mengubah Leo (`1.png` → `3.png`) dan Mia (`2.png` → `4.jpg`). | — |
+| `00:32–00:36` | **Mia** `[ASLI]` | *"Tiga, dua, satu... Liftoff!"* | Leo (`3.png`) & Mia (`4.jpg`) tampak di balik kaca kokpit roket 3D yang meluncur menembus awan. | **`3 · 2 · 1 · LIFTOFF!`** |
+| `00:36–00:41` | **Leo** `[BARU]` | *"Kita menembus Garis Kármán di ketinggian 100 kilometer, batas resmi berakhirnya atmosfer Bumi!"* | Leo menunjuk cincin batas atmosfer biru bercahaya yang dilewati roket. | **`100 KM`** |
+| `00:41–00:45` | **Mia** `[BARU]` | *"Di ruang hampa ini suara nggak bisa merambat, dan dua logam polos yang nempel bisa menyatu sendiri alias Cold Welding!"* | Mia menunjuk simulasi 3D dua keping logam di luar roket yang menyatu. *Whip-pan* ke Matahari. | **`COLD WELDING`** |
+| **Scene 3**<br>`00:45–00:49` | **Leo** `[ASLI]` | *"Kita mulai dari sang bos besar: Matahari!"* | Leo (`3.png`) melayang di kiri-bawah dan menunjuk permukaan plasma Matahari 3D. | — |
+| `00:49–00:57` | **Mia** `[ASLI]` | *"Tahu nggak? Ukuran Matahari itu sangat masif sampai-sampai 1 JUTA planet seukuran Bumi bisa muat di dalamnya!"* | Mia (`4.jpg`) menunjuk belahan transparan Matahari 3D yang terisi ribuan bola Bumi 3D mungil. | **`1 JUTA`** |
+| `00:57–01:05` | **Leo** `[BARU]` | *"Setiap detiknya, inti Matahari membakar 600 juta ton hidrogen dan mengubah 4 juta ton massa menjadi energi murni!"* | Leo menunjuk tepat ke inti dalam Matahari 3D yang berpendar putih-keemasan. | **`600 JUTA TON/DETIK`** |
+| `01:05–01:13` | **Mia** `[BARU]` | *"Tapi ini yang paling gila: cahaya Matahari yang menyentuh wajahmu hari ini sebenarnya lahir di inti Matahari 100.000 tahun lalu!"* | Mia menunjuk lintasan foton cahaya 3D yang memantul zig-zag di dalam lapisan Matahari. | **`100.000 TAHUN`** |
+| `01:13–01:20` | **Leo** `[BARU]` | *"Yap! Foton butuh seratus ribu tahun buat keluar dari inti yang padat, tapi begitu lepas ke angkasa cuma butuh 8 menit 20 detik buat sampai ke Bumi!"* | Leo menunjuk sinar foton yang melesat lurus dari permukaan Matahari ke Bumi 3D. | **`8 MENIT 20 DETIK`** |
+| **Scene 4**<br>`01:20–01:27` | **Leo** `[ASLI]` | *"Ini Merkurius, si pelari cepat. Satu tahun di sini cuma butuh 88 hari Bumi!"* | *Split-screen* kiri: Leo (`3.png`) menunjuk Merkurius 3D yang mengorbit super cepat. | **`88 HARI`** |
+| `01:27–01:35` | **Mia** `[BARU]` | *"Uniknya, karena inti besinya mendingin, Merkurius terus menyusut dan keriput! Diameternya sudah mengecil lebih dari 14 kilometer!"* | Leo menunjuk tebing patahan keriput 3D di permukaan kerak Merkurius. | **`-14 KM`** |
+| `01:35–01:41` | **Leo** `[BARU]` | *"Dan meski dekat Matahari, kawah kutub Merkurius yang nggak pernah kena sinar matahari justru menyimpan miliaran ton es abadi!"* | Leo menunjuk kawah kutub utara Merkurius 3D yang berkilau biru es. | **`ES ABADI`** |
+| `01:41–01:51` | **Mia** `[ASLI]` | *"Tapi jangan salah! Biarpun Merkurius paling dekat, Venus adalah planet paling panas berkat efek rumah kaca ekstrem yang bisa melelehkan logam timah!"* | *Split-screen* kanan: Mia (`4.jpg`) menunjuk Venus 3D yang membara merah-oranye & timah meleleh. | **`465°C`** |
+| `01:51–02:00` | **Leo** `[BARU]` | *"Di Venus, putaran porosnya lambat banget dan terbalik! Satu hari di Venus itu 243 hari Bumi, lebih lama daripada satu tahunnya yang cuma 225 hari!"* | Mia menunjuk panah rotasi *retrograde* yang berputar terbalik mengelilingi Venus 3D. | **`1 HARI > 1 TAHUN`** |
+| `02:00–02:10` | **Mia** `[BARU]` | *"Belum cukup ekstrem? Awan Venus menurunkan hujan asam sulfat, dan puncak pegunungannya diselimuti salju dari logam timbal dan bismut!"* | Mia menunjuk puncak gunung Venus 3D yang tertutup lapisan salju metalik keperakan. | **`SALJU LOGAM`** |
+| **Scene 5**<br>`02:10–02:17` | **Leo** `[ASLI]` | *"Bumi kita tercinta adalah satu-satunya planet yang tidak dinamai dari nama dewa-dewi mitologi!"* | Leo (`3.png`) menunjuk Bumi 3D yang berputar bersih dengan coretan pada simbol mitologi. | **`BUKAN NAMA DEWA`** |
+| `02:17–02:25` | **Mia** `[BARU]` | *"Dan Bumi itu nggak bulat sempurna lho! Putaran porosnya bikin garis khatulistiwa menggembung 43 kilometer lebih lebar dibanding kutubnya!"* | Mia (`4.jpg`) menunjuk cincin garis ekuator 3D yang menonjol di sekeliling Bumi. | **`+43 KM`** |
+| `02:25–02:32` | **Leo** `[BARU]` | *"Apalagi 4,5 miliar tahun lalu, Bumi pernah ditabrak planet seukuran Mars bernama Theia, yang serpihannya sempat jadi cincin sebelum menyatu jadi Bulan!"* | Leo menunjuk cincin puing 3D di sekitar Bumi purba yang menyatu menjadi Bulan 3D. | **`CINCIN BUMI PURBA`** |
+| `02:32–02:38` | **Mia** `[ASLI]` | *"Lalu geser ke Mars. Di planet merah ini ada gunung berapi Olympus Mons..."* | *Whip-pan* ke Mars 3D. Mia menunjuk langsung ke kawah gunung *Olympus Mons* di permukaan Mars. | **`OLYMPUS MONS`** |
+| `02:38–02:45` | **Leo** `[ASLI]` | *"...yang tingginya tiga kali lipat dari Gunung Everest! Pendaki pasti menangis melihat ini."* | Leo menunjuk puncak gunung 3D *Olympus Mons* yang menjulang 3x di atas siluet Gunung Everest. | **`3x EVEREST`** |
+| `02:45–02:53` | **Mia** `[BARU]` | *"Saking lebarnya—seukuran negara Prancis—kalau kamu berdiri di puncaknya, kamu nggak bakal sadar lagi di atas gunung karena lerengnya tertutup lengkungan planet!"* | Mia menunjuk bentang lereng *Olympus Mons* yang melengkung mengikuti horizon Mars. | **`SELUAS PRANCIS`** |
+| `02:53–03:00` | **Leo** `[BARU]` | *"Satu lagi rahasia Mars: langit siangnya memang merah berdebu, tapi saat matahari terbenam, langit senja di Mars justru berwarna BIRU!"* | Leo menunjuk atmosfer Mars 3D yang berubah warna menjadi pendar **sunset biru**. | **`SUNSET BIRU`** |
+| **Scene 6**<br>`03:00–03:04` | **Mia** `[ASLI]` | *"Masuk ke zona raksasa gas! Ini Jupiter."* | Mia (`4.jpg`) menunjuk bola raksasa Jupiter 3D dengan pita awannya yang berputar. | — |
+| `03:04–03:13` | **Leo** `[ASLI]` | *"Kalian lihat titik merah raksasa itu? Itu bukan jerawat, melainkan badai berkecepatan tinggi yang ukurannya lebih besar dari Bumi dan sudah badai selama ratusan tahun!"* | Leo (`3.png`) menunjuk tepat ke pusaran *Great Red Spot* 3D berpetir dengan bola Bumi 3D sebagai pembanding skala. | **`BADAI ABADI`** |
+| `03:13–03:22` | **Mia** `[BARU]` | *"Fakta langkanya: Jupiter itu punya hari terpendek di tata surya! Meski badannya raksasa, dia berputar super ngebut cuma dalam 9 jam 55 menit!"* | Mia menunjuk rotasi cepat sabuk awan Jupiter 3D. | **`9 JAM 55 MENIT`** |
+| `03:22–03:31` | **Leo** `[BARU]` | *"Di kedalaman atmosfernya, tekanan ekstrem mengubah gas hidrogen menjadi samudra hidrogen cair metalik yang menghasilkan medan magnet terbesar di tata surya!"* | Leo menunjuk penampang lapisan hidrogen metalik keperakan & busur magnetik Jupiter 3D. | **`HIDROGEN METALIK`** |
+| `03:31–03:40` | **Mia** `[BARU]` | *"Dan petir raksasa Jupiter membakar gas metana jadi jelaga karbon yang saat jatuh ke bawah berubah menjadi hujan berlian asli!"* | Mia menunjuk kristal-kristal berlian 3D berkilau yang berjatuhan di atmosfer Jupiter. | **`HUJAN BERLIAN`** |
+| **Scene 7**<br>`03:40–03:47` | **Mia** `[ASLI]` | *"Bicara soal fashion, Saturnus juaranya! Tapi cincin cantiknya itu tidak padat lho."* | Mia (`4.jpg`) menunjuk cincin emas Saturnus 3D. | — |
+| `03:47–03:55` | **Leo** `[ASLI]` | *"Cincin itu sebenarnya adalah kumpulan miliaran bongkahan es dan batu angkasa yang melayang mengelilingi planetnya dengan kecepatan peluru."* | Kamera masuk ke bidang cincin; Leo (`3.png`) menunjuk bongkahan es & batu 3D yang melayang lewat. | **`MILIARAN ES & BATU`** |
+| `03:55–04:04` | **Mia** `[BARU]` | *"Yang bikin melongo: walaupun lebar cincinnya 282.000 kilometer, tebal rata-ratanya cuma 10 meter! Kalau diperkecil seukuran kertas HVS, cincin ini sepuluh ribu kali lebih tipis dari kertas!"* | Kamera bergerak *edge-on* sejajar cincin; Mia menunjuk garis cincin yang tampak super tipis. | **`TEBAL 10 METER`** |
+| `04:04–04:12` | **Leo** `[BARU]` | *"Selain itu, Saturnus adalah satu-satunya planet yang massa jenisnya lebih ringan dari air! Kalau ada kolam raksasa, Saturnus bakal mengapung!"* | Leo menunjuk permukaan air holografik 3D tempat Saturnus mengapung. | **`MENGAPUNG DI AIR`** |
+| `04:12–04:20` | **Mia** `[BARU]` | *"Dan kalau kamu intip kutub utaranya dari atas, ada badai jet stream berbentuk Segi Enam sempurna yang lebarnya sanggup menelan dua Bumi!"* | Kamera menyorot kutub utara Saturnus; Mia menunjuk pusaran **Hexagon 3D**. | **`BADAI HEXAGON`** |
+| **Scene 8**<br>`04:20–04:26` | **Mia** `[ASLI]` | *"Uranus adalah planet paling nyeleneh karena dia berputar secara miring alias tiduran!"* | Mia (`4.jpg`) ikut memiringkan badannya sambil menunjuk poros Uranus 3D yang miring 98°. | **`MIRING 98°`** |
+| `04:26–04:34` | **Leo** `[BARU]` | *"Gara-gara menggelinding miring, satu kutub Uranus mengalami siang nonstop selama 42 tahun Bumi, lalu malam gelap gulita selama 42 tahun berikutnya! Dia juga planet terdingin, minus 224 derajat Celcius!"* | Leo (`3.png`) menunjuk kutub siang vs kutub malam Uranus 3D yang membeku. | **`-224°C · 42 THN`** |
+| `04:34–04:42` | **Leo** `[ASLI]` | *"Dan di ujung sana ada Neptunus, planet paling berangin dengan kecepatan angin mematikan hingga 2.000 km/jam!"* | Kamera *pan* ke Neptunus 3D; Leo menunjuk pita pusaran angin supersonik di Neptunus. | **`2.000 KM/JAM`** |
+| `04:42–04:50` | **Mia** `[BARU]` | *"Saking jauhnya, satu tahun di Neptunus setara 165 tahun Bumi! Sejak ditemukan tahun 1846, Neptunus baru menyelesaikan satu putaran penuh pertamanya pada tahun 2011!"* | Mia menunjuk cincin orbit panjang Neptunus dengan penanda tahun `1846 → 2011`. | **`1 TAHUN = 165 THN BUMI`** |
+| **Scene 9**<br>`04:50–04:53` | **Mia** `[ASLI]` | *"Itu dia tur kilat tata surya kita!"* | Roket 3D menghadap kamera; Leo (`3.png`) & Mia (`4.jpg`) melambai dari jendela kokpit. | — |
+| `04:53–04:56` | **Mia** `[BARU]` | *"Dari foton berumur seratus ribu tahun, sunset biru di Mars, sampai hujan berlian di Jupiter!"* | Deretan 8 planet 3D berputar bersih di latar belakang tanpa kotak teks yang menutupi layar. | — |
+| `04:56–05:00` | **Leo** `[ASLI]` | *"Fakta planet mana yang menurutmu paling gila? Tulis di kolom komentar, ya! Catch you later!"* | Leo & Mia menunjuk ke bawah sambil melambai ceria. | **`TULIS DI KOMENTAR!`** |

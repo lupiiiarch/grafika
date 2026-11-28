@@ -1,0 +1,5518 @@
+{
+  "leo": {
+    "file": "audio/original/leo_full.wav",
+    "duration": 179.92,
+    "language": "id",
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 3.5,
+        "text": "Pernah kepikiran, seberapa ekstrimnya Tata Suria kita?",
+        "words": [
+          {
+            "word": "Pernah",
+            "start": 0.0,
+            "end": 0.52,
+            "probability": 0.856
+          },
+          {
+            "word": "kepikiran,",
+            "start": 0.52,
+            "end": 1.12,
+            "probability": 0.98
+          },
+          {
+            "word": "seberapa",
+            "start": 1.54,
+            "end": 1.94,
+            "probability": 0.965
+          },
+          {
+            "word": "ekstrimnya",
+            "start": 1.94,
+            "end": 2.6,
+            "probability": 0.963
+          },
+          {
+            "word": "Tata",
+            "start": 2.6,
+            "end": 2.88,
+            "probability": 0.76
+          },
+          {
+            "word": "Suria",
+            "start": 2.88,
+            "end": 3.18,
+            "probability": 0.747
+          },
+          {
+            "word": "kita?",
+            "start": 3.18,
+            "end": 3.5,
+            "probability": 0.912
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 4.28,
+        "end": 6.14,
+        "text": "Fakta pembuka yang jarang orang tahu,",
+        "words": [
+          {
+            "word": "Fakta",
+            "start": 4.28,
+            "end": 4.68,
+            "probability": 0.889
+          },
+          {
+            "word": "pembuka",
+            "start": 4.68,
+            "end": 5.1,
+            "probability": 0.939
+          },
+          {
+            "word": "yang",
+            "start": 5.1,
+            "end": 5.3,
+            "probability": 0.994
+          },
+          {
+            "word": "jarang",
+            "start": 5.3,
+            "end": 5.56,
+            "probability": 0.993
+          },
+          {
+            "word": "orang",
+            "start": 5.56,
+            "end": 5.74,
+            "probability": 0.997
+          },
+          {
+            "word": "tahu,",
+            "start": 5.74,
+            "end": 6.14,
+            "probability": 0.87
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 6.7,
+        "end": 14.86,
+        "text": "99,86 persen masa seluruh Tata Suria itu cuma matahari seorang diri.",
+        "words": [
+          {
+            "word": "99",
+            "start": 6.7,
+            "end": 7.32,
+            "probability": 0.376
+          },
+          {
+            "word": ",86",
+            "start": 7.32,
+            "end": 9.48,
+            "probability": 0.924
+          },
+          {
+            "word": "persen",
+            "start": 9.48,
+            "end": 9.92,
+            "probability": 0.707
+          },
+          {
+            "word": "masa",
+            "start": 9.92,
+            "end": 10.2,
+            "probability": 0.981
+          },
+          {
+            "word": "seluruh",
+            "start": 10.2,
+            "end": 11.34,
+            "probability": 0.987
+          },
+          {
+            "word": "Tata",
+            "start": 11.34,
+            "end": 11.56,
+            "probability": 0.998
+          },
+          {
+            "word": "Suria",
+            "start": 11.56,
+            "end": 12.1,
+            "probability": 0.98
+          },
+          {
+            "word": "itu",
+            "start": 12.1,
+            "end": 12.66,
+            "probability": 0.536
+          },
+          {
+            "word": "cuma",
+            "start": 12.66,
+            "end": 12.96,
+            "probability": 0.954
+          },
+          {
+            "word": "matahari",
+            "start": 12.96,
+            "end": 13.5,
+            "probability": 0.858
+          },
+          {
+            "word": "seorang",
+            "start": 13.5,
+            "end": 13.76,
+            "probability": 0.996
+          },
+          {
+            "word": "diri.",
+            "start": 13.76,
+            "end": 14.86,
+            "probability": 0.996
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 14.88,
+        "end": 17.66,
+        "text": "Apalagi sekarang, seluruh Tata Suria kita",
+        "words": [
+          {
+            "word": "Apalagi",
+            "start": 14.88,
+            "end": 15.44,
+            "probability": 0.991
+          },
+          {
+            "word": "sekarang,",
+            "start": 15.44,
+            "end": 15.88,
+            "probability": 0.981
+          },
+          {
+            "word": "seluruh",
+            "start": 16.44,
+            "end": 16.74,
+            "probability": 0.987
+          },
+          {
+            "word": "Tata",
+            "start": 16.74,
+            "end": 16.92,
+            "probability": 0.996
+          },
+          {
+            "word": "Suria",
+            "start": 16.92,
+            "end": 17.28,
+            "probability": 0.99
+          },
+          {
+            "word": "kita",
+            "start": 17.28,
+            "end": 17.66,
+            "probability": 0.998
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 17.66,
+        "end": 20.48,
+        "text": "sedang ngebut mengelilingi galaksi BIMASakti",
+        "words": [
+          {
+            "word": "sedang",
+            "start": 17.66,
+            "end": 18.2,
+            "probability": 0.973
+          },
+          {
+            "word": "ngebut",
+            "start": 18.2,
+            "end": 18.52,
+            "probability": 0.839
+          },
+          {
+            "word": "mengelilingi",
+            "start": 18.52,
+            "end": 19.18,
+            "probability": 0.879
+          },
+          {
+            "word": "galaksi",
+            "start": 19.18,
+            "end": 19.5,
+            "probability": 0.781
+          },
+          {
+            "word": "BIMASakti",
+            "start": 19.5,
+            "end": 20.48,
+            "probability": 0.627
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 20.48,
+        "end": 24.78,
+        "text": "dengan kecepatan 828.000 km per jam.",
+        "words": [
+          {
+            "word": "dengan",
+            "start": 20.48,
+            "end": 20.64,
+            "probability": 0.94
+          },
+          {
+            "word": "kecepatan",
+            "start": 20.64,
+            "end": 21.44,
+            "probability": 0.989
+          },
+          {
+            "word": "828",
+            "start": 21.44,
+            "end": 22.96,
+            "probability": 0.948
+          },
+          {
+            "word": ".000",
+            "start": 22.96,
+            "end": 23.76,
+            "probability": 0.754
+          },
+          {
+            "word": "km",
+            "start": 23.76,
+            "end": 24.08,
+            "probability": 0.818
+          },
+          {
+            "word": "per",
+            "start": 24.08,
+            "end": 24.42,
+            "probability": 0.03
+          },
+          {
+            "word": "jam.",
+            "start": 24.42,
+            "end": 24.78,
+            "probability": 0.995
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 25.42,
+        "end": 26.62,
+        "text": "Baju astronot, siap!",
+        "words": [
+          {
+            "word": "Baju",
+            "start": 25.42,
+            "end": 25.66,
+            "probability": 0.877
+          },
+          {
+            "word": "astronot,",
+            "start": 25.66,
+            "end": 26.12,
+            "probability": 0.638
+          },
+          {
+            "word": "siap!",
+            "start": 26.4,
+            "end": 26.62,
+            "probability": 0.978
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 27.32,
+        "end": 30.04,
+        "text": "Kita menambu segaris karman di ketinggian 100 km.",
+        "words": [
+          {
+            "word": "Kita",
+            "start": 27.18,
+            "end": 27.54,
+            "probability": 0.789
+          },
+          {
+            "word": "menambu",
+            "start": 27.54,
+            "end": 27.98,
+            "probability": 0.655
+          },
+          {
+            "word": "segaris",
+            "start": 27.98,
+            "end": 28.34,
+            "probability": 0.88
+          },
+          {
+            "word": "karman",
+            "start": 28.34,
+            "end": 28.7,
+            "probability": 0.626
+          },
+          {
+            "word": "di",
+            "start": 28.7,
+            "end": 28.9,
+            "probability": 0.993
+          },
+          {
+            "word": "ketinggian",
+            "start": 28.9,
+            "end": 29.28,
+            "probability": 0.878
+          },
+          {
+            "word": "100",
+            "start": 29.28,
+            "end": 29.54,
+            "probability": 0.992
+          },
+          {
+            "word": "km.",
+            "start": 29.54,
+            "end": 30.04,
+            "probability": 0.679
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 30.54,
+        "end": 32.4,
+        "text": "Batas resmi berakhirnya atmosferi bumi.",
+        "words": [
+          {
+            "word": "Batas",
+            "start": 30.54,
+            "end": 30.92,
+            "probability": 0.925
+          },
+          {
+            "word": "resmi",
+            "start": 30.92,
+            "end": 31.16,
+            "probability": 0.965
+          },
+          {
+            "word": "berakhirnya",
+            "start": 31.16,
+            "end": 31.62,
+            "probability": 0.887
+          },
+          {
+            "word": "atmosferi",
+            "start": 31.62,
+            "end": 32.12,
+            "probability": 0.674
+          },
+          {
+            "word": "bumi.",
+            "start": 32.12,
+            "end": 32.4,
+            "probability": 0.932
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 33.04,
+        "end": 34.82,
+        "text": "Kita mulai dari sang bos besar,",
+        "words": [
+          {
+            "word": "Kita",
+            "start": 33.04,
+            "end": 33.4,
+            "probability": 0.994
+          },
+          {
+            "word": "mulai",
+            "start": 33.4,
+            "end": 33.82,
+            "probability": 0.996
+          },
+          {
+            "word": "dari",
+            "start": 33.82,
+            "end": 34.04,
+            "probability": 0.995
+          },
+          {
+            "word": "sang",
+            "start": 34.04,
+            "end": 34.28,
+            "probability": 0.691
+          },
+          {
+            "word": "bos",
+            "start": 34.28,
+            "end": 34.46,
+            "probability": 0.59
+          },
+          {
+            "word": "besar,",
+            "start": 34.46,
+            "end": 34.82,
+            "probability": 0.995
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 35.44,
+        "end": 35.9,
+        "text": "Matahari.",
+        "words": [
+          {
+            "word": "Matahari.",
+            "start": 35.44,
+            "end": 35.9,
+            "probability": 0.701
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 36.68,
+        "end": 41.46,
+        "text": "Setiap detiknya, inti matahari membakar 600 juta ton hidrogen",
+        "words": [
+          {
+            "word": "Setiap",
+            "start": 36.68,
+            "end": 37.16,
+            "probability": 0.99
+          },
+          {
+            "word": "detiknya,",
+            "start": 37.16,
+            "end": 37.64,
+            "probability": 0.992
+          },
+          {
+            "word": "inti",
+            "start": 37.96,
+            "end": 38.16,
+            "probability": 0.798
+          },
+          {
+            "word": "matahari",
+            "start": 38.16,
+            "end": 38.66,
+            "probability": 0.909
+          },
+          {
+            "word": "membakar",
+            "start": 38.66,
+            "end": 39.22,
+            "probability": 0.702
+          },
+          {
+            "word": "600",
+            "start": 39.22,
+            "end": 39.74,
+            "probability": 0.874
+          },
+          {
+            "word": "juta",
+            "start": 39.74,
+            "end": 40.72,
+            "probability": 0.928
+          },
+          {
+            "word": "ton",
+            "start": 40.72,
+            "end": 40.92,
+            "probability": 0.876
+          },
+          {
+            "word": "hidrogen",
+            "start": 40.92,
+            "end": 41.46,
+            "probability": 0.612
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 41.46,
+        "end": 45.26,
+        "text": "dan mengubah 4 juta ton masa menjadi energi murni.",
+        "words": [
+          {
+            "word": "dan",
+            "start": 41.46,
+            "end": 42.1,
+            "probability": 0.567
+          },
+          {
+            "word": "mengubah",
+            "start": 42.1,
+            "end": 42.64,
+            "probability": 0.988
+          },
+          {
+            "word": "4",
+            "start": 42.64,
+            "end": 43.08,
+            "probability": 0.974
+          },
+          {
+            "word": "juta",
+            "start": 43.08,
+            "end": 43.36,
+            "probability": 0.997
+          },
+          {
+            "word": "ton",
+            "start": 43.36,
+            "end": 43.56,
+            "probability": 0.948
+          },
+          {
+            "word": "masa",
+            "start": 43.56,
+            "end": 43.92,
+            "probability": 0.946
+          },
+          {
+            "word": "menjadi",
+            "start": 43.92,
+            "end": 44.4,
+            "probability": 0.991
+          },
+          {
+            "word": "energi",
+            "start": 44.4,
+            "end": 44.9,
+            "probability": 0.958
+          },
+          {
+            "word": "murni.",
+            "start": 44.9,
+            "end": 45.26,
+            "probability": 0.876
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 45.68,
+        "end": 49.14,
+        "text": "Yup, foton butuh 100.000 tahun buat keluar dari inti yang padat,",
+        "words": [
+          {
+            "word": "Yup,",
+            "start": 45.68,
+            "end": 45.86,
+            "probability": 0.364
+          },
+          {
+            "word": "foton",
+            "start": 46.38,
+            "end": 46.56,
+            "probability": 0.835
+          },
+          {
+            "word": "butuh",
+            "start": 46.56,
+            "end": 46.76,
+            "probability": 0.939
+          },
+          {
+            "word": "100",
+            "start": 46.76,
+            "end": 46.92,
+            "probability": 0.941
+          },
+          {
+            "word": ".000",
+            "start": 46.92,
+            "end": 47.28,
+            "probability": 0.57
+          },
+          {
+            "word": "tahun",
+            "start": 47.28,
+            "end": 47.54,
+            "probability": 0.99
+          },
+          {
+            "word": "buat",
+            "start": 47.54,
+            "end": 47.82,
+            "probability": 0.972
+          },
+          {
+            "word": "keluar",
+            "start": 47.82,
+            "end": 48.08,
+            "probability": 0.985
+          },
+          {
+            "word": "dari",
+            "start": 48.08,
+            "end": 48.32,
+            "probability": 0.992
+          },
+          {
+            "word": "inti",
+            "start": 48.32,
+            "end": 48.66,
+            "probability": 0.981
+          },
+          {
+            "word": "yang",
+            "start": 48.66,
+            "end": 48.74,
+            "probability": 0.991
+          },
+          {
+            "word": "padat,",
+            "start": 48.74,
+            "end": 49.14,
+            "probability": 0.986
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 49.32,
+        "end": 50.84,
+        "text": "tapi begitu lepas ke angkasa,",
+        "words": [
+          {
+            "word": "tapi",
+            "start": 49.32,
+            "end": 49.72,
+            "probability": 0.978
+          },
+          {
+            "word": "begitu",
+            "start": 49.72,
+            "end": 50.02,
+            "probability": 0.897
+          },
+          {
+            "word": "lepas",
+            "start": 50.02,
+            "end": 50.26,
+            "probability": 0.981
+          },
+          {
+            "word": "ke",
+            "start": 50.26,
+            "end": 50.42,
+            "probability": 0.992
+          },
+          {
+            "word": "angkasa,",
+            "start": 50.42,
+            "end": 50.84,
+            "probability": 0.811
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 51.1,
+        "end": 54.0,
+        "text": "cuma butuh 8 menit 20 detik buat sampai ke bumi.",
+        "words": [
+          {
+            "word": "cuma",
+            "start": 51.1,
+            "end": 51.28,
+            "probability": 0.972
+          },
+          {
+            "word": "butuh",
+            "start": 51.28,
+            "end": 51.64,
+            "probability": 0.992
+          },
+          {
+            "word": "8",
+            "start": 51.64,
+            "end": 51.92,
+            "probability": 0.989
+          },
+          {
+            "word": "menit",
+            "start": 51.92,
+            "end": 52.34,
+            "probability": 0.972
+          },
+          {
+            "word": "20",
+            "start": 52.34,
+            "end": 52.72,
+            "probability": 0.87
+          },
+          {
+            "word": "detik",
+            "start": 52.72,
+            "end": 53.08,
+            "probability": 0.995
+          },
+          {
+            "word": "buat",
+            "start": 53.08,
+            "end": 53.26,
+            "probability": 0.996
+          },
+          {
+            "word": "sampai",
+            "start": 53.26,
+            "end": 53.56,
+            "probability": 0.977
+          },
+          {
+            "word": "ke",
+            "start": 53.56,
+            "end": 53.74,
+            "probability": 0.998
+          },
+          {
+            "word": "bumi.",
+            "start": 53.74,
+            "end": 54.0,
+            "probability": 0.994
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 54.0,
+        "end": 56.4,
+        "text": "Ini Mercurius, si pelari cepat.",
+        "words": [
+          {
+            "word": "Ini",
+            "start": 54.0,
+            "end": 54.82,
+            "probability": 0.79
+          },
+          {
+            "word": "Mercurius,",
+            "start": 54.82,
+            "end": 55.44,
+            "probability": 0.718
+          },
+          {
+            "word": "si",
+            "start": 55.72,
+            "end": 55.8,
+            "probability": 0.473
+          },
+          {
+            "word": "pelari",
+            "start": 55.8,
+            "end": 56.02,
+            "probability": 0.749
+          },
+          {
+            "word": "cepat.",
+            "start": 56.02,
+            "end": 56.4,
+            "probability": 0.991
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 56.88,
+        "end": 60.06,
+        "text": "1 tahun di sini, cuma butuh 88 hari bumi.",
+        "words": [
+          {
+            "word": "1",
+            "start": 56.88,
+            "end": 57.08,
+            "probability": 0.465
+          },
+          {
+            "word": "tahun",
+            "start": 57.08,
+            "end": 57.32,
+            "probability": 0.997
+          },
+          {
+            "word": "di",
+            "start": 57.32,
+            "end": 57.5,
+            "probability": 0.568
+          },
+          {
+            "word": "sini,",
+            "start": 57.5,
+            "end": 57.82,
+            "probability": 0.998
+          },
+          {
+            "word": "cuma",
+            "start": 58.06,
+            "end": 58.26,
+            "probability": 0.976
+          },
+          {
+            "word": "butuh",
+            "start": 58.26,
+            "end": 58.6,
+            "probability": 0.977
+          },
+          {
+            "word": "88",
+            "start": 58.6,
+            "end": 59.1,
+            "probability": 0.984
+          },
+          {
+            "word": "hari",
+            "start": 59.1,
+            "end": 59.64,
+            "probability": 0.921
+          },
+          {
+            "word": "bumi.",
+            "start": 59.64,
+            "end": 60.06,
+            "probability": 0.902
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 60.34,
+        "end": 61.94,
+        "text": "Dan meski dekat matahari,",
+        "words": [
+          {
+            "word": "Dan",
+            "start": 60.34,
+            "end": 60.74,
+            "probability": 0.933
+          },
+          {
+            "word": "meski",
+            "start": 60.74,
+            "end": 61.08,
+            "probability": 0.854
+          },
+          {
+            "word": "dekat",
+            "start": 61.08,
+            "end": 61.3,
+            "probability": 0.983
+          },
+          {
+            "word": "matahari,",
+            "start": 61.3,
+            "end": 61.94,
+            "probability": 0.845
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 62.34,
+        "end": 64.92,
+        "text": "kawak kutup Mercurius yang gak pernah kena sinar matahari",
+        "words": [
+          {
+            "word": "kawak",
+            "start": 62.34,
+            "end": 62.62,
+            "probability": 0.713
+          },
+          {
+            "word": "kutup",
+            "start": 62.62,
+            "end": 62.82,
+            "probability": 0.714
+          },
+          {
+            "word": "Mercurius",
+            "start": 62.82,
+            "end": 63.44,
+            "probability": 0.981
+          },
+          {
+            "word": "yang",
+            "start": 63.44,
+            "end": 63.62,
+            "probability": 0.945
+          },
+          {
+            "word": "gak",
+            "start": 63.62,
+            "end": 63.76,
+            "probability": 0.44
+          },
+          {
+            "word": "pernah",
+            "start": 63.76,
+            "end": 63.96,
+            "probability": 0.997
+          },
+          {
+            "word": "kena",
+            "start": 63.96,
+            "end": 64.14,
+            "probability": 0.732
+          },
+          {
+            "word": "sinar",
+            "start": 64.14,
+            "end": 64.38,
+            "probability": 0.6
+          },
+          {
+            "word": "matahari",
+            "start": 64.38,
+            "end": 64.92,
+            "probability": 0.955
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 64.92,
+        "end": 66.98,
+        "text": "justru menyimpan miliaran ton es abadi.",
+        "words": [
+          {
+            "word": "justru",
+            "start": 64.92,
+            "end": 65.46,
+            "probability": 0.867
+          },
+          {
+            "word": "menyimpan",
+            "start": 65.46,
+            "end": 65.82,
+            "probability": 0.883
+          },
+          {
+            "word": "miliaran",
+            "start": 65.82,
+            "end": 66.3,
+            "probability": 0.824
+          },
+          {
+            "word": "ton",
+            "start": 66.3,
+            "end": 66.36,
+            "probability": 0.923
+          },
+          {
+            "word": "es",
+            "start": 66.36,
+            "end": 66.54,
+            "probability": 0.38
+          },
+          {
+            "word": "abadi.",
+            "start": 66.54,
+            "end": 66.98,
+            "probability": 0.928
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 67.54,
+        "end": 70.64,
+        "text": "Di Venus, putaran porosnya lambat banget dan terbalik.",
+        "words": [
+          {
+            "word": "Di",
+            "start": 67.54,
+            "end": 67.8,
+            "probability": 0.564
+          },
+          {
+            "word": "Venus,",
+            "start": 67.8,
+            "end": 68.06,
+            "probability": 0.938
+          },
+          {
+            "word": "putaran",
+            "start": 68.48,
+            "end": 68.76,
+            "probability": 0.979
+          },
+          {
+            "word": "porosnya",
+            "start": 68.76,
+            "end": 69.26,
+            "probability": 0.964
+          },
+          {
+            "word": "lambat",
+            "start": 69.26,
+            "end": 69.66,
+            "probability": 0.989
+          },
+          {
+            "word": "banget",
+            "start": 69.66,
+            "end": 69.92,
+            "probability": 0.996
+          },
+          {
+            "word": "dan",
+            "start": 69.92,
+            "end": 70.12,
+            "probability": 0.977
+          },
+          {
+            "word": "terbalik.",
+            "start": 70.12,
+            "end": 70.64,
+            "probability": 0.998
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 71.02,
+        "end": 74.02,
+        "text": "1 hari di Venus itu 243 hari bumi,",
+        "words": [
+          {
+            "word": "1",
+            "start": 71.02,
+            "end": 71.24,
+            "probability": 0.764
+          },
+          {
+            "word": "hari",
+            "start": 71.24,
+            "end": 71.48,
+            "probability": 0.965
+          },
+          {
+            "word": "di",
+            "start": 71.48,
+            "end": 71.62,
+            "probability": 0.996
+          },
+          {
+            "word": "Venus",
+            "start": 71.62,
+            "end": 71.98,
+            "probability": 0.995
+          },
+          {
+            "word": "itu",
+            "start": 71.98,
+            "end": 72.34,
+            "probability": 0.643
+          },
+          {
+            "word": "243",
+            "start": 72.34,
+            "end": 73.38,
+            "probability": 0.994
+          },
+          {
+            "word": "hari",
+            "start": 73.38,
+            "end": 73.64,
+            "probability": 0.987
+          },
+          {
+            "word": "bumi,",
+            "start": 73.64,
+            "end": 74.02,
+            "probability": 0.994
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 74.3,
+        "end": 76.04,
+        "text": "lebih lama daripada 1 tahunnya,",
+        "words": [
+          {
+            "word": "lebih",
+            "start": 74.3,
+            "end": 74.5,
+            "probability": 0.995
+          },
+          {
+            "word": "lama",
+            "start": 74.5,
+            "end": 74.8,
+            "probability": 0.998
+          },
+          {
+            "word": "daripada",
+            "start": 74.8,
+            "end": 75.26,
+            "probability": 0.939
+          },
+          {
+            "word": "1",
+            "start": 75.26,
+            "end": 75.48,
+            "probability": 0.924
+          },
+          {
+            "word": "tahunnya,",
+            "start": 75.48,
+            "end": 76.04,
+            "probability": 0.945
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "start": 76.26,
+        "end": 77.96,
+        "text": "yang cuma 225 hari.",
+        "words": [
+          {
+            "word": "yang",
+            "start": 76.26,
+            "end": 76.34,
+            "probability": 0.99
+          },
+          {
+            "word": "cuma",
+            "start": 76.34,
+            "end": 76.58,
+            "probability": 0.986
+          },
+          {
+            "word": "225",
+            "start": 76.58,
+            "end": 77.56,
+            "probability": 0.994
+          },
+          {
+            "word": "hari.",
+            "start": 77.56,
+            "end": 77.96,
+            "probability": 0.996
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 78.56,
+        "end": 81.24,
+        "text": "Bumi kita tercinta adalah satu-satunya planet",
+        "words": [
+          {
+            "word": "Bumi",
+            "start": 78.49,
+            "end": 78.82,
+            "probability": 0.633
+          },
+          {
+            "word": "kita",
+            "start": 78.82,
+            "end": 79.08,
+            "probability": 0.954
+          },
+          {
+            "word": "tercinta",
+            "start": 79.08,
+            "end": 79.6,
+            "probability": 0.97
+          },
+          {
+            "word": "adalah",
+            "start": 79.6,
+            "end": 80.26,
+            "probability": 0.921
+          },
+          {
+            "word": "satu",
+            "start": 80.26,
+            "end": 80.52,
+            "probability": 0.871
+          },
+          {
+            "word": "-satunya",
+            "start": 80.52,
+            "end": 80.82,
+            "probability": 0.989
+          },
+          {
+            "word": "planet",
+            "start": 80.82,
+            "end": 81.24,
+            "probability": 0.973
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 81.24,
+        "end": 84.06,
+        "text": "yang tidak dinamai dari nama dewa-dewey mitologi.",
+        "words": [
+          {
+            "word": "yang",
+            "start": 81.24,
+            "end": 81.56,
+            "probability": 0.944
+          },
+          {
+            "word": "tidak",
+            "start": 81.56,
+            "end": 81.8,
+            "probability": 0.995
+          },
+          {
+            "word": "dinamai",
+            "start": 81.8,
+            "end": 82.4,
+            "probability": 0.988
+          },
+          {
+            "word": "dari",
+            "start": 82.4,
+            "end": 82.6,
+            "probability": 0.971
+          },
+          {
+            "word": "nama",
+            "start": 82.6,
+            "end": 82.86,
+            "probability": 0.968
+          },
+          {
+            "word": "dewa",
+            "start": 82.86,
+            "end": 83.14,
+            "probability": 0.67
+          },
+          {
+            "word": "-dewey",
+            "start": 83.14,
+            "end": 83.42,
+            "probability": 0.741
+          },
+          {
+            "word": "mitologi.",
+            "start": 83.42,
+            "end": 84.06,
+            "probability": 0.99
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 84.24,
+        "end": 86.44,
+        "text": "Apalagi 4.5 miliar tahun lalu,",
+        "words": [
+          {
+            "word": "Apalagi",
+            "start": 84.24,
+            "end": 84.8,
+            "probability": 0.988
+          },
+          {
+            "word": "4",
+            "start": 84.8,
+            "end": 85.1,
+            "probability": 0.777
+          },
+          {
+            "word": ".5",
+            "start": 85.1,
+            "end": 85.56,
+            "probability": 0.686
+          },
+          {
+            "word": "miliar",
+            "start": 85.56,
+            "end": 85.84,
+            "probability": 0.917
+          },
+          {
+            "word": "tahun",
+            "start": 85.84,
+            "end": 86.04,
+            "probability": 0.998
+          },
+          {
+            "word": "lalu,",
+            "start": 86.04,
+            "end": 86.44,
+            "probability": 0.999
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 86.76,
+        "end": 89.62,
+        "text": "bumi pernah ditabrak planet seukuran Mars bernama Tea,",
+        "words": [
+          {
+            "word": "bumi",
+            "start": 86.76,
+            "end": 87.02,
+            "probability": 0.874
+          },
+          {
+            "word": "pernah",
+            "start": 87.02,
+            "end": 87.2,
+            "probability": 0.999
+          },
+          {
+            "word": "ditabrak",
+            "start": 87.2,
+            "end": 87.64,
+            "probability": 0.948
+          },
+          {
+            "word": "planet",
+            "start": 87.64,
+            "end": 88.0,
+            "probability": 0.912
+          },
+          {
+            "word": "seukuran",
+            "start": 88.0,
+            "end": 88.4,
+            "probability": 0.969
+          },
+          {
+            "word": "Mars",
+            "start": 88.4,
+            "end": 88.68,
+            "probability": 0.933
+          },
+          {
+            "word": "bernama",
+            "start": 88.68,
+            "end": 89.16,
+            "probability": 0.99
+          },
+          {
+            "word": "Tea,",
+            "start": 89.16,
+            "end": 89.62,
+            "probability": 0.664
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 90.14,
+        "end": 91.76,
+        "text": "yang serpihannya sempat jadi cincin,",
+        "words": [
+          {
+            "word": "yang",
+            "start": 90.14,
+            "end": 90.34,
+            "probability": 0.984
+          },
+          {
+            "word": "serpihannya",
+            "start": 90.34,
+            "end": 90.84,
+            "probability": 0.827
+          },
+          {
+            "word": "sempat",
+            "start": 90.84,
+            "end": 91.1,
+            "probability": 0.981
+          },
+          {
+            "word": "jadi",
+            "start": 91.1,
+            "end": 91.28,
+            "probability": 0.962
+          },
+          {
+            "word": "cincin,",
+            "start": 91.28,
+            "end": 91.76,
+            "probability": 0.812
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "start": 91.98,
+        "end": 93.18,
+        "text": "sebelum menyatuh jadi bulan.",
+        "words": [
+          {
+            "word": "sebelum",
+            "start": 91.98,
+            "end": 92.3,
+            "probability": 0.991
+          },
+          {
+            "word": "menyatuh",
+            "start": 92.3,
+            "end": 92.66,
+            "probability": 0.804
+          },
+          {
+            "word": "jadi",
+            "start": 92.66,
+            "end": 92.82,
+            "probability": 0.861
+          },
+          {
+            "word": "bulan.",
+            "start": 92.82,
+            "end": 93.18,
+            "probability": 0.982
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "start": 93.92,
+        "end": 96.14,
+        "text": "Yang tingginya 3x lipat dari gunuh Everest.",
+        "words": [
+          {
+            "word": "Yang",
+            "start": 93.92,
+            "end": 94.06,
+            "probability": 0.963
+          },
+          {
+            "word": "tingginya",
+            "start": 94.06,
+            "end": 94.56,
+            "probability": 0.979
+          },
+          {
+            "word": "3x",
+            "start": 94.56,
+            "end": 94.96,
+            "probability": 0.64
+          },
+          {
+            "word": "lipat",
+            "start": 94.96,
+            "end": 95.36,
+            "probability": 0.986
+          },
+          {
+            "word": "dari",
+            "start": 95.36,
+            "end": 95.56,
+            "probability": 0.996
+          },
+          {
+            "word": "gunuh",
+            "start": 95.56,
+            "end": 95.76,
+            "probability": 0.755
+          },
+          {
+            "word": "Everest.",
+            "start": 95.76,
+            "end": 96.14,
+            "probability": 0.834
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "start": 96.68,
+        "end": 98.32,
+        "text": "Pendaki pasti menangis melihat ini.",
+        "words": [
+          {
+            "word": "Pendaki",
+            "start": 96.68,
+            "end": 97.0,
+            "probability": 0.941
+          },
+          {
+            "word": "pasti",
+            "start": 97.0,
+            "end": 97.26,
+            "probability": 0.968
+          },
+          {
+            "word": "menangis",
+            "start": 97.26,
+            "end": 97.74,
+            "probability": 0.988
+          },
+          {
+            "word": "melihat",
+            "start": 97.74,
+            "end": 98.04,
+            "probability": 0.971
+          },
+          {
+            "word": "ini.",
+            "start": 98.04,
+            "end": 98.32,
+            "probability": 0.986
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "start": 99.1,
+        "end": 100.48,
+        "text": "1 lagi rasiya Mars.",
+        "words": [
+          {
+            "word": "1",
+            "start": 99.1,
+            "end": 99.44,
+            "probability": 0.087
+          },
+          {
+            "word": "lagi",
+            "start": 99.44,
+            "end": 99.74,
+            "probability": 0.816
+          },
+          {
+            "word": "rasiya",
+            "start": 99.74,
+            "end": 100.18,
+            "probability": 0.394
+          },
+          {
+            "word": "Mars.",
+            "start": 100.18,
+            "end": 100.48,
+            "probability": 0.982
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "start": 100.92,
+        "end": 102.86,
+        "text": "Langit siangnya memang merah berdebu,",
+        "words": [
+          {
+            "word": "Langit",
+            "start": 100.92,
+            "end": 101.18,
+            "probability": 0.947
+          },
+          {
+            "word": "siangnya",
+            "start": 101.18,
+            "end": 101.72,
+            "probability": 0.979
+          },
+          {
+            "word": "memang",
+            "start": 101.72,
+            "end": 102.08,
+            "probability": 0.911
+          },
+          {
+            "word": "merah",
+            "start": 102.08,
+            "end": 102.38,
+            "probability": 0.959
+          },
+          {
+            "word": "berdebu,",
+            "start": 102.38,
+            "end": 102.86,
+            "probability": 0.904
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "start": 103.14,
+        "end": 104.56,
+        "text": "tapi saat matahari terbenam,",
+        "words": [
+          {
+            "word": "tapi",
+            "start": 103.14,
+            "end": 103.4,
+            "probability": 0.983
+          },
+          {
+            "word": "saat",
+            "start": 103.4,
+            "end": 103.58,
+            "probability": 0.997
+          },
+          {
+            "word": "matahari",
+            "start": 103.58,
+            "end": 103.96,
+            "probability": 0.891
+          },
+          {
+            "word": "terbenam,",
+            "start": 103.96,
+            "end": 104.56,
+            "probability": 0.993
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "start": 104.86,
+        "end": 106.96,
+        "text": "langit senjadi Mars justru berwarna biru.",
+        "words": [
+          {
+            "word": "langit",
+            "start": 104.86,
+            "end": 105.0,
+            "probability": 0.881
+          },
+          {
+            "word": "senjadi",
+            "start": 105.0,
+            "end": 105.28,
+            "probability": 0.633
+          },
+          {
+            "word": "Mars",
+            "start": 105.28,
+            "end": 105.68,
+            "probability": 0.972
+          },
+          {
+            "word": "justru",
+            "start": 105.68,
+            "end": 106.16,
+            "probability": 0.95
+          },
+          {
+            "word": "berwarna",
+            "start": 106.16,
+            "end": 106.54,
+            "probability": 0.958
+          },
+          {
+            "word": "biru.",
+            "start": 106.54,
+            "end": 106.96,
+            "probability": 0.971
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "start": 107.46,
+        "end": 109.26,
+        "text": "Kalian lihat titik merah raksasa itu?",
+        "words": [
+          {
+            "word": "Kalian",
+            "start": 107.43,
+            "end": 107.86,
+            "probability": 0.746
+          },
+          {
+            "word": "lihat",
+            "start": 107.86,
+            "end": 108.1,
+            "probability": 0.936
+          },
+          {
+            "word": "titik",
+            "start": 108.1,
+            "end": 108.36,
+            "probability": 0.855
+          },
+          {
+            "word": "merah",
+            "start": 108.36,
+            "end": 108.6,
+            "probability": 0.963
+          },
+          {
+            "word": "raksasa",
+            "start": 108.6,
+            "end": 108.9,
+            "probability": 0.911
+          },
+          {
+            "word": "itu?",
+            "start": 108.9,
+            "end": 109.26,
+            "probability": 0.994
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "start": 109.8,
+        "end": 110.76,
+        "text": "Itu bukan jerawat,",
+        "words": [
+          {
+            "word": "Itu",
+            "start": 109.8,
+            "end": 110.02,
+            "probability": 0.956
+          },
+          {
+            "word": "bukan",
+            "start": 110.02,
+            "end": 110.26,
+            "probability": 0.992
+          },
+          {
+            "word": "jerawat,",
+            "start": 110.26,
+            "end": 110.76,
+            "probability": 0.763
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "start": 111.14,
+        "end": 112.98,
+        "text": "melainkan badai berkecepatan tinggi",
+        "words": [
+          {
+            "word": "melainkan",
+            "start": 111.14,
+            "end": 111.54,
+            "probability": 0.816
+          },
+          {
+            "word": "badai",
+            "start": 111.54,
+            "end": 111.92,
+            "probability": 0.941
+          },
+          {
+            "word": "berkecepatan",
+            "start": 111.92,
+            "end": 112.52,
+            "probability": 0.943
+          },
+          {
+            "word": "tinggi",
+            "start": 112.52,
+            "end": 112.98,
+            "probability": 0.998
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "start": 112.98,
+        "end": 115.16,
+        "text": "yang ukurannya lebih besar dari bumi",
+        "words": [
+          {
+            "word": "yang",
+            "start": 112.98,
+            "end": 113.22,
+            "probability": 0.783
+          },
+          {
+            "word": "ukurannya",
+            "start": 113.22,
+            "end": 113.66,
+            "probability": 0.98
+          },
+          {
+            "word": "lebih",
+            "start": 113.66,
+            "end": 113.98,
+            "probability": 0.996
+          },
+          {
+            "word": "besar",
+            "start": 113.98,
+            "end": 114.46,
+            "probability": 0.997
+          },
+          {
+            "word": "dari",
+            "start": 114.46,
+            "end": 114.72,
+            "probability": 0.993
+          },
+          {
+            "word": "bumi",
+            "start": 114.72,
+            "end": 115.16,
+            "probability": 0.988
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "start": 115.16,
+        "end": 116.9,
+        "text": "dan sudah badai selama ratusan tahun.",
+        "words": [
+          {
+            "word": "dan",
+            "start": 115.16,
+            "end": 115.36,
+            "probability": 0.88
+          },
+          {
+            "word": "sudah",
+            "start": 115.36,
+            "end": 115.58,
+            "probability": 0.981
+          },
+          {
+            "word": "badai",
+            "start": 115.58,
+            "end": 116.02,
+            "probability": 0.988
+          },
+          {
+            "word": "selama",
+            "start": 116.02,
+            "end": 116.28,
+            "probability": 0.992
+          },
+          {
+            "word": "ratusan",
+            "start": 116.28,
+            "end": 116.58,
+            "probability": 0.976
+          },
+          {
+            "word": "tahun.",
+            "start": 116.58,
+            "end": 116.9,
+            "probability": 0.999
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "start": 117.42,
+        "end": 119.24,
+        "text": "Di kedalaman atmosfernya,",
+        "words": [
+          {
+            "word": "Di",
+            "start": 117.42,
+            "end": 117.68,
+            "probability": 0.98
+          },
+          {
+            "word": "kedalaman",
+            "start": 117.68,
+            "end": 118.22,
+            "probability": 0.959
+          },
+          {
+            "word": "atmosfernya,",
+            "start": 118.22,
+            "end": 119.24,
+            "probability": 0.974
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "start": 119.7,
+        "end": 122.16,
+        "text": "tekanan ekstrim mengubahgas hidrogen",
+        "words": [
+          {
+            "word": "tekanan",
+            "start": 119.7,
+            "end": 120.18,
+            "probability": 0.97
+          },
+          {
+            "word": "ekstrim",
+            "start": 120.18,
+            "end": 120.8,
+            "probability": 0.911
+          },
+          {
+            "word": "mengubahgas",
+            "start": 120.8,
+            "end": 121.64,
+            "probability": 0.865
+          },
+          {
+            "word": "hidrogen",
+            "start": 121.64,
+            "end": 122.16,
+            "probability": 0.722
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "start": 122.16,
+        "end": 124.52,
+        "text": "menjadi samudra hidrogen cair metallic,",
+        "words": [
+          {
+            "word": "menjadi",
+            "start": 122.16,
+            "end": 122.58,
+            "probability": 0.983
+          },
+          {
+            "word": "samudra",
+            "start": 122.58,
+            "end": 123.28,
+            "probability": 0.755
+          },
+          {
+            "word": "hidrogen",
+            "start": 123.28,
+            "end": 123.68,
+            "probability": 0.932
+          },
+          {
+            "word": "cair",
+            "start": 123.68,
+            "end": 124.02,
+            "probability": 0.781
+          },
+          {
+            "word": "metallic,",
+            "start": 124.02,
+            "end": 124.52,
+            "probability": 0.292
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "start": 124.96,
+        "end": 128.26,
+        "text": "yang menghasilkan medan magnet terbesar di Tata Suria.",
+        "words": [
+          {
+            "word": "yang",
+            "start": 124.96,
+            "end": 125.14,
+            "probability": 0.997
+          },
+          {
+            "word": "menghasilkan",
+            "start": 125.14,
+            "end": 125.8,
+            "probability": 0.994
+          },
+          {
+            "word": "medan",
+            "start": 125.8,
+            "end": 126.08,
+            "probability": 0.834
+          },
+          {
+            "word": "magnet",
+            "start": 126.08,
+            "end": 126.46,
+            "probability": 0.748
+          },
+          {
+            "word": "terbesar",
+            "start": 126.46,
+            "end": 127.26,
+            "probability": 0.997
+          },
+          {
+            "word": "di",
+            "start": 127.26,
+            "end": 127.46,
+            "probability": 0.966
+          },
+          {
+            "word": "Tata",
+            "start": 127.46,
+            "end": 127.76,
+            "probability": 0.899
+          },
+          {
+            "word": "Suria.",
+            "start": 127.76,
+            "end": 128.26,
+            "probability": 0.731
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "start": 128.98,
+        "end": 131.86,
+        "text": "Cincin itu sebenarnya adalah kumpulan",
+        "words": [
+          {
+            "word": "Cincin",
+            "start": 128.98,
+            "end": 129.52,
+            "probability": 0.853
+          },
+          {
+            "word": "itu",
+            "start": 129.52,
+            "end": 130.0,
+            "probability": 0.995
+          },
+          {
+            "word": "sebenarnya",
+            "start": 130.0,
+            "end": 130.96,
+            "probability": 0.779
+          },
+          {
+            "word": "adalah",
+            "start": 130.96,
+            "end": 131.34,
+            "probability": 0.962
+          },
+          {
+            "word": "kumpulan",
+            "start": 131.34,
+            "end": 131.86,
+            "probability": 0.975
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "start": 131.86,
+        "end": 134.52,
+        "text": "miliaran bongkahan S dan batu angkasa",
+        "words": [
+          {
+            "word": "miliaran",
+            "start": 131.86,
+            "end": 132.7,
+            "probability": 0.939
+          },
+          {
+            "word": "bongkahan",
+            "start": 132.7,
+            "end": 133.14,
+            "probability": 0.765
+          },
+          {
+            "word": "S",
+            "start": 133.14,
+            "end": 133.46,
+            "probability": 0.783
+          },
+          {
+            "word": "dan",
+            "start": 133.46,
+            "end": 133.64,
+            "probability": 0.986
+          },
+          {
+            "word": "batu",
+            "start": 133.64,
+            "end": 133.94,
+            "probability": 0.875
+          },
+          {
+            "word": "angkasa",
+            "start": 133.94,
+            "end": 134.52,
+            "probability": 0.95
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "start": 134.52,
+        "end": 136.86,
+        "text": "yang melayang mengelilingi planetnya",
+        "words": [
+          {
+            "word": "yang",
+            "start": 134.52,
+            "end": 135.1,
+            "probability": 0.62
+          },
+          {
+            "word": "melayang",
+            "start": 135.1,
+            "end": 135.64,
+            "probability": 0.96
+          },
+          {
+            "word": "mengelilingi",
+            "start": 135.64,
+            "end": 136.22,
+            "probability": 0.966
+          },
+          {
+            "word": "planetnya",
+            "start": 136.22,
+            "end": 136.86,
+            "probability": 0.984
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "start": 136.86,
+        "end": 138.3,
+        "text": "dengan kecepatan peluru.",
+        "words": [
+          {
+            "word": "dengan",
+            "start": 136.86,
+            "end": 137.2,
+            "probability": 0.944
+          },
+          {
+            "word": "kecepatan",
+            "start": 137.2,
+            "end": 137.82,
+            "probability": 0.991
+          },
+          {
+            "word": "peluru.",
+            "start": 137.82,
+            "end": 138.3,
+            "probability": 0.991
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "start": 138.94,
+        "end": 140.02,
+        "text": "Selain itu,",
+        "words": [
+          {
+            "word": "Selain",
+            "start": 138.94,
+            "end": 139.46,
+            "probability": 0.981
+          },
+          {
+            "word": "itu,",
+            "start": 139.46,
+            "end": 140.02,
+            "probability": 0.994
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "start": 140.36,
+        "end": 142.66,
+        "text": "Saturnus adalah satu-satunya planet",
+        "words": [
+          {
+            "word": "Saturnus",
+            "start": 140.36,
+            "end": 141.08,
+            "probability": 0.92
+          },
+          {
+            "word": "adalah",
+            "start": 141.08,
+            "end": 141.34,
+            "probability": 0.994
+          },
+          {
+            "word": "satu",
+            "start": 141.34,
+            "end": 141.8,
+            "probability": 0.834
+          },
+          {
+            "word": "-satunya",
+            "start": 141.8,
+            "end": 142.2,
+            "probability": 0.949
+          },
+          {
+            "word": "planet",
+            "start": 142.2,
+            "end": 142.66,
+            "probability": 0.99
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "start": 142.66,
+        "end": 144.9,
+        "text": "yang masa jenisnya lebih ringan dari air.",
+        "words": [
+          {
+            "word": "yang",
+            "start": 142.66,
+            "end": 142.98,
+            "probability": 0.922
+          },
+          {
+            "word": "masa",
+            "start": 142.98,
+            "end": 143.22,
+            "probability": 0.845
+          },
+          {
+            "word": "jenisnya",
+            "start": 143.22,
+            "end": 143.76,
+            "probability": 0.968
+          },
+          {
+            "word": "lebih",
+            "start": 143.76,
+            "end": 143.94,
+            "probability": 0.999
+          },
+          {
+            "word": "ringan",
+            "start": 143.94,
+            "end": 144.34,
+            "probability": 0.985
+          },
+          {
+            "word": "dari",
+            "start": 144.34,
+            "end": 144.52,
+            "probability": 0.997
+          },
+          {
+            "word": "air.",
+            "start": 144.52,
+            "end": 144.9,
+            "probability": 0.998
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "start": 145.38,
+        "end": 146.96,
+        "text": "Kalau ada kolang meraksasa,",
+        "words": [
+          {
+            "word": "Kalau",
+            "start": 145.38,
+            "end": 145.74,
+            "probability": 0.937
+          },
+          {
+            "word": "ada",
+            "start": 145.74,
+            "end": 146.02,
+            "probability": 0.985
+          },
+          {
+            "word": "kolang",
+            "start": 146.02,
+            "end": 146.3,
+            "probability": 0.864
+          },
+          {
+            "word": "meraksasa,",
+            "start": 146.3,
+            "end": 146.96,
+            "probability": 0.938
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "start": 147.4,
+        "end": 148.8,
+        "text": "Saturnus bakal mengapung.",
+        "words": [
+          {
+            "word": "Saturnus",
+            "start": 147.4,
+            "end": 147.88,
+            "probability": 0.999
+          },
+          {
+            "word": "bakal",
+            "start": 147.88,
+            "end": 148.16,
+            "probability": 0.923
+          },
+          {
+            "word": "mengapung.",
+            "start": 148.16,
+            "end": 148.8,
+            "probability": 0.884
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "start": 149.42,
+        "end": 151.0,
+        "text": "Gara-gara menggelinding miring,",
+        "words": [
+          {
+            "word": "Gara",
+            "start": 149.42,
+            "end": 149.78,
+            "probability": 0.697
+          },
+          {
+            "word": "-gara",
+            "start": 149.78,
+            "end": 150.02,
+            "probability": 0.985
+          },
+          {
+            "word": "menggelinding",
+            "start": 150.02,
+            "end": 150.48,
+            "probability": 0.905
+          },
+          {
+            "word": "miring,",
+            "start": 150.48,
+            "end": 151.0,
+            "probability": 0.884
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "start": 151.28,
+        "end": 153.78,
+        "text": "satu kutup Uranus mengalami siang non-stop",
+        "words": [
+          {
+            "word": "satu",
+            "start": 151.28,
+            "end": 151.5,
+            "probability": 0.967
+          },
+          {
+            "word": "kutup",
+            "start": 151.5,
+            "end": 151.8,
+            "probability": 0.885
+          },
+          {
+            "word": "Uranus",
+            "start": 151.8,
+            "end": 152.36,
+            "probability": 0.982
+          },
+          {
+            "word": "mengalami",
+            "start": 152.36,
+            "end": 152.86,
+            "probability": 0.973
+          },
+          {
+            "word": "siang",
+            "start": 152.86,
+            "end": 153.28,
+            "probability": 0.987
+          },
+          {
+            "word": "non",
+            "start": 153.28,
+            "end": 153.46,
+            "probability": 0.947
+          },
+          {
+            "word": "-stop",
+            "start": 153.46,
+            "end": 153.78,
+            "probability": 0.908
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "start": 153.78,
+        "end": 155.72,
+        "text": "selama 42 tahun bumi,",
+        "words": [
+          {
+            "word": "selama",
+            "start": 153.78,
+            "end": 154.24,
+            "probability": 0.988
+          },
+          {
+            "word": "42",
+            "start": 154.24,
+            "end": 154.76,
+            "probability": 0.975
+          },
+          {
+            "word": "tahun",
+            "start": 154.76,
+            "end": 155.2,
+            "probability": 0.997
+          },
+          {
+            "word": "bumi,",
+            "start": 155.2,
+            "end": 155.72,
+            "probability": 0.971
+          }
+        ]
+      },
+      {
+        "id": 59,
+        "start": 156.12,
+        "end": 159.56,
+        "text": "lalu malam gulap gulita selama 42 tahun berikutnya.",
+        "words": [
+          {
+            "word": "lalu",
+            "start": 156.12,
+            "end": 156.56,
+            "probability": 0.991
+          },
+          {
+            "word": "malam",
+            "start": 156.56,
+            "end": 156.98,
+            "probability": 0.919
+          },
+          {
+            "word": "gulap",
+            "start": 156.98,
+            "end": 157.22,
+            "probability": 0.798
+          },
+          {
+            "word": "gulita",
+            "start": 157.22,
+            "end": 157.74,
+            "probability": 0.876
+          },
+          {
+            "word": "selama",
+            "start": 157.74,
+            "end": 158.08,
+            "probability": 0.995
+          },
+          {
+            "word": "42",
+            "start": 158.08,
+            "end": 158.54,
+            "probability": 0.995
+          },
+          {
+            "word": "tahun",
+            "start": 158.54,
+            "end": 158.92,
+            "probability": 0.997
+          },
+          {
+            "word": "berikutnya.",
+            "start": 158.92,
+            "end": 159.56,
+            "probability": 0.998
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "start": 160.12,
+        "end": 161.58,
+        "text": "Dia juga planet terdingin,",
+        "words": [
+          {
+            "word": "Dia",
+            "start": 160.12,
+            "end": 160.42,
+            "probability": 0.975
+          },
+          {
+            "word": "juga",
+            "start": 160.42,
+            "end": 160.68,
+            "probability": 0.992
+          },
+          {
+            "word": "planet",
+            "start": 160.68,
+            "end": 160.98,
+            "probability": 0.984
+          },
+          {
+            "word": "terdingin,",
+            "start": 160.98,
+            "end": 161.58,
+            "probability": 0.521
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "start": 161.58,
+        "end": 164.78,
+        "text": "minus 224 derajat celcius.",
+        "words": [
+          {
+            "word": "minus",
+            "start": 161.58,
+            "end": 162.04,
+            "probability": 0.262
+          },
+          {
+            "word": "224",
+            "start": 162.04,
+            "end": 163.56,
+            "probability": 0.961
+          },
+          {
+            "word": "derajat",
+            "start": 163.56,
+            "end": 164.1,
+            "probability": 0.805
+          },
+          {
+            "word": "celcius.",
+            "start": 164.1,
+            "end": 164.78,
+            "probability": 0.773
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "start": 165.0,
+        "end": 166.46,
+        "text": "Dan di ujung sana,",
+        "words": [
+          {
+            "word": "Dan",
+            "start": 165.0,
+            "end": 165.64,
+            "probability": 0.97
+          },
+          {
+            "word": "di",
+            "start": 165.64,
+            "end": 165.8,
+            "probability": 0.994
+          },
+          {
+            "word": "ujung",
+            "start": 165.8,
+            "end": 166.06,
+            "probability": 0.97
+          },
+          {
+            "word": "sana,",
+            "start": 166.06,
+            "end": 166.46,
+            "probability": 0.997
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "start": 166.82,
+        "end": 167.84,
+        "text": "ada neptunus,",
+        "words": [
+          {
+            "word": "ada",
+            "start": 166.82,
+            "end": 167.04,
+            "probability": 0.971
+          },
+          {
+            "word": "neptunus,",
+            "start": 167.04,
+            "end": 167.84,
+            "probability": 0.817
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "start": 168.14,
+        "end": 169.7,
+        "text": "planet paling berangin",
+        "words": [
+          {
+            "word": "planet",
+            "start": 168.14,
+            "end": 168.48,
+            "probability": 0.884
+          },
+          {
+            "word": "paling",
+            "start": 168.48,
+            "end": 169.08,
+            "probability": 0.993
+          },
+          {
+            "word": "berangin",
+            "start": 169.08,
+            "end": 169.7,
+            "probability": 0.972
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "start": 169.7,
+        "end": 171.66,
+        "text": "dengan kecepatan angin mematikan",
+        "words": [
+          {
+            "word": "dengan",
+            "start": 169.7,
+            "end": 170.04,
+            "probability": 0.878
+          },
+          {
+            "word": "kecepatan",
+            "start": 170.04,
+            "end": 170.62,
+            "probability": 0.988
+          },
+          {
+            "word": "angin",
+            "start": 170.62,
+            "end": 170.92,
+            "probability": 0.967
+          },
+          {
+            "word": "mematikan",
+            "start": 170.92,
+            "end": 171.66,
+            "probability": 0.973
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "start": 171.66,
+        "end": 173.78,
+        "text": "hingga 2.000 km per jam.",
+        "words": [
+          {
+            "word": "hingga",
+            "start": 171.66,
+            "end": 172.22,
+            "probability": 0.945
+          },
+          {
+            "word": "2",
+            "start": 172.22,
+            "end": 172.42,
+            "probability": 0.427
+          },
+          {
+            "word": ".000",
+            "start": 172.42,
+            "end": 172.72,
+            "probability": 0.831
+          },
+          {
+            "word": "km",
+            "start": 172.72,
+            "end": 173.02,
+            "probability": 0.634
+          },
+          {
+            "word": "per",
+            "start": 173.02,
+            "end": 173.38,
+            "probability": 0.037
+          },
+          {
+            "word": "jam.",
+            "start": 173.38,
+            "end": 173.78,
+            "probability": 0.99
+          }
+        ]
+      },
+      {
+        "id": 67,
+        "start": 174.32,
+        "end": 177.04,
+        "text": "Fakta planet mana yang menarutmu paling gila?",
+        "words": [
+          {
+            "word": "Fakta",
+            "start": 174.32,
+            "end": 174.86,
+            "probability": 0.853
+          },
+          {
+            "word": "planet",
+            "start": 174.86,
+            "end": 175.18,
+            "probability": 0.969
+          },
+          {
+            "word": "mana",
+            "start": 175.18,
+            "end": 175.46,
+            "probability": 0.998
+          },
+          {
+            "word": "yang",
+            "start": 175.46,
+            "end": 175.68,
+            "probability": 0.988
+          },
+          {
+            "word": "menarutmu",
+            "start": 175.68,
+            "end": 176.14,
+            "probability": 0.939
+          },
+          {
+            "word": "paling",
+            "start": 176.14,
+            "end": 176.6,
+            "probability": 0.994
+          },
+          {
+            "word": "gila?",
+            "start": 176.6,
+            "end": 177.04,
+            "probability": 0.981
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "start": 177.34,
+        "end": 178.62,
+        "text": "Tulis di kolam komentar ya.",
+        "words": [
+          {
+            "word": "Tulis",
+            "start": 177.34,
+            "end": 177.7,
+            "probability": 0.981
+          },
+          {
+            "word": "di",
+            "start": 177.7,
+            "end": 177.82,
+            "probability": 0.987
+          },
+          {
+            "word": "kolam",
+            "start": 177.82,
+            "end": 178.02,
+            "probability": 0.612
+          },
+          {
+            "word": "komentar",
+            "start": 178.02,
+            "end": 178.42,
+            "probability": 0.97
+          },
+          {
+            "word": "ya.",
+            "start": 178.42,
+            "end": 178.62,
+            "probability": 0.88
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "start": 179.0,
+        "end": 179.48,
+        "text": "Catch you later.",
+        "words": [
+          {
+            "word": "Catch",
+            "start": 179.0,
+            "end": 179.14,
+            "probability": 0.776
+          },
+          {
+            "word": "you",
+            "start": 179.14,
+            "end": 179.32,
+            "probability": 0.924
+          },
+          {
+            "word": "later.",
+            "start": 179.32,
+            "end": 179.48,
+            "probability": 0.988
+          }
+        ]
+      }
+    ]
+  },
+  "mia": {
+    "file": "audio/original/mia_full.wav",
+    "duration": 189.08,
+    "language": "id",
+    "segments": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 5.7,
+        "text": "Siapkan dirimu karena kita akan bahas fakta-fakta gilanya dalam lima menit.",
+        "words": [
+          {
+            "word": "Siapkan",
+            "start": 0.0,
+            "end": 0.58,
+            "probability": 0.812
+          },
+          {
+            "word": "dirimu",
+            "start": 0.58,
+            "end": 1.24,
+            "probability": 0.949
+          },
+          {
+            "word": "karena",
+            "start": 1.24,
+            "end": 1.62,
+            "probability": 0.805
+          },
+          {
+            "word": "kita",
+            "start": 1.62,
+            "end": 2.1,
+            "probability": 0.995
+          },
+          {
+            "word": "akan",
+            "start": 2.1,
+            "end": 2.42,
+            "probability": 0.967
+          },
+          {
+            "word": "bahas",
+            "start": 2.42,
+            "end": 2.94,
+            "probability": 0.991
+          },
+          {
+            "word": "fakta",
+            "start": 2.94,
+            "end": 3.3,
+            "probability": 0.948
+          },
+          {
+            "word": "-fakta",
+            "start": 3.3,
+            "end": 3.66,
+            "probability": 0.952
+          },
+          {
+            "word": "gilanya",
+            "start": 3.66,
+            "end": 4.26,
+            "probability": 0.894
+          },
+          {
+            "word": "dalam",
+            "start": 4.26,
+            "end": 4.8,
+            "probability": 0.991
+          },
+          {
+            "word": "lima",
+            "start": 4.8,
+            "end": 5.18,
+            "probability": 0.602
+          },
+          {
+            "word": "menit.",
+            "start": 5.18,
+            "end": 5.7,
+            "probability": 0.986
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 6.2,
+        "end": 11.62,
+        "text": "Artinya semua delapan planet ratusan bulan dan jutaan asteroid",
+        "words": [
+          {
+            "word": "Artinya",
+            "start": 6.2,
+            "end": 6.96,
+            "probability": 0.99
+          },
+          {
+            "word": "semua",
+            "start": 6.96,
+            "end": 7.64,
+            "probability": 0.537
+          },
+          {
+            "word": "delapan",
+            "start": 7.64,
+            "end": 8.08,
+            "probability": 0.846
+          },
+          {
+            "word": "planet",
+            "start": 8.08,
+            "end": 8.74,
+            "probability": 0.972
+          },
+          {
+            "word": "ratusan",
+            "start": 8.74,
+            "end": 9.4,
+            "probability": 0.813
+          },
+          {
+            "word": "bulan",
+            "start": 9.4,
+            "end": 10.04,
+            "probability": 0.995
+          },
+          {
+            "word": "dan",
+            "start": 10.04,
+            "end": 10.38,
+            "probability": 0.957
+          },
+          {
+            "word": "jutaan",
+            "start": 10.38,
+            "end": 10.88,
+            "probability": 0.998
+          },
+          {
+            "word": "asteroid",
+            "start": 10.88,
+            "end": 11.62,
+            "probability": 0.77
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 11.62,
+        "end": 14.88,
+        "text": "kalau digabung cuma 0,14 persen sisanya.",
+        "words": [
+          {
+            "word": "kalau",
+            "start": 11.62,
+            "end": 12.0,
+            "probability": 0.821
+          },
+          {
+            "word": "digabung",
+            "start": 12.0,
+            "end": 12.64,
+            "probability": 0.964
+          },
+          {
+            "word": "cuma",
+            "start": 12.64,
+            "end": 13.08,
+            "probability": 0.747
+          },
+          {
+            "word": "0",
+            "start": 13.08,
+            "end": 13.38,
+            "probability": 0.961
+          },
+          {
+            "word": ",14",
+            "start": 13.38,
+            "end": 13.96,
+            "probability": 0.81
+          },
+          {
+            "word": "persen",
+            "start": 13.96,
+            "end": 14.32,
+            "probability": 0.842
+          },
+          {
+            "word": "sisanya.",
+            "start": 14.32,
+            "end": 14.88,
+            "probability": 0.913
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 15.68,
+        "end": 20.34,
+        "text": "Tiga, dua, satu, lift off!",
+        "words": [
+          {
+            "word": "Tiga,",
+            "start": 15.68,
+            "end": 16.52,
+            "probability": 0.693
+          },
+          {
+            "word": "dua,",
+            "start": 17.02,
+            "end": 17.58,
+            "probability": 0.989
+          },
+          {
+            "word": "satu,",
+            "start": 18.26,
+            "end": 18.72,
+            "probability": 0.992
+          },
+          {
+            "word": "lift",
+            "start": 19.22,
+            "end": 19.62,
+            "probability": 0.333
+          },
+          {
+            "word": "off!",
+            "start": 19.62,
+            "end": 20.34,
+            "probability": 0.871
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 21.44,
+        "end": 24.68,
+        "text": "Di ruang hampa ini suara nggak bisa merambat.",
+        "words": [
+          {
+            "word": "Di",
+            "start": 21.44,
+            "end": 22.14,
+            "probability": 0.928
+          },
+          {
+            "word": "ruang",
+            "start": 22.14,
+            "end": 22.38,
+            "probability": 0.997
+          },
+          {
+            "word": "hampa",
+            "start": 22.38,
+            "end": 22.7,
+            "probability": 0.803
+          },
+          {
+            "word": "ini",
+            "start": 22.7,
+            "end": 23.08,
+            "probability": 0.996
+          },
+          {
+            "word": "suara",
+            "start": 23.08,
+            "end": 23.62,
+            "probability": 0.859
+          },
+          {
+            "word": "nggak",
+            "start": 23.62,
+            "end": 23.8,
+            "probability": 0.521
+          },
+          {
+            "word": "bisa",
+            "start": 23.8,
+            "end": 24.02,
+            "probability": 0.997
+          },
+          {
+            "word": "merambat.",
+            "start": 24.02,
+            "end": 24.68,
+            "probability": 0.977
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 24.88,
+        "end": 28.38,
+        "text": "Dan dua logam polos yang nempel bisa menyatu sendiri,",
+        "words": [
+          {
+            "word": "Dan",
+            "start": 24.88,
+            "end": 25.5,
+            "probability": 0.979
+          },
+          {
+            "word": "dua",
+            "start": 25.5,
+            "end": 25.84,
+            "probability": 0.694
+          },
+          {
+            "word": "logam",
+            "start": 25.84,
+            "end": 26.2,
+            "probability": 0.823
+          },
+          {
+            "word": "polos",
+            "start": 26.2,
+            "end": 26.5,
+            "probability": 0.966
+          },
+          {
+            "word": "yang",
+            "start": 26.5,
+            "end": 26.68,
+            "probability": 0.994
+          },
+          {
+            "word": "nempel",
+            "start": 26.68,
+            "end": 27.26,
+            "probability": 0.976
+          },
+          {
+            "word": "bisa",
+            "start": 27.26,
+            "end": 27.6,
+            "probability": 0.991
+          },
+          {
+            "word": "menyatu",
+            "start": 27.6,
+            "end": 27.94,
+            "probability": 0.667
+          },
+          {
+            "word": "sendiri,",
+            "start": 27.94,
+            "end": 28.38,
+            "probability": 0.985
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 28.38,
+        "end": 30.08,
+        "text": "alias cold welding.",
+        "words": [
+          {
+            "word": "alias",
+            "start": 28.38,
+            "end": 29.22,
+            "probability": 0.721
+          },
+          {
+            "word": "cold",
+            "start": 29.22,
+            "end": 29.64,
+            "probability": 0.821
+          },
+          {
+            "word": "welding.",
+            "start": 29.64,
+            "end": 30.08,
+            "probability": 0.8
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 30.8,
+        "end": 33.68,
+        "text": "Tahu nggak, ukuran matahari itu sangat masif.",
+        "words": [
+          {
+            "word": "Tahu",
+            "start": 30.8,
+            "end": 31.12,
+            "probability": 0.507
+          },
+          {
+            "word": "nggak,",
+            "start": 31.12,
+            "end": 31.34,
+            "probability": 0.461
+          },
+          {
+            "word": "ukuran",
+            "start": 31.74,
+            "end": 32.02,
+            "probability": 0.973
+          },
+          {
+            "word": "matahari",
+            "start": 32.02,
+            "end": 32.5,
+            "probability": 0.964
+          },
+          {
+            "word": "itu",
+            "start": 32.5,
+            "end": 32.8,
+            "probability": 0.995
+          },
+          {
+            "word": "sangat",
+            "start": 32.8,
+            "end": 33.08,
+            "probability": 0.982
+          },
+          {
+            "word": "masif.",
+            "start": 33.08,
+            "end": 33.68,
+            "probability": 0.967
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 33.86,
+        "end": 38.4,
+        "text": "Sampai-sampai 1 juta planet seukuran bumi bisa muat didalamnya.",
+        "words": [
+          {
+            "word": "Sampai",
+            "start": 33.86,
+            "end": 34.24,
+            "probability": 0.957
+          },
+          {
+            "word": "-sampai",
+            "start": 34.24,
+            "end": 34.86,
+            "probability": 0.885
+          },
+          {
+            "word": "1",
+            "start": 34.86,
+            "end": 35.3,
+            "probability": 0.557
+          },
+          {
+            "word": "juta",
+            "start": 35.3,
+            "end": 35.68,
+            "probability": 0.972
+          },
+          {
+            "word": "planet",
+            "start": 35.68,
+            "end": 36.1,
+            "probability": 0.84
+          },
+          {
+            "word": "seukuran",
+            "start": 36.1,
+            "end": 36.58,
+            "probability": 0.956
+          },
+          {
+            "word": "bumi",
+            "start": 36.58,
+            "end": 37.06,
+            "probability": 0.966
+          },
+          {
+            "word": "bisa",
+            "start": 37.06,
+            "end": 37.38,
+            "probability": 0.984
+          },
+          {
+            "word": "muat",
+            "start": 37.38,
+            "end": 37.84,
+            "probability": 0.651
+          },
+          {
+            "word": "didalamnya.",
+            "start": 37.84,
+            "end": 38.4,
+            "probability": 0.846
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 39.12,
+        "end": 41.2,
+        "text": "Tapi ini yang paling gila.",
+        "words": [
+          {
+            "word": "Tapi",
+            "start": 39.12,
+            "end": 39.88,
+            "probability": 0.994
+          },
+          {
+            "word": "ini",
+            "start": 39.88,
+            "end": 40.5,
+            "probability": 0.66
+          },
+          {
+            "word": "yang",
+            "start": 40.5,
+            "end": 40.7,
+            "probability": 0.986
+          },
+          {
+            "word": "paling",
+            "start": 40.7,
+            "end": 40.9,
+            "probability": 0.999
+          },
+          {
+            "word": "gila.",
+            "start": 40.9,
+            "end": 41.2,
+            "probability": 0.991
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 41.78,
+        "end": 48.16,
+        "text": "Cahaya matahari yang menyentuh wajahmu hari ini sebenarnya lahir diinti matahari 100.000 tahun lalu.",
+        "words": [
+          {
+            "word": "Cahaya",
+            "start": 41.78,
+            "end": 42.12,
+            "probability": 0.966
+          },
+          {
+            "word": "matahari",
+            "start": 42.12,
+            "end": 42.7,
+            "probability": 0.996
+          },
+          {
+            "word": "yang",
+            "start": 42.7,
+            "end": 42.9,
+            "probability": 0.99
+          },
+          {
+            "word": "menyentuh",
+            "start": 42.9,
+            "end": 43.24,
+            "probability": 0.905
+          },
+          {
+            "word": "wajahmu",
+            "start": 43.24,
+            "end": 43.68,
+            "probability": 0.822
+          },
+          {
+            "word": "hari",
+            "start": 43.68,
+            "end": 43.86,
+            "probability": 0.997
+          },
+          {
+            "word": "ini",
+            "start": 43.86,
+            "end": 44.26,
+            "probability": 0.999
+          },
+          {
+            "word": "sebenarnya",
+            "start": 44.26,
+            "end": 45.14,
+            "probability": 0.796
+          },
+          {
+            "word": "lahir",
+            "start": 45.14,
+            "end": 45.68,
+            "probability": 0.993
+          },
+          {
+            "word": "diinti",
+            "start": 45.68,
+            "end": 46.08,
+            "probability": 0.853
+          },
+          {
+            "word": "matahari",
+            "start": 46.08,
+            "end": 46.64,
+            "probability": 0.998
+          },
+          {
+            "word": "100",
+            "start": 46.64,
+            "end": 47.02,
+            "probability": 0.847
+          },
+          {
+            "word": ".000",
+            "start": 47.02,
+            "end": 47.54,
+            "probability": 0.853
+          },
+          {
+            "word": "tahun",
+            "start": 47.54,
+            "end": 47.76,
+            "probability": 0.998
+          },
+          {
+            "word": "lalu.",
+            "start": 47.76,
+            "end": 48.16,
+            "probability": 0.998
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 48.88,
+        "end": 51.62,
+        "text": "Uniknya karena inti besinya mendingin,",
+        "words": [
+          {
+            "word": "Uniknya",
+            "start": 48.88,
+            "end": 49.72,
+            "probability": 0.988
+          },
+          {
+            "word": "karena",
+            "start": 49.72,
+            "end": 50.2,
+            "probability": 0.688
+          },
+          {
+            "word": "inti",
+            "start": 50.2,
+            "end": 50.54,
+            "probability": 0.668
+          },
+          {
+            "word": "besinya",
+            "start": 50.54,
+            "end": 50.86,
+            "probability": 0.93
+          },
+          {
+            "word": "mendingin,",
+            "start": 50.86,
+            "end": 51.62,
+            "probability": 0.8
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 51.98,
+        "end": 54.4,
+        "text": "merkurius terus menyusut dan keriput.",
+        "words": [
+          {
+            "word": "merkurius",
+            "start": 51.98,
+            "end": 52.56,
+            "probability": 0.683
+          },
+          {
+            "word": "terus",
+            "start": 52.56,
+            "end": 52.86,
+            "probability": 0.714
+          },
+          {
+            "word": "menyusut",
+            "start": 52.86,
+            "end": 53.52,
+            "probability": 0.954
+          },
+          {
+            "word": "dan",
+            "start": 53.52,
+            "end": 53.8,
+            "probability": 0.949
+          },
+          {
+            "word": "keriput.",
+            "start": 53.8,
+            "end": 54.4,
+            "probability": 0.924
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 54.76,
+        "end": 57.86,
+        "text": "Diameternya sudah mengecil lebih dari 14 km.",
+        "words": [
+          {
+            "word": "Diameternya",
+            "start": 54.76,
+            "end": 55.58,
+            "probability": 0.803
+          },
+          {
+            "word": "sudah",
+            "start": 55.58,
+            "end": 55.8,
+            "probability": 0.981
+          },
+          {
+            "word": "mengecil",
+            "start": 55.8,
+            "end": 56.36,
+            "probability": 0.801
+          },
+          {
+            "word": "lebih",
+            "start": 56.36,
+            "end": 56.78,
+            "probability": 0.978
+          },
+          {
+            "word": "dari",
+            "start": 56.78,
+            "end": 56.98,
+            "probability": 0.966
+          },
+          {
+            "word": "14",
+            "start": 56.98,
+            "end": 57.54,
+            "probability": 0.995
+          },
+          {
+            "word": "km.",
+            "start": 57.54,
+            "end": 57.86,
+            "probability": 0.532
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 58.74,
+        "end": 62.46,
+        "text": "Tapi jangan salah biarpun merkurius paling dekat,",
+        "words": [
+          {
+            "word": "Tapi",
+            "start": 58.74,
+            "end": 59.54,
+            "probability": 0.548
+          },
+          {
+            "word": "jangan",
+            "start": 59.54,
+            "end": 60.0,
+            "probability": 0.839
+          },
+          {
+            "word": "salah",
+            "start": 60.0,
+            "end": 60.44,
+            "probability": 0.997
+          },
+          {
+            "word": "biarpun",
+            "start": 60.44,
+            "end": 61.22,
+            "probability": 0.783
+          },
+          {
+            "word": "merkurius",
+            "start": 61.22,
+            "end": 61.7,
+            "probability": 0.52
+          },
+          {
+            "word": "paling",
+            "start": 61.7,
+            "end": 61.94,
+            "probability": 0.987
+          },
+          {
+            "word": "dekat,",
+            "start": 61.94,
+            "end": 62.46,
+            "probability": 0.994
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 62.82,
+        "end": 68.38,
+        "text": "Venus adalah planet paling panas, berkat efek rumah kaca ekstrim yang bisa melelehkan logam timah.",
+        "words": [
+          {
+            "word": "Venus",
+            "start": 62.82,
+            "end": 63.12,
+            "probability": 0.926
+          },
+          {
+            "word": "adalah",
+            "start": 63.12,
+            "end": 63.46,
+            "probability": 0.997
+          },
+          {
+            "word": "planet",
+            "start": 63.46,
+            "end": 63.86,
+            "probability": 0.911
+          },
+          {
+            "word": "paling",
+            "start": 63.86,
+            "end": 64.12,
+            "probability": 0.981
+          },
+          {
+            "word": "panas,",
+            "start": 64.12,
+            "end": 64.68,
+            "probability": 0.987
+          },
+          {
+            "word": "berkat",
+            "start": 64.92,
+            "end": 65.44,
+            "probability": 0.988
+          },
+          {
+            "word": "efek",
+            "start": 65.44,
+            "end": 65.84,
+            "probability": 0.976
+          },
+          {
+            "word": "rumah",
+            "start": 65.84,
+            "end": 66.0,
+            "probability": 0.975
+          },
+          {
+            "word": "kaca",
+            "start": 66.0,
+            "end": 66.34,
+            "probability": 0.986
+          },
+          {
+            "word": "ekstrim",
+            "start": 66.34,
+            "end": 66.82,
+            "probability": 0.843
+          },
+          {
+            "word": "yang",
+            "start": 66.82,
+            "end": 66.98,
+            "probability": 0.971
+          },
+          {
+            "word": "bisa",
+            "start": 66.98,
+            "end": 67.18,
+            "probability": 0.992
+          },
+          {
+            "word": "melelehkan",
+            "start": 67.18,
+            "end": 67.72,
+            "probability": 0.944
+          },
+          {
+            "word": "logam",
+            "start": 67.72,
+            "end": 67.98,
+            "probability": 0.886
+          },
+          {
+            "word": "timah.",
+            "start": 67.98,
+            "end": 68.38,
+            "probability": 0.876
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 68.84,
+        "end": 72.9,
+        "text": "Belum cukup ekstrim, awan Venus menurunkan hujan asam sulfat",
+        "words": [
+          {
+            "word": "Belum",
+            "start": 68.84,
+            "end": 69.32,
+            "probability": 0.915
+          },
+          {
+            "word": "cukup",
+            "start": 69.32,
+            "end": 69.58,
+            "probability": 0.999
+          },
+          {
+            "word": "ekstrim,",
+            "start": 69.58,
+            "end": 70.04,
+            "probability": 0.991
+          },
+          {
+            "word": "awan",
+            "start": 70.6,
+            "end": 70.84,
+            "probability": 0.908
+          },
+          {
+            "word": "Venus",
+            "start": 70.84,
+            "end": 71.24,
+            "probability": 0.98
+          },
+          {
+            "word": "menurunkan",
+            "start": 71.24,
+            "end": 71.8,
+            "probability": 0.897
+          },
+          {
+            "word": "hujan",
+            "start": 71.8,
+            "end": 72.06,
+            "probability": 0.962
+          },
+          {
+            "word": "asam",
+            "start": 72.06,
+            "end": 72.36,
+            "probability": 0.907
+          },
+          {
+            "word": "sulfat",
+            "start": 72.36,
+            "end": 72.9,
+            "probability": 0.746
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 72.9,
+        "end": 77.14,
+        "text": "dan puncak pegunungannya diselimuti salju dari logam timbal dan bismut.",
+        "words": [
+          {
+            "word": "dan",
+            "start": 72.9,
+            "end": 73.34,
+            "probability": 0.822
+          },
+          {
+            "word": "puncak",
+            "start": 73.34,
+            "end": 73.64,
+            "probability": 0.975
+          },
+          {
+            "word": "pegunungannya",
+            "start": 73.64,
+            "end": 74.44,
+            "probability": 0.911
+          },
+          {
+            "word": "diselimuti",
+            "start": 74.44,
+            "end": 74.98,
+            "probability": 0.76
+          },
+          {
+            "word": "salju",
+            "start": 74.98,
+            "end": 75.54,
+            "probability": 0.885
+          },
+          {
+            "word": "dari",
+            "start": 75.54,
+            "end": 75.86,
+            "probability": 0.983
+          },
+          {
+            "word": "logam",
+            "start": 75.86,
+            "end": 76.2,
+            "probability": 0.962
+          },
+          {
+            "word": "timbal",
+            "start": 76.2,
+            "end": 76.6,
+            "probability": 0.985
+          },
+          {
+            "word": "dan",
+            "start": 76.6,
+            "end": 76.78,
+            "probability": 0.996
+          },
+          {
+            "word": "bismut.",
+            "start": 76.78,
+            "end": 77.14,
+            "probability": 0.622
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 78.08,
+        "end": 80.4,
+        "text": "Dan bumi itu nggak bulat sempurna loh,",
+        "words": [
+          {
+            "word": "Dan",
+            "start": 78.08,
+            "end": 78.42,
+            "probability": 0.986
+          },
+          {
+            "word": "bumi",
+            "start": 78.42,
+            "end": 78.98,
+            "probability": 0.754
+          },
+          {
+            "word": "itu",
+            "start": 78.98,
+            "end": 79.26,
+            "probability": 0.991
+          },
+          {
+            "word": "nggak",
+            "start": 79.26,
+            "end": 79.44,
+            "probability": 0.281
+          },
+          {
+            "word": "bulat",
+            "start": 79.44,
+            "end": 79.7,
+            "probability": 0.96
+          },
+          {
+            "word": "sempurna",
+            "start": 79.7,
+            "end": 80.18,
+            "probability": 0.966
+          },
+          {
+            "word": "loh,",
+            "start": 80.18,
+            "end": 80.4,
+            "probability": 0.784
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 80.86,
+        "end": 86.96,
+        "text": "putaran polosnya bikin garis katul istiwa menggembung 43 km lebih lebar dibanding kutupnya.",
+        "words": [
+          {
+            "word": "putaran",
+            "start": 80.86,
+            "end": 81.16,
+            "probability": 0.967
+          },
+          {
+            "word": "polosnya",
+            "start": 81.16,
+            "end": 81.84,
+            "probability": 0.645
+          },
+          {
+            "word": "bikin",
+            "start": 81.84,
+            "end": 82.3,
+            "probability": 0.927
+          },
+          {
+            "word": "garis",
+            "start": 82.3,
+            "end": 82.48,
+            "probability": 0.57
+          },
+          {
+            "word": "katul",
+            "start": 82.48,
+            "end": 82.82,
+            "probability": 0.817
+          },
+          {
+            "word": "istiwa",
+            "start": 82.82,
+            "end": 83.26,
+            "probability": 0.639
+          },
+          {
+            "word": "menggembung",
+            "start": 83.26,
+            "end": 83.82,
+            "probability": 0.91
+          },
+          {
+            "word": "43",
+            "start": 83.82,
+            "end": 84.46,
+            "probability": 0.995
+          },
+          {
+            "word": "km",
+            "start": 84.46,
+            "end": 85.1,
+            "probability": 0.531
+          },
+          {
+            "word": "lebih",
+            "start": 85.1,
+            "end": 85.64,
+            "probability": 0.964
+          },
+          {
+            "word": "lebar",
+            "start": 85.64,
+            "end": 86.04,
+            "probability": 0.98
+          },
+          {
+            "word": "dibanding",
+            "start": 86.04,
+            "end": 86.44,
+            "probability": 0.968
+          },
+          {
+            "word": "kutupnya.",
+            "start": 86.44,
+            "end": 86.96,
+            "probability": 0.838
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 87.76,
+        "end": 88.88,
+        "text": "Lalu geser ke Mars.",
+        "words": [
+          {
+            "word": "Lalu",
+            "start": 87.76,
+            "end": 88.16,
+            "probability": 0.844
+          },
+          {
+            "word": "geser",
+            "start": 88.16,
+            "end": 88.52,
+            "probability": 0.83
+          },
+          {
+            "word": "ke",
+            "start": 88.52,
+            "end": 88.66,
+            "probability": 0.996
+          },
+          {
+            "word": "Mars.",
+            "start": 88.66,
+            "end": 88.88,
+            "probability": 0.884
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 89.36,
+        "end": 92.7,
+        "text": "Di planet merah ini ada gunung berapi Olympus Mons.",
+        "words": [
+          {
+            "word": "Di",
+            "start": 89.36,
+            "end": 89.54,
+            "probability": 0.992
+          },
+          {
+            "word": "planet",
+            "start": 89.54,
+            "end": 89.8,
+            "probability": 0.921
+          },
+          {
+            "word": "merah",
+            "start": 89.8,
+            "end": 90.16,
+            "probability": 0.99
+          },
+          {
+            "word": "ini",
+            "start": 90.16,
+            "end": 90.52,
+            "probability": 0.991
+          },
+          {
+            "word": "ada",
+            "start": 90.52,
+            "end": 91.02,
+            "probability": 0.709
+          },
+          {
+            "word": "gunung",
+            "start": 91.02,
+            "end": 91.3,
+            "probability": 0.913
+          },
+          {
+            "word": "berapi",
+            "start": 91.3,
+            "end": 91.7,
+            "probability": 0.96
+          },
+          {
+            "word": "Olympus",
+            "start": 91.7,
+            "end": 92.36,
+            "probability": 0.721
+          },
+          {
+            "word": "Mons.",
+            "start": 92.36,
+            "end": 92.7,
+            "probability": 0.719
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 92.96,
+        "end": 95.68,
+        "text": "Saking lebarnya, seukuran negara Perancis,",
+        "words": [
+          {
+            "word": "Saking",
+            "start": 92.96,
+            "end": 93.4,
+            "probability": 0.865
+          },
+          {
+            "word": "lebarnya,",
+            "start": 93.4,
+            "end": 94.1,
+            "probability": 0.865
+          },
+          {
+            "word": "seukuran",
+            "start": 94.4,
+            "end": 94.78,
+            "probability": 0.95
+          },
+          {
+            "word": "negara",
+            "start": 94.78,
+            "end": 95.1,
+            "probability": 0.972
+          },
+          {
+            "word": "Perancis,",
+            "start": 95.1,
+            "end": 95.68,
+            "probability": 0.739
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 95.96,
+        "end": 99.6,
+        "text": "kalau kamu berdiri di puncaknya, kamu nggak bakal sadar lagi di atas gunung",
+        "words": [
+          {
+            "word": "kalau",
+            "start": 95.96,
+            "end": 96.14,
+            "probability": 0.739
+          },
+          {
+            "word": "kamu",
+            "start": 96.14,
+            "end": 96.36,
+            "probability": 0.989
+          },
+          {
+            "word": "berdiri",
+            "start": 96.36,
+            "end": 96.7,
+            "probability": 0.984
+          },
+          {
+            "word": "di",
+            "start": 96.7,
+            "end": 96.86,
+            "probability": 0.93
+          },
+          {
+            "word": "puncaknya,",
+            "start": 96.86,
+            "end": 97.46,
+            "probability": 0.935
+          },
+          {
+            "word": "kamu",
+            "start": 97.68,
+            "end": 97.88,
+            "probability": 0.989
+          },
+          {
+            "word": "nggak",
+            "start": 97.88,
+            "end": 98.04,
+            "probability": 0.399
+          },
+          {
+            "word": "bakal",
+            "start": 98.04,
+            "end": 98.3,
+            "probability": 0.954
+          },
+          {
+            "word": "sadar",
+            "start": 98.3,
+            "end": 98.7,
+            "probability": 0.985
+          },
+          {
+            "word": "lagi",
+            "start": 98.7,
+            "end": 98.9,
+            "probability": 0.995
+          },
+          {
+            "word": "di",
+            "start": 98.9,
+            "end": 99.02,
+            "probability": 0.998
+          },
+          {
+            "word": "atas",
+            "start": 99.02,
+            "end": 99.22,
+            "probability": 0.905
+          },
+          {
+            "word": "gunung",
+            "start": 99.22,
+            "end": 99.6,
+            "probability": 0.989
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "start": 99.6,
+        "end": 101.98,
+        "text": "karena lerenya tertutup lengkungan planet.",
+        "words": [
+          {
+            "word": "karena",
+            "start": 99.6,
+            "end": 100.22,
+            "probability": 0.573
+          },
+          {
+            "word": "lerenya",
+            "start": 100.22,
+            "end": 100.82,
+            "probability": 0.586
+          },
+          {
+            "word": "tertutup",
+            "start": 100.82,
+            "end": 101.22,
+            "probability": 0.994
+          },
+          {
+            "word": "lengkungan",
+            "start": 101.22,
+            "end": 101.62,
+            "probability": 0.882
+          },
+          {
+            "word": "planet.",
+            "start": 101.62,
+            "end": 101.98,
+            "probability": 0.992
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 102.7,
+        "end": 105.22,
+        "text": "Masuk ke zona Raksasagas, ini Jupiter.",
+        "words": [
+          {
+            "word": "Masuk",
+            "start": 102.7,
+            "end": 103.24,
+            "probability": 0.948
+          },
+          {
+            "word": "ke",
+            "start": 103.24,
+            "end": 103.4,
+            "probability": 0.999
+          },
+          {
+            "word": "zona",
+            "start": 103.4,
+            "end": 103.62,
+            "probability": 0.851
+          },
+          {
+            "word": "Raksasagas,",
+            "start": 103.62,
+            "end": 104.36,
+            "probability": 0.859
+          },
+          {
+            "word": "ini",
+            "start": 104.64,
+            "end": 104.94,
+            "probability": 0.971
+          },
+          {
+            "word": "Jupiter.",
+            "start": 104.94,
+            "end": 105.22,
+            "probability": 0.732
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 106.06,
+        "end": 109.86,
+        "text": "Faktal angkanya, Jupiter itu punya hari terpendek di Tata Suria.",
+        "words": [
+          {
+            "word": "Faktal",
+            "start": 106.06,
+            "end": 106.46,
+            "probability": 0.756
+          },
+          {
+            "word": "angkanya,",
+            "start": 106.46,
+            "end": 107.04,
+            "probability": 0.89
+          },
+          {
+            "word": "Jupiter",
+            "start": 107.36,
+            "end": 107.58,
+            "probability": 0.982
+          },
+          {
+            "word": "itu",
+            "start": 107.58,
+            "end": 108.02,
+            "probability": 0.995
+          },
+          {
+            "word": "punya",
+            "start": 108.02,
+            "end": 108.3,
+            "probability": 0.989
+          },
+          {
+            "word": "hari",
+            "start": 108.3,
+            "end": 108.54,
+            "probability": 0.954
+          },
+          {
+            "word": "terpendek",
+            "start": 108.54,
+            "end": 109.12,
+            "probability": 0.931
+          },
+          {
+            "word": "di",
+            "start": 109.12,
+            "end": 109.3,
+            "probability": 0.95
+          },
+          {
+            "word": "Tata",
+            "start": 109.3,
+            "end": 109.42,
+            "probability": 0.806
+          },
+          {
+            "word": "Suria.",
+            "start": 109.42,
+            "end": 109.86,
+            "probability": 0.825
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 110.3,
+        "end": 113.6,
+        "text": "Meski badannya raksasa, dia berputar super ngebut,",
+        "words": [
+          {
+            "word": "Meski",
+            "start": 110.3,
+            "end": 110.68,
+            "probability": 0.97
+          },
+          {
+            "word": "badannya",
+            "start": 110.68,
+            "end": 110.98,
+            "probability": 0.806
+          },
+          {
+            "word": "raksasa,",
+            "start": 110.98,
+            "end": 111.58,
+            "probability": 0.831
+          },
+          {
+            "word": "dia",
+            "start": 112.04,
+            "end": 112.24,
+            "probability": 0.975
+          },
+          {
+            "word": "berputar",
+            "start": 112.24,
+            "end": 112.76,
+            "probability": 0.987
+          },
+          {
+            "word": "super",
+            "start": 112.76,
+            "end": 113.18,
+            "probability": 0.9
+          },
+          {
+            "word": "ngebut,",
+            "start": 113.18,
+            "end": 113.6,
+            "probability": 0.729
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 113.88,
+        "end": 116.22,
+        "text": "cuma dalam 9 jam 55 menit.",
+        "words": [
+          {
+            "word": "cuma",
+            "start": 113.88,
+            "end": 114.18,
+            "probability": 0.917
+          },
+          {
+            "word": "dalam",
+            "start": 114.18,
+            "end": 114.5,
+            "probability": 0.998
+          },
+          {
+            "word": "9",
+            "start": 114.5,
+            "end": 114.74,
+            "probability": 0.554
+          },
+          {
+            "word": "jam",
+            "start": 114.74,
+            "end": 115.16,
+            "probability": 0.992
+          },
+          {
+            "word": "55",
+            "start": 115.16,
+            "end": 115.64,
+            "probability": 0.972
+          },
+          {
+            "word": "menit.",
+            "start": 115.64,
+            "end": 116.22,
+            "probability": 0.991
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 116.22,
+        "end": 120.62,
+        "text": "Dan petir raksasa Jupiter membakar gas metana jadi jelaga karbon,",
+        "words": [
+          {
+            "word": "Dan",
+            "start": 116.22,
+            "end": 117.02,
+            "probability": 0.827
+          },
+          {
+            "word": "petir",
+            "start": 117.02,
+            "end": 117.34,
+            "probability": 0.908
+          },
+          {
+            "word": "raksasa",
+            "start": 117.34,
+            "end": 117.6,
+            "probability": 0.685
+          },
+          {
+            "word": "Jupiter",
+            "start": 117.6,
+            "end": 118.1,
+            "probability": 0.621
+          },
+          {
+            "word": "membakar",
+            "start": 118.1,
+            "end": 118.92,
+            "probability": 0.822
+          },
+          {
+            "word": "gas",
+            "start": 118.92,
+            "end": 119.12,
+            "probability": 0.918
+          },
+          {
+            "word": "metana",
+            "start": 119.12,
+            "end": 119.56,
+            "probability": 0.775
+          },
+          {
+            "word": "jadi",
+            "start": 119.56,
+            "end": 119.82,
+            "probability": 0.953
+          },
+          {
+            "word": "jelaga",
+            "start": 119.82,
+            "end": 120.14,
+            "probability": 0.908
+          },
+          {
+            "word": "karbon,",
+            "start": 120.14,
+            "end": 120.62,
+            "probability": 0.89
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "start": 120.96,
+        "end": 124.3,
+        "text": "yang saat jatuh ke bawah berubah menjadi hujan merlian asli.",
+        "words": [
+          {
+            "word": "yang",
+            "start": 120.96,
+            "end": 121.14,
+            "probability": 0.978
+          },
+          {
+            "word": "saat",
+            "start": 121.14,
+            "end": 121.34,
+            "probability": 0.992
+          },
+          {
+            "word": "jatuh",
+            "start": 121.34,
+            "end": 121.72,
+            "probability": 0.938
+          },
+          {
+            "word": "ke",
+            "start": 121.72,
+            "end": 121.82,
+            "probability": 0.989
+          },
+          {
+            "word": "bawah",
+            "start": 121.82,
+            "end": 122.32,
+            "probability": 0.794
+          },
+          {
+            "word": "berubah",
+            "start": 122.32,
+            "end": 122.82,
+            "probability": 0.95
+          },
+          {
+            "word": "menjadi",
+            "start": 122.82,
+            "end": 123.12,
+            "probability": 0.998
+          },
+          {
+            "word": "hujan",
+            "start": 123.12,
+            "end": 123.54,
+            "probability": 0.966
+          },
+          {
+            "word": "merlian",
+            "start": 123.54,
+            "end": 123.86,
+            "probability": 0.799
+          },
+          {
+            "word": "asli.",
+            "start": 123.86,
+            "end": 124.3,
+            "probability": 0.996
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "start": 124.98,
+        "end": 127.42,
+        "text": "Bicara soal fashion, satu urnus juaranya.",
+        "words": [
+          {
+            "word": "Bicara",
+            "start": 124.98,
+            "end": 125.32,
+            "probability": 0.975
+          },
+          {
+            "word": "soal",
+            "start": 125.32,
+            "end": 125.58,
+            "probability": 0.914
+          },
+          {
+            "word": "fashion,",
+            "start": 125.58,
+            "end": 126.04,
+            "probability": 0.945
+          },
+          {
+            "word": "satu",
+            "start": 126.36,
+            "end": 126.6,
+            "probability": 0.427
+          },
+          {
+            "word": "urnus",
+            "start": 126.6,
+            "end": 126.96,
+            "probability": 0.822
+          },
+          {
+            "word": "juaranya.",
+            "start": 126.96,
+            "end": 127.42,
+            "probability": 0.795
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "start": 127.94,
+        "end": 130.56,
+        "text": "Tapi, cincin cantiknya itu tidak padat loh.",
+        "words": [
+          {
+            "word": "Tapi,",
+            "start": 127.94,
+            "end": 128.5,
+            "probability": 0.993
+          },
+          {
+            "word": "cincin",
+            "start": 128.78,
+            "end": 129.02,
+            "probability": 0.849
+          },
+          {
+            "word": "cantiknya",
+            "start": 129.02,
+            "end": 129.44,
+            "probability": 0.945
+          },
+          {
+            "word": "itu",
+            "start": 129.44,
+            "end": 129.78,
+            "probability": 0.981
+          },
+          {
+            "word": "tidak",
+            "start": 129.78,
+            "end": 129.98,
+            "probability": 0.984
+          },
+          {
+            "word": "padat",
+            "start": 129.98,
+            "end": 130.38,
+            "probability": 0.974
+          },
+          {
+            "word": "loh.",
+            "start": 130.38,
+            "end": 130.56,
+            "probability": 0.716
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "start": 131.08,
+        "end": 135.1,
+        "text": "Yang bikin melongok, walaupun lebar cincinnya 282.000 km,",
+        "words": [
+          {
+            "word": "Yang",
+            "start": 131.08,
+            "end": 131.2,
+            "probability": 0.972
+          },
+          {
+            "word": "bikin",
+            "start": 131.2,
+            "end": 131.46,
+            "probability": 0.989
+          },
+          {
+            "word": "melongok,",
+            "start": 131.46,
+            "end": 131.96,
+            "probability": 0.818
+          },
+          {
+            "word": "walaupun",
+            "start": 132.22,
+            "end": 132.58,
+            "probability": 0.986
+          },
+          {
+            "word": "lebar",
+            "start": 132.58,
+            "end": 132.84,
+            "probability": 0.942
+          },
+          {
+            "word": "cincinnya",
+            "start": 132.84,
+            "end": 133.32,
+            "probability": 0.981
+          },
+          {
+            "word": "282",
+            "start": 133.32,
+            "end": 134.4,
+            "probability": 0.948
+          },
+          {
+            "word": ".000",
+            "start": 134.4,
+            "end": 134.72,
+            "probability": 0.801
+          },
+          {
+            "word": "km,",
+            "start": 134.72,
+            "end": 135.1,
+            "probability": 0.667
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "start": 135.74,
+        "end": 137.76,
+        "text": "tebal rata-ratanya cuma 10 meter.",
+        "words": [
+          {
+            "word": "tebal",
+            "start": 135.74,
+            "end": 135.96,
+            "probability": 0.844
+          },
+          {
+            "word": "rata",
+            "start": 135.96,
+            "end": 136.18,
+            "probability": 0.898
+          },
+          {
+            "word": "-ratanya",
+            "start": 136.18,
+            "end": 136.68,
+            "probability": 0.884
+          },
+          {
+            "word": "cuma",
+            "start": 136.68,
+            "end": 137.04,
+            "probability": 0.76
+          },
+          {
+            "word": "10",
+            "start": 137.04,
+            "end": 137.36,
+            "probability": 0.973
+          },
+          {
+            "word": "meter.",
+            "start": 137.36,
+            "end": 137.76,
+            "probability": 0.79
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "start": 138.38,
+        "end": 141.44,
+        "text": "Kalau diperkecil seukuran kertas hafe S,",
+        "words": [
+          {
+            "word": "Kalau",
+            "start": 138.38,
+            "end": 138.74,
+            "probability": 0.9
+          },
+          {
+            "word": "diperkecil",
+            "start": 138.74,
+            "end": 139.52,
+            "probability": 0.91
+          },
+          {
+            "word": "seukuran",
+            "start": 139.52,
+            "end": 140.1,
+            "probability": 0.971
+          },
+          {
+            "word": "kertas",
+            "start": 140.1,
+            "end": 140.52,
+            "probability": 0.906
+          },
+          {
+            "word": "hafe",
+            "start": 140.52,
+            "end": 140.92,
+            "probability": 0.609
+          },
+          {
+            "word": "S,",
+            "start": 140.92,
+            "end": 141.44,
+            "probability": 0.793
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "start": 141.94,
+        "end": 145.56,
+        "text": "cincin ini 10 ribu kali lebih tipis dari kertas.",
+        "words": [
+          {
+            "word": "cincin",
+            "start": 141.94,
+            "end": 142.32,
+            "probability": 0.986
+          },
+          {
+            "word": "ini",
+            "start": 142.32,
+            "end": 142.7,
+            "probability": 0.996
+          },
+          {
+            "word": "10",
+            "start": 142.7,
+            "end": 143.24,
+            "probability": 0.81
+          },
+          {
+            "word": "ribu",
+            "start": 143.24,
+            "end": 143.7,
+            "probability": 0.666
+          },
+          {
+            "word": "kali",
+            "start": 143.7,
+            "end": 144.1,
+            "probability": 0.904
+          },
+          {
+            "word": "lebih",
+            "start": 144.1,
+            "end": 144.38,
+            "probability": 0.997
+          },
+          {
+            "word": "tipis",
+            "start": 144.38,
+            "end": 144.84,
+            "probability": 0.991
+          },
+          {
+            "word": "dari",
+            "start": 144.84,
+            "end": 145.02,
+            "probability": 0.998
+          },
+          {
+            "word": "kertas.",
+            "start": 145.02,
+            "end": 145.56,
+            "probability": 0.985
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "start": 146.36,
+        "end": 149.7,
+        "text": "Dan kalau kamu intip kutup utaranya dari atas,",
+        "words": [
+          {
+            "word": "Dan",
+            "start": 146.36,
+            "end": 146.82,
+            "probability": 0.272
+          },
+          {
+            "word": "kalau",
+            "start": 146.82,
+            "end": 147.14,
+            "probability": 0.789
+          },
+          {
+            "word": "kamu",
+            "start": 147.14,
+            "end": 147.44,
+            "probability": 0.987
+          },
+          {
+            "word": "intip",
+            "start": 147.44,
+            "end": 147.84,
+            "probability": 0.909
+          },
+          {
+            "word": "kutup",
+            "start": 147.84,
+            "end": 148.2,
+            "probability": 0.832
+          },
+          {
+            "word": "utaranya",
+            "start": 148.2,
+            "end": 148.64,
+            "probability": 0.872
+          },
+          {
+            "word": "dari",
+            "start": 148.64,
+            "end": 148.92,
+            "probability": 0.994
+          },
+          {
+            "word": "atas,",
+            "start": 148.92,
+            "end": 149.7,
+            "probability": 0.994
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "start": 150.0,
+        "end": 153.36,
+        "text": "ada badai jet stream berbentuk segi 6 sempurna,",
+        "words": [
+          {
+            "word": "ada",
+            "start": 150.0,
+            "end": 150.34,
+            "probability": 0.822
+          },
+          {
+            "word": "badai",
+            "start": 150.34,
+            "end": 150.72,
+            "probability": 0.913
+          },
+          {
+            "word": "jet",
+            "start": 150.72,
+            "end": 151.0,
+            "probability": 0.494
+          },
+          {
+            "word": "stream",
+            "start": 151.0,
+            "end": 151.4,
+            "probability": 0.762
+          },
+          {
+            "word": "berbentuk",
+            "start": 151.4,
+            "end": 151.94,
+            "probability": 0.906
+          },
+          {
+            "word": "segi",
+            "start": 151.94,
+            "end": 152.24,
+            "probability": 0.746
+          },
+          {
+            "word": "6",
+            "start": 152.24,
+            "end": 152.56,
+            "probability": 0.726
+          },
+          {
+            "word": "sempurna,",
+            "start": 152.56,
+            "end": 153.36,
+            "probability": 0.98
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "start": 153.82,
+        "end": 156.2,
+        "text": "yang lebarnya sangkup menelan 2 bumi.",
+        "words": [
+          {
+            "word": "yang",
+            "start": 153.82,
+            "end": 154.08,
+            "probability": 0.982
+          },
+          {
+            "word": "lebarnya",
+            "start": 154.08,
+            "end": 154.64,
+            "probability": 0.942
+          },
+          {
+            "word": "sangkup",
+            "start": 154.64,
+            "end": 154.96,
+            "probability": 0.685
+          },
+          {
+            "word": "menelan",
+            "start": 154.96,
+            "end": 155.44,
+            "probability": 0.841
+          },
+          {
+            "word": "2",
+            "start": 155.44,
+            "end": 155.76,
+            "probability": 0.763
+          },
+          {
+            "word": "bumi.",
+            "start": 155.76,
+            "end": 156.2,
+            "probability": 0.864
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "start": 157.14,
+        "end": 159.58,
+        "text": "Uranus adalah planet paling ngeleneh,",
+        "words": [
+          {
+            "word": "Uranus",
+            "start": 157.14,
+            "end": 157.92,
+            "probability": 0.951
+          },
+          {
+            "word": "adalah",
+            "start": 157.92,
+            "end": 158.22,
+            "probability": 0.995
+          },
+          {
+            "word": "planet",
+            "start": 158.22,
+            "end": 158.66,
+            "probability": 0.902
+          },
+          {
+            "word": "paling",
+            "start": 158.66,
+            "end": 158.92,
+            "probability": 0.995
+          },
+          {
+            "word": "ngeleneh,",
+            "start": 158.92,
+            "end": 159.58,
+            "probability": 0.565
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "start": 159.86,
+        "end": 163.04,
+        "text": "karena dia berputar secara miring, alias tiduran.",
+        "words": [
+          {
+            "word": "karena",
+            "start": 159.86,
+            "end": 160.14,
+            "probability": 0.992
+          },
+          {
+            "word": "dia",
+            "start": 160.14,
+            "end": 160.38,
+            "probability": 0.943
+          },
+          {
+            "word": "berputar",
+            "start": 160.38,
+            "end": 160.9,
+            "probability": 0.981
+          },
+          {
+            "word": "secara",
+            "start": 160.9,
+            "end": 161.26,
+            "probability": 0.999
+          },
+          {
+            "word": "miring,",
+            "start": 161.26,
+            "end": 161.8,
+            "probability": 0.989
+          },
+          {
+            "word": "alias",
+            "start": 162.12,
+            "end": 162.52,
+            "probability": 0.975
+          },
+          {
+            "word": "tiduran.",
+            "start": 162.52,
+            "end": 163.04,
+            "probability": 0.971
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "start": 163.8,
+        "end": 170.0,
+        "text": "Saking jauhnya, 1 tahun di neptunus setara 165 tahun bumi.",
+        "words": [
+          {
+            "word": "Saking",
+            "start": 163.8,
+            "end": 164.24,
+            "probability": 0.84
+          },
+          {
+            "word": "jauhnya,",
+            "start": 164.24,
+            "end": 165.02,
+            "probability": 0.993
+          },
+          {
+            "word": "1",
+            "start": 165.5,
+            "end": 165.78,
+            "probability": 0.555
+          },
+          {
+            "word": "tahun",
+            "start": 165.78,
+            "end": 166.12,
+            "probability": 0.997
+          },
+          {
+            "word": "di",
+            "start": 166.12,
+            "end": 166.32,
+            "probability": 0.897
+          },
+          {
+            "word": "neptunus",
+            "start": 166.32,
+            "end": 167.12,
+            "probability": 0.827
+          },
+          {
+            "word": "setara",
+            "start": 167.12,
+            "end": 167.68,
+            "probability": 0.978
+          },
+          {
+            "word": "165",
+            "start": 167.68,
+            "end": 169.24,
+            "probability": 0.976
+          },
+          {
+            "word": "tahun",
+            "start": 169.24,
+            "end": 169.52,
+            "probability": 0.994
+          },
+          {
+            "word": "bumi.",
+            "start": 169.52,
+            "end": 170.0,
+            "probability": 0.995
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "start": 170.58,
+        "end": 173.4,
+        "text": "Sejak ditemukan tahun 1846,",
+        "words": [
+          {
+            "word": "Sejak",
+            "start": 170.58,
+            "end": 170.98,
+            "probability": 0.979
+          },
+          {
+            "word": "ditemukan",
+            "start": 170.98,
+            "end": 171.44,
+            "probability": 0.973
+          },
+          {
+            "word": "tahun",
+            "start": 171.44,
+            "end": 171.8,
+            "probability": 0.974
+          },
+          {
+            "word": "1846,",
+            "start": 171.8,
+            "end": 173.4,
+            "probability": 0.989
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "start": 173.4,
+        "end": 178.88,
+        "text": "neptunus baru menyelesaikan 1 putaran penuh pertamanya pada tahun 2011.",
+        "words": [
+          {
+            "word": "neptunus",
+            "start": 173.4,
+            "end": 174.98,
+            "probability": 0.647
+          },
+          {
+            "word": "baru",
+            "start": 174.98,
+            "end": 175.2,
+            "probability": 0.989
+          },
+          {
+            "word": "menyelesaikan",
+            "start": 175.2,
+            "end": 175.9,
+            "probability": 0.968
+          },
+          {
+            "word": "1",
+            "start": 175.9,
+            "end": 176.38,
+            "probability": 0.088
+          },
+          {
+            "word": "putaran",
+            "start": 176.38,
+            "end": 176.84,
+            "probability": 0.971
+          },
+          {
+            "word": "penuh",
+            "start": 176.84,
+            "end": 177.14,
+            "probability": 0.701
+          },
+          {
+            "word": "pertamanya",
+            "start": 177.14,
+            "end": 177.72,
+            "probability": 0.91
+          },
+          {
+            "word": "pada",
+            "start": 177.72,
+            "end": 177.98,
+            "probability": 0.995
+          },
+          {
+            "word": "tahun",
+            "start": 177.98,
+            "end": 178.28,
+            "probability": 0.96
+          },
+          {
+            "word": "2011.",
+            "start": 178.28,
+            "end": 178.88,
+            "probability": 0.945
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "start": 179.66,
+        "end": 182.0,
+        "text": "Itu dia turkila Tata Suryakita.",
+        "words": [
+          {
+            "word": "Itu",
+            "start": 179.66,
+            "end": 180.0,
+            "probability": 0.948
+          },
+          {
+            "word": "dia",
+            "start": 180.0,
+            "end": 180.32,
+            "probability": 0.991
+          },
+          {
+            "word": "turkila",
+            "start": 180.32,
+            "end": 180.96,
+            "probability": 0.639
+          },
+          {
+            "word": "Tata",
+            "start": 180.96,
+            "end": 181.4,
+            "probability": 0.685
+          },
+          {
+            "word": "Suryakita.",
+            "start": 181.4,
+            "end": 182.0,
+            "probability": 0.639
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "start": 182.52,
+        "end": 184.72,
+        "text": "Dari foton berumur 100 ribu tahun,",
+        "words": [
+          {
+            "word": "Dari",
+            "start": 182.52,
+            "end": 182.84,
+            "probability": 0.992
+          },
+          {
+            "word": "foton",
+            "start": 182.84,
+            "end": 183.24,
+            "probability": 0.687
+          },
+          {
+            "word": "berumur",
+            "start": 183.24,
+            "end": 183.68,
+            "probability": 0.995
+          },
+          {
+            "word": "100",
+            "start": 183.68,
+            "end": 183.88,
+            "probability": 0.953
+          },
+          {
+            "word": "ribu",
+            "start": 183.88,
+            "end": 184.4,
+            "probability": 0.793
+          },
+          {
+            "word": "tahun,",
+            "start": 184.4,
+            "end": 184.72,
+            "probability": 0.997
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "start": 185.2,
+        "end": 188.44,
+        "text": "sunset biru di Mars sampai hujan berlian di Jupiter.",
+        "words": [
+          {
+            "word": "sunset",
+            "start": 185.2,
+            "end": 185.52,
+            "probability": 0.44
+          },
+          {
+            "word": "biru",
+            "start": 185.52,
+            "end": 185.96,
+            "probability": 0.912
+          },
+          {
+            "word": "di",
+            "start": 185.96,
+            "end": 186.08,
+            "probability": 0.416
+          },
+          {
+            "word": "Mars",
+            "start": 186.08,
+            "end": 186.46,
+            "probability": 0.831
+          },
+          {
+            "word": "sampai",
+            "start": 186.46,
+            "end": 187.12,
+            "probability": 0.641
+          },
+          {
+            "word": "hujan",
+            "start": 187.12,
+            "end": 187.52,
+            "probability": 0.99
+          },
+          {
+            "word": "berlian",
+            "start": 187.52,
+            "end": 188.02,
+            "probability": 0.929
+          },
+          {
+            "word": "di",
+            "start": 188.02,
+            "end": 188.24,
+            "probability": 0.998
+          },
+          {
+            "word": "Jupiter.",
+            "start": 188.24,
+            "end": 188.44,
+            "probability": 0.716
+          }
+        ]
+      }
+    ]
+  }
+}

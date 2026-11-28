@@ -1,0 +1,93 @@
+[
+  {
+    "name": "sun",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 272.1826171875
+  },
+  {
+    "name": "mercury",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 150.7490234375
+  },
+  {
+    "name": "venus",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 185.0537109375
+  },
+  {
+    "name": "earth",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 299.6337890625
+  },
+  {
+    "name": "mars",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 169.138671875
+  },
+  {
+    "name": "jupiter",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 281.908203125
+  },
+  {
+    "name": "saturn",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 222.021484375
+  },
+  {
+    "name": "uranus",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 168.6123046875
+  },
+  {
+    "name": "neptune",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 174.1142578125
+  },
+  {
+    "name": "rocket",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 113.861328125
+  },
+  {
+    "name": "space_bg",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 552.16015625
+  },
+  {
+    "name": "solar_system",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 190.4658203125
+  },
+  {
+    "name": "milky_way",
+    "status": "OK",
+    "blend": true,
+    "preview": true,
+    "size_kb": 167.865234375
+  }
+]
