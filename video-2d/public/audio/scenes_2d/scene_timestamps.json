@@ -1,0 +1,50 @@
+[
+  {
+    "scene": 1,
+    "title": "Pusat Kota Penuh Polusi",
+    "file": "scene_01_kota_polusi.mp3",
+    "start_sec": 0.0,
+    "end_sec": 22.34,
+    "duration_sec": 22.34
+  },
+  {
+    "scene": 2,
+    "title": "Membuka Browser & Pencarian Planet",
+    "file": "scene_02_browser_search.mp3",
+    "start_sec": 22.34,
+    "end_sec": 34.903,
+    "duration_sec": 12.563
+  },
+  {
+    "scene": 3,
+    "title": "Tab 1 - Venus",
+    "file": "scene_03_venus.mp3",
+    "start_sec": 34.903,
+    "end_sec": 58.599,
+    "duration_sec": 23.696
+  },
+  {
+    "scene": 4,
+    "title": "Tab 2 - Mars",
+    "file": "scene_04_mars.mp3",
+    "start_sec": 58.599,
+    "end_sec": 82.77,
+    "duration_sec": 24.171
+  },
+  {
+    "scene": 5,
+    "title": "Tab 3 - Saturnus",
+    "file": "scene_05_saturnus.mp3",
+    "start_sec": 82.77,
+    "end_sec": 103.782,
+    "duration_sec": 21.012
+  },
+  {
+    "scene": 6,
+    "title": "Tutup Browser & Pesan Penutup",
+    "file": "scene_06_penutup_bumi.mp3",
+    "start_sec": 103.782,
+    "end_sec": 124.604,
+    "duration_sec": 20.822
+  }
+]
