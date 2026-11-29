@@ -257,7 +257,7 @@ export const Scene6GreenEnding: React.FC = () => {
             opacity: closingOpacity,
             scale: `${closingScale.toFixed(3)}`,
             pointerEvents: "none",
-            zIndex: 35,
+            zIndex: 12,
           }}
         />
       )}

@@ -56,8 +56,8 @@ export const PuppetCharacter: React.FC<Props> = ({
         ? staticFile(head.mouthless_file)
         : staticFile(head.file);
 
-    const mouthW = face.mouth_head_local.width + 6;
-    const mouthH = face.mouth_head_local.height + 6;
+    const mouthW = Math.max(46, face.mouth_head_local.width + 6);
+    const mouthH = Math.max(30, face.mouth_head_local.height + 6);
     const headAngle = motion.headTiltDeg * meta.head_tilt_scale;
 
     const sweatBaseX = face.viewer_right_eye_head_local.cx + 30;

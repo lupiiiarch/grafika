@@ -52,10 +52,10 @@
           "ry": 16
         },
         "mouth_head_local": {
-          "cx": 103,
-          "cy": 167,
-          "width": 40,
-          "height": 22
+          "cx": 102,
+          "cy": 168,
+          "width": 64,
+          "height": 31
         },
         "skin_color_hex": "#E09462"
       }
@@ -104,10 +104,10 @@
           "ry": 13
         },
         "mouth_head_local": {
-          "cx": 195,
-          "cy": 171,
-          "width": 40,
-          "height": 22
+          "cx": 192,
+          "cy": 175,
+          "width": 58,
+          "height": 25
         },
         "skin_color_hex": "#DD9566"
       }
@@ -156,10 +156,10 @@
           "ry": 16
         },
         "mouth_head_local": {
-          "cx": 101,
+          "cx": 104,
           "cy": 163,
-          "width": 40,
-          "height": 22
+          "width": 63,
+          "height": 29
         },
         "skin_color_hex": "#DF9666"
       }
@@ -209,9 +209,9 @@
         },
         "mouth_head_local": {
           "cx": 98,
-          "cy": 160,
-          "width": 50,
-          "height": 26
+          "cy": 164,
+          "width": 54,
+          "height": 35
         },
         "skin_color_hex": "#DD9260"
       }

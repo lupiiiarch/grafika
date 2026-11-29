@@ -1,0 +1,220 @@
+{
+  "character": "leo",
+  "facing": "right",
+  "canvas": {
+    "width": 680,
+    "height": 1000,
+    "anchor_cx": 340,
+    "ground_y": 976
+  },
+  "poses": {
+    "idle_talk": {
+      "pose": "idle_talk",
+      "facing": "right",
+      "hand_touches_head": false,
+      "head_tilt_scale": 1.0,
+      "has_teeth_cleaned": false,
+      "full": "assets_2d/rig_v3/leo/idle_talk/full.png",
+      "body": {
+        "file": "assets_2d/rig_v3/leo/idle_talk/body.png",
+        "x": 178,
+        "y": 202,
+        "width": 434,
+        "height": 772
+      },
+      "head": {
+        "file": "assets_2d/rig_v3/leo/idle_talk/head.png",
+        "x": 275,
+        "y": 26,
+        "width": 175,
+        "height": 189,
+        "mouthless_file": "assets_2d/rig_v3/leo/idle_talk/head_mouthless.png",
+        "pivot_global": {
+          "x": 360,
+          "y": 210
+        },
+        "pivot_local": {
+          "x": 85,
+          "y": 184
+        }
+      },
+      "face": {
+        "viewer_left_eye_head_local": {
+          "cx": 73,
+          "cy": 116,
+          "rx": 22,
+          "ry": 17
+        },
+        "viewer_right_eye_head_local": {
+          "cx": 127,
+          "cy": 116,
+          "rx": 21,
+          "ry": 16
+        },
+        "mouth_head_local": {
+          "cx": 102,
+          "cy": 168,
+          "width": 64,
+          "height": 31
+        },
+        "skin_color_hex": "#E09462"
+      }
+    },
+    "hot_tired": {
+      "pose": "hot_tired",
+      "facing": "right",
+      "hand_touches_head": true,
+      "head_tilt_scale": 0.25,
+      "has_teeth_cleaned": false,
+      "full": "assets_2d/rig_v3/leo/hot_tired/full.png",
+      "body": {
+        "file": "assets_2d/rig_v3/leo/hot_tired/body.png",
+        "x": 85,
+        "y": 221,
+        "width": 409,
+        "height": 755
+      },
+      "head": {
+        "file": "assets_2d/rig_v3/leo/hot_tired/head.png",
+        "x": 99,
+        "y": 28,
+        "width": 299,
+        "height": 208,
+        "mouthless_file": "assets_2d/rig_v3/leo/hot_tired/head_mouthless.png",
+        "pivot_global": {
+          "x": 308,
+          "y": 231
+        },
+        "pivot_local": {
+          "x": 209,
+          "y": 203
+        }
+      },
+      "face": {
+        "viewer_left_eye_head_local": {
+          "cx": 169,
+          "cy": 128,
+          "rx": 13,
+          "ry": 13
+        },
+        "viewer_right_eye_head_local": {
+          "cx": 215,
+          "cy": 128,
+          "rx": 22,
+          "ry": 13
+        },
+        "mouth_head_local": {
+          "cx": 192,
+          "cy": 175,
+          "width": 58,
+          "height": 25
+        },
+        "skin_color_hex": "#DD9566"
+      }
+    },
+    "think": {
+      "pose": "think",
+      "facing": "right",
+      "hand_touches_head": true,
+      "head_tilt_scale": 0.25,
+      "has_teeth_cleaned": false,
+      "full": "assets_2d/rig_v3/leo/think/full.png",
+      "body": {
+        "file": "assets_2d/rig_v3/leo/think/body.png",
+        "x": 178,
+        "y": 191,
+        "width": 288,
+        "height": 783
+      },
+      "head": {
+        "file": "assets_2d/rig_v3/leo/think/head.png",
+        "x": 235,
+        "y": 26,
+        "width": 173,
+        "height": 180,
+        "mouthless_file": "assets_2d/rig_v3/leo/think/head_mouthless.png",
+        "pivot_global": {
+          "x": 322,
+          "y": 201
+        },
+        "pivot_local": {
+          "x": 87,
+          "y": 175
+        }
+      },
+      "face": {
+        "viewer_left_eye_head_local": {
+          "cx": 70,
+          "cy": 113,
+          "rx": 22,
+          "ry": 17
+        },
+        "viewer_right_eye_head_local": {
+          "cx": 125,
+          "cy": 113,
+          "rx": 21,
+          "ry": 16
+        },
+        "mouth_head_local": {
+          "cx": 104,
+          "cy": 163,
+          "width": 63,
+          "height": 29
+        },
+        "skin_color_hex": "#DF9666"
+      }
+    },
+    "shocked": {
+      "pose": "shocked",
+      "facing": "right",
+      "hand_touches_head": false,
+      "head_tilt_scale": 1.0,
+      "has_teeth_cleaned": true,
+      "full": "assets_2d/rig_v3/leo/shocked/full.png",
+      "body": {
+        "file": "assets_2d/rig_v3/leo/shocked/body.png",
+        "x": 126,
+        "y": 198,
+        "width": 359,
+        "height": 776
+      },
+      "head": {
+        "file": "assets_2d/rig_v3/leo/shocked/head.png",
+        "x": 214,
+        "y": 26,
+        "width": 173,
+        "height": 185,
+        "mouthless_file": "assets_2d/rig_v3/leo/shocked/head_mouthless.png",
+        "pivot_global": {
+          "x": 302,
+          "y": 206
+        },
+        "pivot_local": {
+          "x": 88,
+          "y": 180
+        }
+      },
+      "face": {
+        "viewer_left_eye_head_local": {
+          "cx": 75,
+          "cy": 112,
+          "rx": 13,
+          "ry": 13
+        },
+        "viewer_right_eye_head_local": {
+          "cx": 127,
+          "cy": 112,
+          "rx": 20,
+          "ry": 13
+        },
+        "mouth_head_local": {
+          "cx": 98,
+          "cy": 164,
+          "width": 54,
+          "height": 35
+        },
+        "skin_color_hex": "#DD9260"
+      }
+    }
+  }
+}

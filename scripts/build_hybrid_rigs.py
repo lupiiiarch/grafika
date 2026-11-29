@@ -144,36 +144,94 @@ def row_runs(row_bool: np.ndarray, min_len: int = 6) -> list[tuple[int, int]]:
     return runs
 
 
-def inpaint_mouth(head_arr: np.ndarray, mouth_cx: int, mouth_cy: int, mw: int, mh: int) -> np.ndarray:
+def inpaint_mouth(
+    head_arr: np.ndarray,
+    mouth_cx: int,
+    mouth_cy: int,
+    avg_eye_y_local: int,
+    skin_rgb: np.ndarray,
+) -> tuple[np.ndarray, int, int, int, int]:
+    """Detect all mouth stroke/teeth/corner pixels below nose and replace with pure horizontal skin interpolation."""
     out = head_arr.copy().astype(np.float32)
     h, w, _ = out.shape
-    x0 = max(2, mouth_cx - mw // 2 - 4)
-    x1 = min(w - 2, mouth_cx + mw // 2 + 4)
-    y0 = max(2, mouth_cy - mh // 2)
-    y1 = min(h - 2, mouth_cy + mh // 2 + 1)
+    rgb = out[:, :, :3]
+    alpha = out[:, :, 3]
 
-    top_row = np.median(out[max(0, y0 - 4):y0, x0:x1, :3], axis=0)
-    bot_row = np.median(out[y1:min(h, y1 + 4), x0:x1, :3], axis=0)
-    left_col = np.median(out[y0:y1, max(0, x0 - 4):x0, :3], axis=1)
-    right_col = np.median(out[y0:y1, x1:min(w, x1 + 4), :3], axis=1)
+    # Protect outer jawline/face silhouette (>= 5px inside opaque foreground) and nose above mouth
+    fg_eroded = ndimage.binary_erosion(alpha > 200, iterations=5)
+    nose_limit_y = max(avg_eye_y_local + 38, mouth_cy - 11)
 
-    patch_h = y1 - y0
-    patch_w = x1 - x0
-    vy = np.linspace(0.0, 1.0, patch_h)[:, None, None]
-    vx = np.linspace(0.0, 1.0, patch_w)[None, :, None]
+    x0 = max(0, mouth_cx - 34)
+    x1 = min(w, mouth_cx + 35)
+    y0 = max(nose_limit_y, mouth_cy - 14)
+    y1 = min(h, mouth_cy + 19)
 
-    vert_interp = (1.0 - vy) * top_row[None, :, :] + vy * bot_row[None, :, :]
-    horiz_interp = (1.0 - vx) * left_col[:, None, :] + vx * right_col[:, None, :]
-    blended = 0.65 * vert_interp + 0.35 * horiz_interp
+    skin_f = skin_rgb.astype(np.float32)[None, None, :]
+    skin_dist = np.linalg.norm(rgb - skin_f, axis=2)
 
-    yy, xx = np.mgrid[0:patch_h, 0:patch_w]
-    ny = (yy - patch_h / 2.0) / max(1.0, patch_h / 2.0)
-    nx = (xx - patch_w / 2.0) / max(1.0, patch_w / 2.0)
-    ell = np.clip(1.0 - np.sqrt(nx**2 + ny**2), 0.0, 1.0)
-    mask = np.clip(ell * 2.4, 0.0, 1.0)[:, :, None]
+    roi_mask = np.zeros((h, w), dtype=bool)
+    roi_mask[y0:y1, x0:x1] = True
+    non_skin = roi_mask & fg_eroded & (skin_dist > 17.5)
 
-    out[y0:y1, x0:x1, :3] = out[y0:y1, x0:x1, :3] * (1.0 - mask) + blended * mask
-    return np.clip(out, 0, 255).astype(np.uint8)
+    # Keep connected components belonging to the mouth (exclude chin/thumb outlines separated by skin)
+    labeled, n_comp = ndimage.label(non_skin)
+    mouth_px = np.zeros((h, w), dtype=bool)
+    for lbl in range(1, n_comp + 1):
+        cy_pts, cx_pts = np.where(labeled == lbl)
+        c_y = float(np.mean(cy_pts))
+        c_x = float(np.mean(cx_pts))
+        if abs(c_y - mouth_cy) <= 13.0 and abs(c_x - mouth_cx) <= 30.0:
+            mouth_px |= (labeled == lbl)
+
+    if mouth_px.any():
+        mys, mxs = np.where(mouth_px)
+        det_cx = int(round(0.5 * (mxs.min() + mxs.max())))
+        det_cy = int(round(0.5 * (mys.min() + mys.max())))
+        new_cx = int(np.clip(det_cx, mouth_cx - 12, mouth_cx + 12))
+        new_cy = int(np.clip(det_cy, mouth_cy - 10, mouth_cy + 10))
+        span_w = int(mxs.max() - mxs.min() + 1)
+        span_h = int(mys.max() - mys.min() + 1)
+    else:
+        new_cx, new_cy = mouth_cx, mouth_cy
+        span_w, span_h = 34, 14
+
+    # Tight core ellipse + 3px dilation around detected mouth pixels, strictly below nose & inside face
+    yy, xx = np.mgrid[0:h, 0:w]
+    rx = max(18.0, span_w * 0.5 + 4.0)
+    ry = max(8.0, span_h * 0.5 + 3.0)
+    core_ell = (((xx - new_cx) / rx) ** 2 + ((yy - new_cy) / ry) ** 2) <= 1.0
+    inpaint_mask = ndimage.binary_dilation(mouth_px, iterations=3) | core_ell
+    inpaint_mask &= fg_eroded & (yy >= nose_limit_y) & (yy < min(h, new_cy + 20))
+
+    # Pure horizontal skin interpolation per row using clean skin samples outside inpaint_mask
+    clean_skin = fg_eroded & (~inpaint_mask) & (skin_dist <= 22.0)
+    interp_rgb = rgb.copy()
+
+    rows_active = np.where(inpaint_mask.any(axis=1))[0]
+    for y in rows_active:
+        for rx0, rx1 in row_runs(inpaint_mask[y], min_len=1):
+            l_cand = [rgb[y, x] for x in range(max(0, rx0 - 6), rx0) if clean_skin[y, x]]
+            r_cand = [rgb[y, x] for x in range(rx1 + 1, min(w, rx1 + 7)) if clean_skin[y, x]]
+            if l_cand and r_cand:
+                l_col = np.median(l_cand, axis=0)
+                r_col = np.median(r_cand, axis=0)
+            elif l_cand:
+                l_col = r_col = np.median(l_cand, axis=0)
+            elif r_cand:
+                l_col = r_col = np.median(r_cand, axis=0)
+            else:
+                l_col = r_col = skin_rgb.astype(np.float32)
+
+            run_w = max(1, rx1 - rx0)
+            for x in range(rx0, rx1 + 1):
+                u = (x - rx0) / run_w
+                interp_rgb[y, x] = (1.0 - u) * l_col + u * r_col
+
+    # Soft 1.5px boundary feather; interior of mouth (> 1.5px inside mask) gets 100% replaced
+    dist_in = ndimage.distance_transform_edt(inpaint_mask)
+    blend = np.clip(dist_in / 1.8, 0.0, 1.0)[:, :, None]
+    out[:, :, :3] = rgb * (1.0 - blend) + interp_rgb * blend
+    return np.clip(out, 0, 255).astype(np.uint8), new_cx, new_cy, max(36, span_w + 8), max(22, span_h + 6)
 
 
 def find_face_landmarks(arr: np.ndarray, top_y: int, char_h: int, neck_cx: int, neck_y: int, facing: str) -> dict:
@@ -328,6 +386,7 @@ def find_face_landmarks(arr: np.ndarray, top_y: int, char_h: int, neck_cx: int, 
         "viewer_left_eye": eye_v_left,
         "viewer_right_eye": eye_v_right,
         "mouth": {"cx": mouth_cx, "cy": mouth_cy, "width": mouth_w, "height": mouth_h},
+        "skin_rgb": skin_rgb.tolist(),
         "skin_color_hex": skin_hex,
         "has_teeth": has_teeth,
     }
@@ -433,12 +492,15 @@ def build_pose_part(char_name: str, pose_id: str, canvas: Image.Image, facing: s
     head_im = Image.open(os.path.join(out_dir, "head.png")).convert("RGBA")
     m_local_cx = face["mouth"]["cx"] - hx0
     m_local_cy = face["mouth"]["cy"] - hy0
-    mouthless_arr = inpaint_mouth(
+    eye_local_y = face["viewer_left_eye"]["cy"] - hy0
+    skin_rgb_arr = np.array(face["skin_rgb"], dtype=np.float32)
+
+    mouthless_arr, m_local_cx, m_local_cy, det_mw, det_mh = inpaint_mouth(
         np.array(head_im),
         m_local_cx,
         m_local_cy,
-        face["mouth"]["width"],
-        face["mouth"]["height"],
+        eye_local_y,
+        skin_rgb_arr,
     )
     Image.fromarray(mouthless_arr, "RGBA").save(os.path.join(out_dir, "head_mouthless.png"), "PNG")
 
@@ -479,8 +541,8 @@ def build_pose_part(char_name: str, pose_id: str, canvas: Image.Image, facing: s
             "mouth_head_local": {
                 "cx": m_local_cx,
                 "cy": m_local_cy,
-                "width": face["mouth"]["width"],
-                "height": face["mouth"]["height"],
+                "width": max(face["mouth"]["width"], det_mw),
+                "height": max(face["mouth"]["height"], det_mh),
             },
             "skin_color_hex": face["skin_color_hex"],
         },

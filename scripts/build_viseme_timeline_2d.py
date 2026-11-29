@@ -3,16 +3,17 @@
 import json
 import os
 import subprocess
+from collections import Counter
 import numpy as np
 
 ROOT = r"d:\praktik Grafika Komputer\grafika"
 FPS = 60
 TOTAL_FRAMES = 7476
 SR = 16000
-WIN_LEN = 512  # 32ms @ 16kHz
-LEAD_SEC = 0.020  # 20ms visual anticipation lead ahead of audio
+WIN_RMS = 400    # 25ms unwindowed RMS @ 16kHz
+WIN_FFT = 512    # 32ms FFT window @ 16kHz
+LEAD_SEC = 0.033 # 2-frame (33ms) visual anticipation lead ahead of audio
 
-# Exact frame offsets matching SCENE_FRAMES in video-2d/src/data/timeline.ts & MainVideo.tsx
 SCENE_START_FRAMES = {
     1: 0,
     2: 1340,
@@ -59,63 +60,60 @@ def generate_blinks(total_dur: float, seed: int, offset: float) -> list[dict]:
     return blinks
 
 
-def compute_line_visemes(row: dict, pcm: np.ndarray, f_start: int, f_end: int) -> tuple[list[str], list[float], int]:
-    """Compute acoustic-driven per-frame visemes with hysteresis gating and spectral band classification."""
+def slice_centered(pcm: np.ndarray, center: int, length: int) -> np.ndarray:
+    half = length // 2
+    s0 = center - half
+    s1 = s0 + length
+    n_pcm = len(pcm)
+    if s0 >= 0 and s1 <= n_pcm:
+        return pcm[s0:s1]
+    seg = np.zeros(length, dtype=np.float32)
+    src0, src1 = max(0, s0), min(n_pcm, s1)
+    if src1 > src0:
+        dst0 = src0 - s0
+        seg[dst0:dst0 + (src1 - src0)] = pcm[src0:src1]
+    return seg
+
+
+def compute_line_visemes(row: dict, pcm: np.ndarray, f_start: int, f_end: int) -> tuple[list[str], list[bool]]:
+    """Compute acoustic-driven per-frame visemes using unwindowed RMS + pre-emphasized FFT formants."""
     n_frames = max(0, f_end - f_start)
     if n_frames == 0:
-        return [], [], 0
+        return [], []
 
     ls = row["local_start_sec"]
-    hann = np.hanning(WIN_LEN).astype(np.float32)
-    freqs = np.fft.rfftfreq(WIN_LEN, 1.0 / SR)
-    m_low = (freqs >= 200.0) & (freqs < 750.0)
-    m_mid = (freqs >= 750.0) & (freqs < 2100.0)
-    m_high = (freqs >= 2100.0) & (freqs < 3800.0)
-    m_sib = (freqs >= 3800.0) & (freqs < 7600.0)
+    hann_pre = np.hanning(WIN_FFT - 1).astype(np.float32)
+    freqs = np.fft.rfftfreq(WIN_FFT - 1, 1.0 / SR)
+    m_f1 = (freqs >= 350.0) & (freqs < 950.0)
+    m_f2 = (freqs >= 950.0) & (freqs < 2600.0)
+    m_sib = (freqs >= 3400.0) & (freqs < 7500.0)
 
-    rms_raw = np.zeros(n_frames, dtype=np.float32)
-    e_low = np.zeros(n_frames, dtype=np.float32)
-    e_mid = np.zeros(n_frames, dtype=np.float32)
-    e_high = np.zeros(n_frames, dtype=np.float32)
+    rms = np.zeros(n_frames, dtype=np.float32)
+    e_f1 = np.zeros(n_frames, dtype=np.float32)
+    e_f2 = np.zeros(n_frames, dtype=np.float32)
     e_sib = np.zeros(n_frames, dtype=np.float32)
-
-    half = WIN_LEN // 2
-    n_pcm = len(pcm)
 
     for i in range(n_frames):
         t_local = ls + i / FPS + LEAD_SEC
         center = int(round(t_local * SR))
-        s0 = center - half
-        s1 = s0 + WIN_LEN
-        if s0 >= 0 and s1 <= n_pcm:
-            seg = pcm[s0:s1]
-        else:
-            seg = np.zeros(WIN_LEN, dtype=np.float32)
-            src0, src1 = max(0, s0), min(n_pcm, s1)
-            if src1 > src0:
-                dst0 = src0 - s0
-                seg[dst0:dst0 + (src1 - src0)] = pcm[src0:src1]
 
-        wseg = seg * hann
-        rms_raw[i] = float(np.sqrt(np.mean(wseg ** 2) + 1e-12))
-        mag2 = np.abs(np.fft.rfft(wseg)) ** 2
-        e_low[i] = float(np.sum(mag2[m_low]))
-        e_mid[i] = float(np.sum(mag2[m_mid]))
-        e_high[i] = float(np.sum(mag2[m_high]))
+        # 1) Unwindowed RMS covering [-8ms..+28ms] around current frame so neither onset nor audible tail drops to X
+        seg_rms = slice_centered(pcm, int(round((ls + i / FPS + 0.010) * SR)), int(0.036 * SR))
+        rms[i] = float(np.sqrt(np.mean(seg_rms ** 2) + 1e-12))
+
+        # 2) Pre-emphasized 32ms FFT so vocal-tract formants generalize across female/male F0
+        seg_fft = slice_centered(pcm, center, WIN_FFT)
+        pre = seg_fft[1:] - 0.95 * seg_fft[:-1]
+        mag2 = np.abs(np.fft.rfft(pre * hann_pre)) ** 2
+        e_f1[i] = float(np.sum(mag2[m_f1]))
+        e_f2[i] = float(np.sum(mag2[m_f2]))
         e_sib[i] = float(np.sum(mag2[m_sib]))
 
-    # Smooth RMS slightly with 3-frame kernel [0.2, 0.6, 0.2]
-    if n_frames >= 3:
-        rms = np.convolve(np.pad(rms_raw, (1, 1), mode="edge"), np.array([0.2, 0.6, 0.2], dtype=np.float32), mode="valid")
-    else:
-        rms = rms_raw.copy()
-
-    voiced_samples = rms[rms > 0.015]
+    voiced_samples = rms[rms > 0.010]
     p95 = float(np.percentile(voiced_samples, 95)) if len(voiced_samples) > 0 else float(np.max(rms))
-    close_thresh = max(0.018, 0.085 * p95)
-    open_thresh = max(0.024, 0.110 * p95)
+    open_thresh = max(0.011, 0.055 * p95)
+    close_thresh = max(0.008, 0.040 * p95)
 
-    # Hysteresis silence gate (voiced frames never become "X")
     is_open_arr = np.zeros(n_frames, dtype=bool)
     is_open = False
     for i in range(n_frames):
@@ -125,10 +123,13 @@ def compute_line_visemes(row: dict, pcm: np.ndarray, f_start: int, f_end: int) -
             is_open = False
         is_open_arr[i] = is_open
 
-    is_shocked_line = "shocked" in row.get("character_sprite", "") or "syok" in row.get("emotion", "").lower() or "kaget" in row.get("emotion", "").lower()
-    visemes: list[str] = ["X"] * n_frames
-    voiced_x_violations = 0
+    is_shocked_line = (
+        "shocked" in row.get("character_sprite", "")
+        or "syok" in row.get("emotion", "").lower()
+        or "kaget" in row.get("emotion", "").lower()
+    )
 
+    visemes: list[str] = ["X"] * n_frames
     for i in range(n_frames):
         if not is_open_arr[i]:
             visemes[i] = "X"
@@ -136,39 +137,46 @@ def compute_line_visemes(row: dict, pcm: np.ndarray, f_start: int, f_end: int) -
 
         loc_max = float(np.max(rms[max(0, i - 7):min(n_frames, i + 8)]))
         amp = float(rms[i] / (p95 + 1e-6))
-        total_e = e_low[i] + e_mid[i] + e_high[i] + e_sib[i] + 1e-9
-        low_ratio = e_low[i] / (e_low[i] + e_mid[i] + 1e-9)
+        total_e = e_f1[i] + e_f2[i] + e_sib[i] + 1e-9
+        f1_ratio = e_f1[i] / (e_f1[i] + e_f2[i] + 1e-9)
 
-        if rms[i] < 0.45 * loc_max and amp < 0.30:
+        prev_active_3 = bool(i >= 3 and np.all(is_open_arr[i - 3:i]))
+        next_active_3 = bool(i + 3 < n_frames and np.all(is_open_arr[i + 1:i + 4]))
+
+        if (
+            rms[i] < 0.35 * loc_max
+            and amp < 0.22
+            and rms[i] < 0.045
+            and prev_active_3
+            and next_active_3
+        ):
             v = "A"
-        elif (e_sib[i] / total_e > 0.28) or amp < 0.24:
+        elif (e_sib[i] / total_e > 0.34) or amp < 0.24:
             v = "B"
-        elif amp >= 0.66:
-            if is_shocked_line and amp >= 0.88:
+        elif amp >= 0.58:
+            if is_shocked_line and amp >= 0.85:
                 v = "shocked"
-            elif low_ratio > 0.72:
+            elif f1_ratio > 0.64:
                 v = "E"
             else:
                 v = "D"
-        elif amp >= 0.38:
-            v = "E" if low_ratio > 0.70 else "C"
+        elif amp >= 0.30:
+            v = "E" if f1_ratio > 0.64 else "C"
         else:
-            v = "F" if low_ratio > 0.74 else "B"
+            v = "F" if f1_ratio > 0.66 else "B"
 
-        if v == "X":
-            voiced_x_violations += 1
         visemes[i] = v
 
-    return visemes, [round(float(r), 4) for r in rms], voiced_x_violations
+    return visemes, is_open_arr.tolist()
 
 
-def smooth_visemes(arr: list[str], min_run: int = 3) -> list[str]:
-    """Temporal anti-chatter filter (min_run=3 frames = 50ms): absorb 1-2f spikes without inserting X inside speech."""
+def smooth_visemes(arr: list[str], voiced_flags: list[bool], min_run: int = 3) -> list[str]:
+    """Smooth 1-2 frame chatter without ever collapsing voiced frames/onsets to X."""
     if len(arr) <= min_run:
         return list(arr)
     out = list(arr)
 
-    # Pass 1: fill 1-2 frame isolated "X" blips strictly bounded by active speech
+    # Pass 1: fill brief 1-2 frame "X" dips between active speech
     i = 0
     while i < len(out):
         j = i + 1
@@ -182,7 +190,7 @@ def smooth_visemes(arr: list[str], min_run: int = 3) -> list[str]:
                     out[k] = left
         i = j
 
-    # Pass 2: absorb 1-2 frame non-X micro-spikes into adjacent state
+    # Pass 2: smooth 1-2 frame non-X spikes into neighboring active viseme (prefer open vowels, never overwrite vowels with A or X)
     i = 0
     while i < len(out):
         j = i + 1
@@ -191,12 +199,26 @@ def smooth_visemes(arr: list[str], min_run: int = 3) -> list[str]:
         if out[i] != "X" and (j - i) < min_run:
             left = out[i - 1] if i > 0 else "X"
             right = out[j] if j < len(out) else "X"
-            if left != "X":
-                rep = left
-            elif right != "X":
-                rep = right
+            open_neighbors = [nb for nb in (left, right) if nb not in ("X", "A")]
+            if out[i] != "A":
+                # Keep an open vowel if only neighboring choices are X or A
+                if open_neighbors:
+                    rep = open_neighbors[0]
+                elif left in ("A",) or right in ("A",):
+                    rep = out[i]
+                elif any(voiced_flags[i:j]):
+                    rep = out[i]
+                else:
+                    rep = "X"
             else:
-                rep = "X"
+                if open_neighbors:
+                    rep = open_neighbors[0]
+                elif left != "X":
+                    rep = left
+                elif right != "X":
+                    rep = right
+                else:
+                    rep = out[i] if any(voiced_flags[i:j]) else "X"
             for k in range(i, j):
                 out[k] = rep
         i = j
@@ -204,8 +226,8 @@ def smooth_visemes(arr: list[str], min_run: int = 3) -> list[str]:
     return out
 
 
-def compress_spans(arr: list[str]) -> list[dict]:
-    arr = smooth_visemes(arr, min_run=3)
+def compress_spans(arr: list[str], voiced_flags: list[bool]) -> list[dict]:
+    arr = smooth_visemes(arr, voiced_flags, min_run=3)
     if not arr:
         return []
     spans = []
@@ -235,9 +257,9 @@ def main():
 
     leo_visemes = ["X"] * TOTAL_FRAMES
     mia_visemes = ["X"] * TOTAL_FRAMES
+    leo_voiced = [False] * TOTAL_FRAMES
+    mia_voiced = [False] * TOTAL_FRAMES
     line_windows = []
-    total_voiced_x = 0
-    total_voiced = 0
 
     for row in dialogue:
         pcm = pcm_cache[row["audio_file"]]
@@ -245,15 +267,14 @@ def main():
         f_start = scene_from + int(round(row["local_start_sec"] * FPS))
         f_end = min(TOTAL_FRAMES, scene_from + int(round(row["local_end_sec"] * FPS)))
 
-        vis_list, rms_list, vx = compute_line_visemes(row, pcm, f_start, f_end)
-        total_voiced_x += vx
-        total_voiced += sum(1 for v in vis_list if v != "X")
-
+        vis_list, v_flags = compute_line_visemes(row, pcm, f_start, f_end)
         spk = row["speaker"]
-        target = leo_visemes if spk == "Leo" else mia_visemes
+        target_v = leo_visemes if spk == "Leo" else mia_visemes
+        target_f = leo_voiced if spk == "Leo" else mia_voiced
         for off, f_idx in enumerate(range(f_start, f_end)):
             if 0 <= f_idx < TOTAL_FRAMES:
-                target[f_idx] = vis_list[off]
+                target_v[f_idx] = vis_list[off]
+                target_f[f_idx] = v_flags[off]
 
         line_windows.append({
             "id": row["id"],
@@ -265,13 +286,15 @@ def main():
             "global_end_sec": row["global_end_sec"],
             "start_frame": f_start,
             "end_frame": f_end,
-            "rms": rms_list,
+            "local_start_sec": row["local_start_sec"],
+            "local_end_sec": row["local_end_sec"],
+            "audio_file": row["audio_file"],
         })
 
-    leo_spans = compress_spans(leo_visemes)
-    mia_spans = compress_spans(mia_visemes)
+    leo_spans = compress_spans(leo_visemes, leo_voiced)
+    mia_spans = compress_spans(mia_visemes, mia_voiced)
 
-    def lookup_smoothed(spans: list[dict], f_idx: int) -> str:
+    def lookup(spans: list[dict], f_idx: int) -> str:
         for sp in spans:
             if sp["start_frame"] <= f_idx < sp["end_frame"]:
                 return sp["viseme"]
@@ -314,25 +337,36 @@ def main():
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
 
-    voiced_x_pct = (100.0 * total_voiced_x / max(1, total_voiced))
-    changes_per_sec = (len(leo_spans) + len(mia_spans)) / total_dur
-    print(f"Saved {out_path} | Leo spans={len(leo_spans)}, Mia spans={len(mia_spans)}, changes/sec={changes_per_sec:.2f}, voiced_X_pct={voiced_x_pct:.2f}%")
+    # Diagnostic 1: Viseme distribution per speaker
+    for name, spans in (("Leo", leo_spans), ("Mia", mia_spans)):
+        counts: Counter[str] = Counter()
+        for sp in spans:
+            counts[sp["viseme"]] += sp["end_frame"] - sp["start_frame"]
+        active_tot = sum(v for k, v in counts.items() if k != "X")
+        pct_str = ", ".join(f"{k}:{100*counts[k]/max(1,active_tot):.1f}%" for k in ("A", "B", "C", "D", "E", "F", "shocked") if counts[k] > 0)
+        print(f"{name}: spans={len(spans)}, active_frames={active_tot}, dist=[{pct_str}]")
 
-    # Diagnostic 1: Scene 1 first 5s RMS vs smoothed viseme
-    pcm1 = pcm_cache["audio/scenes_2d/scene_01_kota_polusi.mp3"]
-    print("\n=== SCENE 1 FIRST 5.0s: RMS vs ACOUSTIC VISEME ===")
-    for f_idx in range(0, 300, 3):
-        t = f_idx / FPS
-        s0, s1 = max(0, int((t - 0.015) * SR)), min(len(pcm1), int((t + 0.015) * SR))
-        rms = float(np.sqrt(np.mean(pcm1[s0:s1] ** 2) + 1e-12)) if s1 > s0 else 0.0
-        bar = "#" * int(min(28, rms * 100))
-        print(f"t={t:5.2f}s f={f_idx:3d} | Leo={lookup_smoothed(leo_spans, f_idx):7s} | rms={rms:.3f} {bar}")
+    # Diagnostic 2: Audio onset vs first open viseme across ALL 18 lines
+    print("\n=== ALL 18 LINES: AUDIO ONSET vs FIRST OPEN VISEME ===")
+    for lw in line_windows:
+        pcm = pcm_cache[lw["audio_file"]]
+        sf = SCENE_START_FRAMES[lw["scene"]]
+        ls, le = lw["local_start_sec"], lw["local_end_sec"]
+        f0, f1 = lw["start_frame"], lw["end_frame"]
+        spans = leo_spans if lw["speaker"] == "Leo" else mia_spans
 
-    # Diagnostic 2: Scene 6 Line 15 -> 16 handoff (f=6780..6890)
-    print("\n=== SCENE 6 HANDOFF (f=6780..6890) ===")
-    for f_idx in range(6780, 6891, 6):
-        t_local = (f_idx - SCENE_START_FRAMES[6]) / FPS
-        print(f"f={f_idx} (S6 t={t_local:5.2f}s) | Mia={lookup_smoothed(mia_spans, f_idx):7s} | Leo={lookup_smoothed(leo_spans, f_idx):7s}")
+        first_aud = None
+        for t in np.arange(max(0.0, ls - 0.05), le, 0.005):
+            a, b = int(t * SR), min(len(pcm), int((t + 0.020) * SR))
+            if b > a and float(np.sqrt(np.mean(pcm[a:b] ** 2) + 1e-12)) >= 0.012:
+                first_aud = float(t)
+                break
+
+        first_vis_f = next((f for f in range(f0, f1) if lookup(spans, f) not in ("X", "A")), None)
+        first_vis_code = lookup(spans, first_vis_f) if first_vis_f is not None else "NONE"
+        first_vis_t = (first_vis_f - sf) / FPS if first_vis_f is not None else -1.0
+        lag_ms = (first_vis_t - first_aud) * 1000.0 if (first_aud is not None and first_vis_f is not None) else 0.0
+        print(f"Line #{lw['id']:2d} S{lw['scene']} {lw['speaker']:3s} | aud={first_aud or -1:5.2f}s vis={first_vis_t:5.2f}s ({first_vis_code}) lag={lag_ms:+5.0f}ms")
 
 
 if __name__ == "__main__":
